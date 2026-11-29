@@ -1,0 +1,458 @@
+{
+  "version": 3,
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T02:20:22.257637+00:00",
+  "generated_at_beijing": "2026-11-29 10:20",
+  "window_start": "2026-11-28 09:00",
+  "window_end": "2026-11-29 09:00",
+  "method": "精选日报重要性参考 + 新闻媒体独立报道 + 政策民生和重大事件优先 + 同题去重与领域均衡",
+  "warning": "个人新闻索引；相关媒体多并不代表事实已独立核实。精选日报只作排名参考，不会直接复制其全部新闻。",
+  "reference": {
+    "available": true,
+    "source": "每天60秒读懂世界",
+    "date": "2026-11-29",
+    "url": "https://mp.weixin.qq.com/s/lbg170OCcP-v6qYVv1nE5Q",
+    "matching_articles": 3
+  },
+  "stats": {
+    "cn": {
+      "candidate_count": 294,
+      "feeds_available": 10,
+      "feed_count": 10,
+      "publishers_seen": 79,
+      "events_found": 259,
+      "selected_count": 10
+    },
+    "world": {
+      "candidate_count": 230,
+      "feeds_available": 10,
+      "feed_count": 10,
+      "publishers_seen": 69,
+      "events_found": 156,
+      "selected_count": 10
+    },
+    "ent": {
+      "candidate_count": 193,
+      "feeds_available": 7,
+      "feed_count": 7,
+      "publishers_seen": 34,
+      "events_found": 147,
+      "selected_count": 10
+    }
+  },
+  "source_errors": [],
+  "sections": {
+    "cn": [
+      {
+        "title": "每人每月补助5000元，澳门居民珠海养老服务落地：参与计划的澳门居民须年满65岁，持有有效证件，并已参加珠海医保",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MeWtBS3Y0TlhSMkxxOUlMSU1fZDZ0X0I5MzdtZi1nNERRZ2IzVHZodUt0MDlEMV80a0c4WmpPQlR4ZGFEQ0NIWkpTSFJnemFQOVAw?oc=5",
+        "source": "华尔街见闻",
+        "published": "2026-11-28T06:39:35+00:00",
+        "source_count": 1,
+        "sources": [
+          "华尔街见闻"
+        ],
+        "score": 8.902,
+        "topic": "经济民生",
+        "editorial_reference": true
+      },
+      {
+        "title": "3名航天员将携“神秘礼物”返回地球",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739307.shtml",
+        "source": "中国新闻网",
+        "published": "2026-11-28T09:40:09+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "score": 8.336,
+        "topic": "科技产业",
+        "editorial_reference": true
+      },
+      {
+        "title": "神舟二十三号和神舟二十四号航天员完成在轨交接",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739295.shtml",
+        "source": "中国新闻网",
+        "published": "2026-11-28T08:48:57+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "score": 8.314,
+        "topic": "科技产业",
+        "editorial_reference": true
+      },
+      {
+        "title": "早安北票 | 新闻早知道 → → 中国航展硬核装备提前揭秘！事关存贷款利率，央行最新发布！侵华日军化学战再添新罪证！",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMlluVU55WGd5QTQ2dGFrZzJfb2lnSWhxWUd1cmMydVpmY1A5dy01UUVSbV9Za1lkck9hS21GQ05jbG1Zdk9takxuN2tFbE00QmJJc21uUkpZa1RLVkkwWkd4RTVyY3pDRHZIY2lhWnBiTWxsRWowZWlkWkNuQVk4Q1I5X3E1MThBSVZ0Zg?oc=5",
+        "source": "海外媒体",
+        "published": "2026-11-28T22:44:46+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 8.107,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "国家喊你交医保了！2027新规：400元保一年，不交的注意了",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX3g2ZkFWZlFLVFVxMGJBVU8wRUpHRWN2OEstSEkxcklUODY5UjJxRDVaTGVQREVJYXh3SVg2bkcwZFZlajFlZ1BNTjhPZm1aaG1vemloV1pRV0dQMlVnU21Ndld3WUpLYkdrV0YxLWlTRkpNNXFKWW1hVzRGTkk1anJTN0JRRHhhZk9uaQ?oc=5",
+        "source": "海外媒体",
+        "published": "2026-11-29T00:00:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 8.035,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "国务院常务会议解读｜国常会新部署释放明确稳市信号",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JeDhaakR3X2dGSEVodV9yNVVLLTBfVWtDY0VTaU5Tc3Q2dWMtXzNwR1RZZzJDTjlVUzc5eEYwWXhYRi1SUTh4NUVEamlVTzNWN0I2ekROX3RISkIwNDU1SW9zb2QwN001SThXRnh5ZnlUQQ?oc=5",
+        "source": "手机新浪网",
+        "published": "2026-11-28T09:48:33+00:00",
+        "source_count": 2,
+        "sources": [
+          "手机新浪网",
+          "新浪财经"
+        ],
+        "score": 7.328,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "科尔沁区：坚守为民初心 守护医保基金花盛开",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNlR4cmlyUGdvRm9ubFl6NTN0NjJEMTk4SG1lQlk4LTg1cTZoZkE3UEdISWJmN3B1bnpjRHktd0JOZFQzMkNPVnpCWEV6UTJ3MFdnQjQ3blVkdWlSSmNwaENoeVU3ZGtzYVdBV2xMelZIeWdiRS1TdjVYS1B1R3dRYm92MjM3SlJyMmZv?oc=5",
+        "source": "海外媒体",
+        "published": "2026-11-28T23:20:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 5.836,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "“中国科技第一展”落幕：人工智能扎根产业 全球客商觅合作新机",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739365.shtml",
+        "source": "中国新闻网",
+        "published": "2026-11-28T11:58:15+00:00",
+        "source_count": 2,
+        "sources": [
+          "中国新闻网",
+          "新浪新闻"
+        ],
+        "score": 6.25,
+        "topic": "科技产业",
+        "editorial_reference": false
+      },
+      {
+        "title": "中国人民银行发布重磅报告！",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qanBiQzNmNnVrcEl5cHNHSUZpUFRKVVlTM0Z5ckhVTllCdG9yVlZJSU9aakRVek44TlRxS0lfU3ZHOFRuVHRYaHAxaWFGck52VXpDcnhEdF9wMmlPcDVOUVlWdWVHZw?oc=5",
+        "source": "东方财富",
+        "published": "2026-11-28T12:14:35+00:00",
+        "source_count": 1,
+        "sources": [
+          "东方财富"
+        ],
+        "score": 5.494,
+        "topic": "其他要闻",
+        "editorial_reference": false
+      },
+      {
+        "title": "涉及房贷、股权等相关个税，税务总局最新回应",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GQlFPOVFILVR1bjVVT2IzekF0RTA1MEctbGRxNGFscEhDek1HVjUtUy1xSWdYSEo4WEwxVlBJY2QteGtkT3c4YTZ0Z3c5dWpLX0duc0c2RThlY2lhbnhMbm15RWFJM1kwZU9SaEZoTk9IRDVtdVE?oc=5",
+        "source": "新浪财经",
+        "published": "2026-11-28T12:58:18+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪财经"
+        ],
+        "score": 5.435,
+        "topic": "其他要闻",
+        "editorial_reference": false
+      }
+    ],
+    "world": [
+      {
+        "title": "#曝美正施压以色列落实加沙停火协议#",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTkpQaVdySlBSLWhhWmpyanV4a3R3MFkzZ1BBTmhfVkpDWGlvWHlJTTQ2WFRFXzk0UHkwV2g2c2hVVWRoWmFpZWFBbUk3UVF0ZFRQZVV2RUNjVGV3Z0I4NWdSVmZ1aXNQc1Nuc0hDbmFXcG1lOXlaWDBnX1lxMlMyc2tiWG4xT1VqaWZDcGdpVmY0NUMxU19xTG1FcVdWa1JiUG1FQmJGb0k0UzhSUjZOOW03cWFFN1RMY25F?oc=5",
+        "source": "海外媒体",
+        "published": "2026-11-28T23:48:36+00:00",
+        "source_count": 3,
+        "sources": [
+          "中国新闻网",
+          "新浪军事",
+          "海外媒体"
+        ],
+        "score": 9.133,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "智元精灵G2产线方案斩获联合国工发组织“可部署解决方案奖”",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42dzA0Sk56SHloemU2dU9sZ1I5OFJrQ0xNdDlDd05QWnI5a0hlRDhqalR5NVNhZkhuQWRBTVNOMWhjeFhPeUgwUFFHZjBpRmJuU3JuVUkybEd0UQ?oc=5",
+        "source": "上观新闻",
+        "published": "2026-11-28T07:52:00+00:00",
+        "source_count": 3,
+        "sources": [
+          "上观新闻",
+          "中华网财经",
+          "海外媒体"
+        ],
+        "score": 8.31,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "薛之白：代际战争",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LZ08ybndvRmVIODlhRmpqVmM1eldqVEJ0TjVidFVJdHlqYkRCT2k2ZXBfYllRN3hJS1NCWFpzOXlZU1dHS0dWTlJVWGFkbktQTm9nRC1xQWQ4UVNWZHNZcl93OVZZQVk4djJF?oc=5",
+        "source": "早晨报",
+        "published": "2026-11-29T00:10:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "早晨报",
+          "联合早报"
+        ],
+        "score": 7.668,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "卡塔尔外交部：首相强调支持旨在确保航行自由并为地区全面协议铺平道路的解决方案。",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CWkl2b2RMRFdsaG9TcjhoQ1JocHR1c1E0Yy1pYWpwQXFPZ2NrWjVLRlM0bWlxZFdhV3oxWndsdGhpUkE2RUwxXzhIOA?oc=5",
+        "source": "手机新浪网",
+        "published": "2026-11-28T15:31:44+00:00",
+        "source_count": 1,
+        "sources": [
+          "手机新浪网"
+        ],
+        "score": 7.192,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "115 辆救护车遭袭，俄外交部特使：蓄意袭击医院|罗迪昂·米罗什尼克|乌克兰武装部队|俄罗斯外交部|医疗救护车_新浪新闻",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wb003dFhTVmc4Vzl3S1J0RGx6WVJibmZGNVJMMi01T0V6NHRJU2lSX3lVSXl4eGZsTVhWRkJfSF9hd20yTGhBTmd2V1p5U2tGel95VnNVQmdwbVhUWlF5RF95TQ?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-11-28T15:20:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 7.189,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "联合国报告：中东冲突扰动航道 2026年全球海运贸易预计零增长",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53bzZNX3E3eWFodUFYbXFfM0syUGNqRWVRZHBwajVUR3g4clJFRjlXYkZJTFZBdl9YdmIza2s0RWl0TnYtTmU2MnRITXNVSTc5am1hNVIzVmZrYVNmSVBYNWg4UV9UUQ?oc=5",
+        "source": "东方财富",
+        "published": "2026-11-28T01:02:54+00:00",
+        "source_count": 1,
+        "sources": [
+          "东方财富"
+        ],
+        "score": 7.091,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "全球股市情绪改善金银大涨 市场认为黄金进入超卖区域",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE55UU9EUG01ODF4WlVUNE8ycEZPOWVJaUNFemc1a01XM0hNNkx4UU1oa0Y2RlpkOWx6VUJQMkotdWxJZGE3RFRlbWJTcw?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-11-28T04:43:00+00:00",
+        "source_count": 3,
+        "sources": [
+          "大河财立方",
+          "新浪新闻",
+          "新浪财经"
+        ],
+        "score": 6.284,
+        "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "联合国秘书长谴责针对科威特无人机袭击 呼吁地区保持克制",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HWE9NcHI2aTVvZjRuRml5QjNiNkN2UDhXa3VaZjJreUVoUWVtQ3c1Nlp4S3IzZ2xtU3JJRXBUUnF3Y0s0T3NjRGhKS0xaT2E3NTlEalI4dW82Z0JVeUtXUDlwWDEzTm1pWDk0ZndPMXY?oc=5",
+        "source": "中华网",
+        "published": "2026-11-28T02:36:20+00:00",
+        "source_count": 1,
+        "sources": [
+          "中华网"
+        ],
+        "score": 7.003,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "中期选举后多名共和党议员表态重新考虑特朗普关税政策",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ycmdGU21JejAzNnlEQlhkM3U0czhlSG15NWotY3FXbUtlWi1zRDA4cmJLTnZ2SHJtS2ZGOFh5X2pRbUZvV1JpcEYyR0J4dVZaS0E?oc=5",
+        "source": "凤凰网",
+        "published": "2026-11-28T05:59:28+00:00",
+        "source_count": 1,
+        "sources": [
+          "凤凰网"
+        ],
+        "score": 6.953,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "“零关税”进口货物享惠主体超1.2万家",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56cjdxNzdlbmppWlRYd0lMcXhsSUo4c1VMRzMtLUs0eG1qREZLdjhwZnlvdmhZcm5fTXdjVW9fUjhJb3J4alZha3hPclpZYlM4Wnk2WEh2T20zQTBKTnp3Zm5zOTZ3b0s5aHc?oc=5",
+        "source": "人民网海南频道",
+        "published": "2026-11-29T00:08:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "人民网海南频道"
+        ],
+        "score": 5.197,
+        "topic": "国际经济",
+        "editorial_reference": false
+      }
+    ],
+    "ent": [
+      {
+        "title": "演员张凯丽回应“母亲92岁接受肾移植手术”",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Qc2I4ZVJNa29PNkZabGtFa1Iwd2ZGR2tPNEg1NDlNSGFJdHV5TENqY09fMWJoX0FYaWFaaUNuSjdHeVZLcTlfdXZwRkltUFVqNjkzRFozcEZOdWpoT1I1UlZ5bVhsbWFYNVRTOQ?oc=5",
+        "source": "温州新闻网",
+        "published": "2026-11-29T00:12:20+00:00",
+        "source_count": 4,
+        "sources": [
+          "新浪新闻_手机新浪网",
+          "新浪财经_金融信息服务商",
+          "海外媒体",
+          "温州新闻网"
+        ],
+        "score": 9.378,
+        "topic": "明星动态",
+        "editorial_reference": false
+      },
+      {
+        "title": "2026斯里兰卡中国电影节在科伦坡开幕",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqWkY4ZTRHM0FZQ1drUnR4LVNlSkJteldCcDEyWEZrSmxMUFFYSm5Tb0hOWEpMdkRsTFVBZ0FsN2hRUGZuRk1JcVI4QjZLUjBHblpkZGVyVkVFX0xnRVhCMw?oc=5",
+        "source": "光明网",
+        "published": "2026-11-28T17:55:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "光明网",
+          "新华网"
+        ],
+        "score": 7.797,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "顶流基金经理新品发行失败 基金“明星光环”失灵了？",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzQTFBNUF2NzM2VDhWNGZESGo5Mlpad2E0amJYX0RkN2JxcmVSS24wbXUxR2lEU2JtWjhya3VZZzlYRkc4X3hIREt3eXFzY011UEl4UnJ2NG5GblFpUTdzWnJ4UkNnZFhzcU9EeFdDMnBVd3ctYndXcg?oc=5",
+        "source": "新浪财经",
+        "published": "2026-11-29T00:00:23+00:00",
+        "source_count": 2,
+        "sources": [
+          "新浪财经",
+          "证券之星"
+        ],
+        "score": 7.686,
+        "topic": "明星动态",
+        "editorial_reference": false
+      },
+      {
+        "title": "泰国女歌手演唱会上遭摸胸，男子跪地道歉时歌手一脚踢中其面部",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EWm9vblIyeC01MFdYNWhvYk9BMnM3SXhablVBUmRzcVVNMDJhMndTNHZhbmZWSlV3YUVMR2VWNGpKVS1SOTZxbm12OGNkeW5JODFQSXJB?oc=5",
+        "source": "腾讯新闻",
+        "published": "2026-11-28T11:34:08+00:00",
+        "source_count": 2,
+        "sources": [
+          "凤凰网",
+          "腾讯新闻"
+        ],
+        "score": 7.419,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "用心准备每一场演唱会 不断给粉丝带来惊喜 这样的侯明昊我将粉一辈子",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlOHdFeVVOc1VLZGJLNTY5c3pUb1lGZlpoSzQ1T0N5d2NDMWc1X0pINXpoZVRUUmN0cUJKTndWYXI3MWo0LXU0cUpXX3k0eF9ELVBvQnFXNFlrUTUyY0hwRzlUa1ZYTTdLaC1ER05EYVlTMUE?oc=5",
+        "source": "手机新浪网",
+        "published": "2026-11-28T23:50:52+00:00",
+        "source_count": 1,
+        "sources": [
+          "手机新浪网"
+        ],
+        "score": 6.063,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "斩获第39届中国电影金鸡奖最佳戏曲片 昆剧电影《顾炎武》即将上映",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBad2xpSThtVGFVMV8wZ3RrTm9uVFJLY1lfdFdveFNUbERBX3NZRUMzRDZuQkRYbVNyR0xPNER6SER4Y3hURzAzeklBdnRsaXVHa2tCNzRMU0VaY1hmWTIxaFBnUEdMT0lmRnBZc2l2YnF1bXhDZmtEYg?oc=5",
+        "source": "紫牛新闻",
+        "published": "2026-11-28T12:23:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "紫牛新闻"
+        ],
+        "score": 6.026,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "侯明昊演唱会现场调侃粉丝只会唱安德烈斯",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5MmI5cGJRM2FDb1VVYVhWYWdpMmJHZGF0LVpBRERkMlhVdW9kSVRCQjFpQzlXeVhZZTRVeUJHSzFWV2twRjIyLVh6OTlKOUdlRnd3Q3RuU3JiUjE2VlVEb3QxeXAwMEp4ZnFtbjVmOHEzYlk?oc=5",
+        "source": "手机新浪网",
+        "published": "2026-11-28T21:52:27+00:00",
+        "source_count": 1,
+        "sources": [
+          "手机新浪网"
+        ],
+        "score": 5.994,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "拿捏苏大强，还得是靠明成 电视剧推荐｜都挺好｜郭京飞 倪大红",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5eWxUd09wQ3JPNEYzMy14dHEwaGtqZVU4dW91ZGdYVmQ2a2FZVThVX1VVSEUwNWQzb1huT2g2WHNWbXJYYWUtTE9uMkpNRV9sSjZfblN0Qmh3ZlVWbjNORVJwTXprcVBVT0wzZWxjdUJzMmc?oc=5",
+        "source": "手机新浪网",
+        "published": "2026-11-28T21:16:20+00:00",
+        "source_count": 1,
+        "sources": [
+          "手机新浪网"
+        ],
+        "score": 5.066,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "追综艺向往高原雪山游？专家提醒：奔跑、大喊存在健康隐患",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YdHF6OGZiSUdXTU0xVENlYVdPUWExb2ZEOG5kY1Z5NENQQlRNWDNSY2ZsM2NXR004NU5YTXVGU2JLdEEzS3BiVkJLVzJLVVJGNXNWdHJSUTNlUmFUa2FGVlZlMVgyLUlzQnk1aDRVVVFCQQ?oc=5",
+        "source": "京报网",
+        "published": "2026-11-28T13:33:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "京报网"
+        ],
+        "score": 5.063,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "知名演员夏雨，“我经常变魔术逗女儿玩”",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeTh0SjV5eE5NMi02X0JiNWo3alNWemI1TV9xSzA3V0JDUXNTaWI2MjJoSUY0QkpQOXJMTHQzZURsWklXNjdndlI2S2xEUWdkelNjaGIzTmJWVEJnWF8wUTU3MXFnOXZBbzA1T1U0MUJTbXlaOUhfVm1QSE8wX3doUnZxX1VnZS1PQnYwMg?oc=5",
+        "source": "海外媒体",
+        "published": "2026-11-28T02:40:35+00:00",
+        "source_count": 2,
+        "sources": [
+          "上观新闻",
+          "海外媒体"
+        ],
+        "score": 5.654,
+        "topic": "明星动态",
+        "editorial_reference": false
+      }
+    ]
+  }
+}
