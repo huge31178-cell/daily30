@@ -1,42 +1,42 @@
 {
   "version": 3,
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T03:47:10.656127+00:00",
-  "generated_at_beijing": "2026-12-03 11:47",
-  "window_start": "2026-12-02 09:00",
-  "window_end": "2026-12-03 09:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T03:06:45.599415+00:00",
+  "generated_at_beijing": "2026-12-04 11:06",
+  "window_start": "2026-12-03 09:00",
+  "window_end": "2026-12-04 09:00",
   "method": "精选日报重要性参考 + 新闻媒体独立报道 + 政策民生和重大事件优先 + 同题去重与领域均衡",
   "warning": "个人新闻索引；相关媒体多并不代表事实已独立核实。精选日报只作排名参考，不会直接复制其全部新闻。",
   "reference": {
     "available": true,
     "source": "每天60秒读懂世界",
-    "date": "2026-12-03",
-    "url": "https://mp.weixin.qq.com/s?__biz=MzkyNDE4NDQ0Nw==&mid=2247499093&idx=1&sn=f9c1711fd9d4ecb79ee3c4b762f3f42d&chksm=c0314a4828effefcccc26749a888d6d024732154de761124a1416068883f510baab44932153c#rd",
-    "matching_articles": 2
+    "date": "2026-12-04",
+    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1796333403&ver=7127&signature=8IiS0cYDLmDeMRzsuZWQNybgThi8EtD1TY8H3Fq2fsYSbMou2qOu6pjiAvFK0JpOTjGfutalSOouht75D-faffZ6x8uvHKQs4K5HEKTwCwGAm7cln8eKAZ3sskeGxx55&new=1",
+    "matching_articles": 1
   },
   "stats": {
     "cn": {
-      "candidate_count": 174,
+      "candidate_count": 322,
       "feeds_available": 10,
       "feed_count": 10,
-      "publishers_seen": 67,
-      "events_found": 152,
+      "publishers_seen": 103,
+      "events_found": 271,
       "selected_count": 10
     },
     "world": {
-      "candidate_count": 301,
+      "candidate_count": 331,
       "feeds_available": 10,
       "feed_count": 10,
-      "publishers_seen": 94,
+      "publishers_seen": 80,
       "events_found": 210,
       "selected_count": 10
     },
     "ent": {
-      "candidate_count": 166,
+      "candidate_count": 152,
       "feeds_available": 7,
       "feed_count": 7,
-      "publishers_seen": 36,
-      "events_found": 137,
+      "publishers_seen": 45,
+      "events_found": 122,
       "selected_count": 10
     }
   },
@@ -44,416 +44,420 @@
   "sections": {
     "cn": [
       {
-        "title": "国务院国资委公告组建中国特种化工集团",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR0FmRFVxQ2NwWk1DWVRzOERnMEU3c2J4OW1jZUxHQXI1bHU1NkVqWllGQjBGOHIteDFmWld2NXJoUmtyVmlrbFdVSkF2bFdPNk9tTzZZbHB0VVZWdVdrYnVFa0FfSVdnYktYOUlzLVhkYy1tQXJaV25fdDNnMFQ1NzJn?oc=5",
-        "source": "天津日报",
-        "published": "2026-12-02T22:00:32+00:00",
-        "source_count": 5,
+        "title": "潘功胜：进一步完善人工智能企业融资支持体系",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742143.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-03T09:57:17+00:00",
+        "source_count": 7,
         "sources": [
-          "东方财富",
-          "南方网",
-          "天津日报",
-          "央广网",
-          "观察者网"
-        ],
-        "score": 10.856,
-        "topic": "政策政务",
-        "editorial_reference": false
-      },
-      {
-        "title": "买药有新规！明年起，这些不能刷医保了丨高要早晨",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcVVqbGN1Mkx6OFZLTEZDdTRjUng0emlsMnRWeThhZ1FzS2Z3QVN4V21tZk9MdUIxenlYYk94ZnBEUkc2TVpsLVA2OTEwVGhGaXFvNkxld3ViWDZaYXhCaWluY0NfMGRYdXRjeFFJMGpqZHVENkFzLVJQSkttRWFFY3ZHMEVXWGRpTFdXaA?oc=5",
-        "source": "海外媒体",
-        "published": "2026-12-02T23:32:31+00:00",
-        "source_count": 1,
-        "sources": [
+          "21财经",
+          "中国新闻网",
+          "中国金融信息网",
+          "人民财经网",
+          "华龙网",
           "海外媒体"
         ],
-        "score": 8.129,
-        "topic": "政策政务",
+        "score": 11.968,
+        "topic": "科技产业",
         "editorial_reference": false
       },
       {
-        "title": "受权发布丨中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ESmlteXFLb2ljLWNsRVdqWnJlLUpJbWxpVnluR2ZndTY4dTB1dzdySHh2dWlZcGJjVC1aTldSOGNfZFozcFJaOFJNeDJYQ0FxR2V0MWdmbVRqZW9GcHhQaTgtVWtFOC16RzNUQVZLek90dzlpUUVR?oc=5",
-        "source": "新华网",
-        "published": "2026-12-02T09:12:51+00:00",
+        "title": "税收数据显示今年前10月长江中游城市群发展持续向好",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1VEt5TThRbGJmT0pBQUxjcmlpMzU4VzRyREpNQ0hfelBZMkFIMkEwd3NmOWZvSlNuZFA0cjVRQnUzQUxtSThLT0Q2NmtkdGEyaU5BV3RPeERzUjBmczA4bG51ZDB6ZUEx?oc=5",
+        "source": "中国新闻网",
+        "published": "2026-12-03T04:57:11+00:00",
         "source_count": 2,
         "sources": [
-          "人民日报",
+          "中国新闻网",
+          "央视网"
+        ],
+        "score": 9.692,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "外交部：日方应立即停止一切侵权挑衅举动",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742402.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-03T16:47:36+00:00",
+        "source_count": 3,
+        "sources": [
+          "中国新闻网",
+          "中国日报网",
           "新华网"
         ],
-        "score": 7.717,
+        "score": 9.38,
         "topic": "政策政务",
         "editorial_reference": false
       },
       {
-        "title": "芯片热潮带来税收红利！韩国正敲定一项史上最大规模年度预算",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfTUtTRUtXN25nbVI4cGxBQXV0Y0ttVmhQMEl4aGpjM25lVTA5MDVoMGtkQVhoMlFmOFIyU3BQNW1QU3F6bmh4cQ?oc=5",
+        "title": "央行将稳妥推进人工智能在金融领域应用",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mbWxmeVk0dlZKdWZUWnBzMm1RQ1JHU2VUUW55MF9yZkYyVWhwUENwYm9JVk1IZVhEUkp2b3JSa2laZ3FSYkllSGJESUswcy01TjhPWVFFY1BwYUhncVhr?oc=5",
+        "source": "北京商报",
+        "published": "2026-12-03T16:08:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "北京商报",
+          "新浪新闻"
+        ],
+        "score": 8.415,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "中国社会科学院大学教授、国务院原副秘书长江小涓：竞争性合作成新常态 出海成必然选项",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPTjFNVGxLX0VzSHBmMEZ4b2RtVnN4NVZGdmdZOTlHQm5pTFBlcGpDbTZndDE2LTVFSEY2c3NIV1NUMTNhMUQ4TU1sd1IxUFh0YWR5TkNmdmFlbUtaUGs4VA?oc=5",
+        "source": "证券之星",
+        "published": "2026-12-03T22:47:49+00:00",
+        "source_count": 2,
+        "sources": [
+          "证券之星",
+          "证券时报网"
+        ],
+        "score": 7.518,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "2026“人工智能+”产业生态大会在京举行",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13UkJneDZWU1QzSE5wUkMzSDRZcWpzWTNydGhpdFBqRzVuUjFKem9aMVoxMURKR3FRQWNwVU9hYlJIdVlRZjBtNUdZTDI2TFJQUXdaM3BEMkxrODVCdVpvajFWOWVHODViM015MGRwckgyQW1icEtEX2pubHRsOUk?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-03T20:20:40+00:00",
+        "source_count": 2,
+        "sources": [
+          "人民网财经",
+          "新浪新闻"
+        ],
+        "score": 5.972,
+        "topic": "科技产业",
+        "editorial_reference": false
+      },
+      {
+        "title": "三季报5500亿社保基金动向！新进146只个股，增持195只、减持138只",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5EQU02YzZBUzBiZ2RMcVUwWktaaUdyc0dPUlBRX1NNb3ByVFBLMUxab2F5TERVZ0tvNmY1T0pOcmxUbkdXcUhwVw?oc=5",
         "source": "财联社",
-        "published": "2026-12-02T21:23:32+00:00",
+        "published": "2026-12-04T00:06:03+00:00",
         "source_count": 1,
         "sources": [
           "财联社"
         ],
-        "score": 6.917,
+        "score": 5.887,
         "topic": "经济民生",
         "editorial_reference": false
       },
       {
-        "title": "中国将实施“人工智能+城市治理”行动",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcGM4TGw3dXJiNTFNXy1JUjl5Zko2TV9Sb0o1TVFvNjU5Si1fSWxpdnd0UktiazRWTk9vLTRBdTBqNUlvQnhBV1NobG51cnFIdGRHaExtbmgwblRMY0plSk5MYXBfQTVZZVVtLUE4S1J4Y3d2SFhybHlvRVJDdWt6a1Zwcw?oc=5",
-        "source": "人民日报",
-        "published": "2026-12-02T22:32:17+00:00",
+        "title": "楼市贴息是对刚需的精准托底",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWG5Db3dYazVIcWpTTENmQ3lYcEl6NmplR2hVX1dDSDA4ZGJWZFBsRFA2YjVqRFIxZ09rSTBCNjZQeVdvamZ6azNyLUIzN2QySXBYa3VXMWM4anlueGpFNS05Umh2WGtnRVRBOTEzQTNiU2RPNmVMMGRpVDFiNjV6eFEwdnpMdw?oc=5",
+        "source": "21财经",
+        "published": "2026-12-03T23:00:00+00:00",
         "source_count": 1,
         "sources": [
-          "人民日报"
+          "21财经"
         ],
-        "score": 6.514,
-        "topic": "科技产业",
-        "editorial_reference": true
-      },
-      {
-        "title": "韩国拟推6220亿美元创纪录预算：半导体税收红利支撑减债，同步加码本土电动车与自动驾驶_滚动新闻_财经",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94ZHVxWFcxaGl5OUtzVC1VM2tZX3VHMXU0WEZMR09YaTM3QVhJa1YzSEJVNUk4MmtsN1dpQmpYeTRvV0kwbVI0a2FzbzlFM09tZnpzS2Nqd042TEhtN19vRQ?oc=5",
-        "source": "证券之星",
-        "published": "2026-12-02T03:49:45+00:00",
-        "source_count": 1,
-        "sources": [
-          "证券之星"
-        ],
-        "score": 6.391,
-        "topic": "经济民生",
-        "editorial_reference": false
-      },
-      {
-        "title": "2026年12月2日外交部发言人毛宁主持例行记者会_中华人民共和国外交部",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40MW5XQWg0SFl0bEV2Y3JHUUJMUFRJaTFWUEpTb2Zrcm1Wb1o3UWtXVUpQZVpBcHpSVnNwMzlmY3NVNUpnM3h6Z3ZxQmFEVDZsSW16RV9lUkZJRDFQbElURDUyNGJTNXdSSFZ2SHB5ci05QkI0eGc?oc=5",
-        "source": "中华人民共和国外交部",
-        "published": "2026-12-02T09:39:00+00:00",
-        "source_count": 2,
-        "sources": [
-          "中华人民共和国外交部",
-          "海外媒体"
-        ],
-        "score": 7.477,
-        "topic": "政策政务",
-        "editorial_reference": false
-      },
-      {
-        "title": "侵权“融脸”易 维权“护脸”难",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741746.shtml",
-        "source": "中国新闻网",
-        "published": "2026-12-02T23:25:53+00:00",
-        "source_count": 1,
-        "sources": [
-          "中国新闻网"
-        ],
-        "score": 5.327,
-        "topic": "社会热点",
-        "editorial_reference": false
-      },
-      {
-        "title": "视频丨习近平复信“读懂中国之友”_热点",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ReUZEeEs0M1RlUkJKejFQd3o5Z0piRVhCcG80ZXljQVRwTzlSZGllZTdZZFo5Rm1aeFZKb0J3SkZHU3hyVkowelVQczItU0ZzMVE?oc=5",
-        "source": "海外媒体",
-        "published": "2026-12-02T12:13:00+00:00",
-        "source_count": 2,
-        "sources": [
-          "人民日报",
-          "海外媒体"
-        ],
-        "score": 5.197,
+        "score": 5.571,
         "topic": "其他要闻",
         "editorial_reference": false
       },
       {
-        "title": "汇集全省9500余家定点药店 江西医保“找药比价”小程序帮你把钱花明白",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBWUHRJT29SYlJZeFZNQl9VTlY0b1RNckh3Wm5BSmRUUmtnMmU4QmtwVm53M1h1OTh3dk9sS01ZcmxObTNad3pUaFNB?oc=5",
-        "source": "凤凰网江西",
-        "published": "2026-12-02T23:54:44+00:00",
+        "title": "【8点见】中国疾控中心：流感病毒检测阳性率继续上升",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MbXNrN0FQYk5QSHlCX0V0UVM3dmRDYi1FeUhPZ1BxaWRWc3Fjdi1KVFNUYjl5Q3VTNU5RWmYyWnAwandlX0pKTl81LXR6amRMbE5Ga0NaWERweVJjUlpVMkUxR2ltVGNwRzMzeDFyb1RVU2hLVng1Mg?oc=5",
+        "source": "央视网",
+        "published": "2026-12-04T00:01:02+00:00",
         "source_count": 1,
         "sources": [
-          "凤凰网江西"
+          "央视网"
         ],
-        "score": 5.764,
-        "topic": "经济民生",
+        "score": 5.568,
+        "topic": "其他要闻",
+        "editorial_reference": true
+      },
+      {
+        "title": "央行与IMF共同举办会议，聚焦人工智能对货币政策和金融稳定的影响 央行：进一步完善人工智能企业融资支持体系",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84RmdNN0VqQWFlQ1lKR3VVNXp6d21FX0NnalE3cl9UUkhLd21SN2tsQUlWejdQX1E4V01DeThaV1VtcEJZWFJSaVNVY2dHUEw5SUlySTRGdF9hLTdzRDJXSA?oc=5",
+        "source": "证券之星",
+        "published": "2026-12-03T22:46:38+00:00",
+        "source_count": 1,
+        "sources": [
+          "证券之星"
+        ],
+        "score": 6.968,
+        "topic": "政策政务",
         "editorial_reference": false
       }
     ],
     "world": [
       {
-        "title": "联合国报告：中国首次迈入“极高人类发展水平”",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ELURSRUxVUFBNN1VLa2ZOZ1Vha1JkWmY5elBubFlXcU1ETmpTT1E1bENoX2ZNeTJNaHlVZEQyN2VndUFKX1JwTmtoQ1NTOFEtZ2NjLVk4YlowVXBzVE1mdFg5WlZRX0VBVXMySTZiOEgxVm9SQmNaT241QXdXcDA?oc=5",
-        "source": "新华网",
-        "published": "2026-12-02T06:00:36+00:00",
-        "source_count": 2,
+        "title": "法总统府：网传法英领导人涉俄乌冲突通话记录系伪造",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtMDJfLU05WGRqYU5vQTVwcXdBSGJmbGxKcjgtQndzZTJ6S3FmcDJ6bDNDMWFVOEN0RTgtVVZGUENta2Y1cnVNcWhVMUp6Vi1vbks0MWplakktME93?oc=5",
+        "source": "网易新闻客户端",
+        "published": "2026-12-03T23:43:00+00:00",
+        "source_count": 5,
         "sources": [
-          "新华网",
-          "新华网客户端"
+          "新浪新闻_手机新浪网",
+          "海外媒体",
+          "紫牛新闻",
+          "网易新闻客户端"
         ],
-        "score": 9.47,
-        "topic": "国际政治",
-        "editorial_reference": true
+        "score": 10.631,
+        "topic": "冲突与安全",
+        "editorial_reference": false
       },
       {
-        "title": "美国国务卿鲁比奥警告：俄乌冲突或演变成范围更大的战争",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84TWZOYnp5YklIdnAtMmI4Ny1sNGZNQTJaYVdpRFR2cUhNVEQ0dUtvVk9fcElYaUYzT2VwWGs0bHpqSTdUbEw4N1pQd2lWYm1NdWh3ZEYzNUVaQQ?oc=5",
+        "title": "王毅同卢森堡副首相兼外交大臣贝泰尔会谈",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaXRnaEtoYm44LWpRN2gxY0NUUXl1U19ZZ2I3VTlPUFE2NEl4bHo4azYwVUFxa2s0aEQxS0NlZmlCRXdzTU9fTnhEYjAxTmExR0dVa08xWG95dDV3elpNWmE4Z0N6WU9kVFpYc3NWT2J2VWU5SkJSaXpYeFA1VVZuanFVSQ?oc=5",
+        "source": "中华人民共和国外交部",
+        "published": "2026-12-03T06:32:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "中华人民共和国外交部",
+          "央视网"
+        ],
+        "score": 8.972,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "联合国强烈谴责苏丹尼亚拉人道主义住宿点遭无人机袭击",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Samo0U1RzVUxrZ2ZjWTRlMHF2cDF4X2tDa2lPQ3BDNjZIMTRpYW9rUEoyVWlnWEp1UW9hMXFfNUdDRGlIV3ZvaHNzaDVORVh1czVGZ1RySQ?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-03T18:59:37+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 8.872,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "外交部：希望美方停止将经贸问题政治化",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oS1YyODkyU1NHTzZRVFZpUEdUbWpyMnZ3RjJ5NTkwck9xd1M2YlNLbllZVk9CU3Q2bXhuMDZ2QVNLU2E4alFsS2p2Sko0a3p0UC00Q2xnT2s4bUFfZUE?oc=5",
         "source": "上观新闻",
-        "published": "2026-12-02T16:15:00+00:00",
+        "published": "2026-12-03T07:24:00+00:00",
         "source_count": 3,
         "sources": [
           "上观新闻",
-          "凤凰网",
-          "海外媒体"
+          "新华网",
+          "新华网客户端"
         ],
-        "score": 9.292,
-        "topic": "冲突与安全",
-        "editorial_reference": false
-      },
-      {
-        "title": "也门冲突升级加剧人道主义危机 联合国呼吁紧急增加援助资金",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBRUHM4RzNTSlItSFdYalBOZXZhT0pUcFlDZjN0Z0d6Zk1aUHR3X1VJODI3VlRwdk1qZ3UxdzZITWJmQWloVFFHazVSUUhuaFpwZ0J3SXd4NA?oc=5",
-        "source": "海外媒体",
-        "published": "2026-12-02T17:50:50+00:00",
-        "source_count": 1,
-        "sources": [
-          "海外媒体"
-        ],
-        "score": 8.836,
+        "score": 8.109,
         "topic": "国际政治",
         "editorial_reference": false
       },
       {
-        "title": "[中国新闻]俄乌互袭持续 外交博弈升温",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Tb3hmMm8wcnhuRFlYWmZnMmJHMHZ1Y2pUOWhPM3FMaDdMeXlvMzJRS041S1gxWDhEQ3FkejBNYlJUaWhpYnpsZVRwM3FvOGFmejdoelBoUEhiZWRzaG5wSTJrSHhIUVVkTHFPc29zVnpZbkRrT3c?oc=5",
-        "source": "央视网",
-        "published": "2026-12-02T10:48:00+00:00",
+        "title": "临界状态：核战争风险、健康行动与《禁止核武器条约》(TPNW)",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1T2ZZYl94SDViWnFET1pwanFaRmN6cUJRM3VrOGthdWNDZDZYdnEwbmVUVi1wTV9CUVFmM010S0E0RlA0d2NnY0dDZTBhWGdJMFBoS2JoMmV3MXFzbVhNNEl3N1NBRERGZ3dNRjZn?oc=5",
+        "source": "生物通",
+        "published": "2026-12-03T23:59:42+00:00",
         "source_count": 1,
         "sources": [
-          "央视网"
+          "生物通"
         ],
-        "score": 7.403,
+        "score": 7.695,
         "topic": "冲突与安全",
         "editorial_reference": false
       },
       {
-        "title": "巴基斯坦大使告诉美国之音：外交是结束中东冲突的关键",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQakVFT0tOeHBvQlhOZ3JmV2h6YXBjRm84R0Q3c2xjb1ZwMWM4dzBCcDg1RnFKcm5OMWlISmo0VjJaenIzclZRTXBuYm9zUDV4eGVfZHdlbEZfdnFCTWtOMU95VE5wZjZCWVd0YW1SSjJvcl96YldTbnFDN203d0x6dE54WVdtVTJ4bzlKT3EwNDdmOGJSNlJiWkpHd0htY0h1NmJRbWhDdmZERGYxRG1xaEoxMlM5NGotMlpzVGZsalbSAcMBQVVfeXFMT0lTWWpGTGl6UXlxZE1BN0hiajE1bFZpOXZqNzEyMUJMaVBMRWU2NlFVQUkwekNfbF9IYXlpQ29oaDAtdm1laFAwd0FmZDZqcm11aDJBcEN5VU9wRWxRa1dXS3AtVmlFTXZ1d0w4Y2RrbDZzQ1BLMDZ4WEJYSzhMTTZid2dWSG5jNnBvU3BFT2RIVDZLRThMMl9na1h6N09Ua0xFdGZwRnNLSkpmOURZZFdyTHJmVEJhQjQydEhzNTFuazJV?oc=5",
-        "source": "美国之音",
-        "published": "2026-12-02T21:30:57+00:00",
-        "source_count": 1,
-        "sources": [
-          "美国之音"
-        ],
-        "score": 7.569,
-        "topic": "国际政治",
-        "editorial_reference": false
-      },
-      {
-        "title": "美联储下周加息几成定局？华尔街大佬接连警告：此举或铸成大错！",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fbFI1Qy05VVduUjZiZ3BEZHM5d3R3SmNlc3cxNFBESDNMNFd2U3pFQ0NfNmFQREEza2NTRXREV0c2MXM4MmVoRWc1TUxaMkNPVUhzV0ppaFNZbC1tcjFXbFZIUDBqT1F1ZWc?oc=5",
-        "source": "中金在线",
-        "published": "2026-12-03T00:38:06+00:00",
+        "title": "特朗普非农前夕再催美联储降息，炮轰FED患有“通胀焦虑”",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wUTM0LVdvU2xITnRZck5paVZNbzlYMmwyeHJIYnhoR0IyaUZ2aF9SaXZweVRQWHhobk91R1NLQnRJZlp0bTVEQWtFN2VndW04?oc=5",
+        "source": "凤凰网财经",
+        "published": "2026-12-04T00:17:19+00:00",
         "source_count": 2,
         "sources": [
-          "中金在线",
+          "凤凰网财经",
           "财联社"
         ],
-        "score": 6.765,
+        "score": 6.82,
         "topic": "国际经济",
         "editorial_reference": false
       },
       {
-        "title": "美联储12月加息25个基点的概率为88.9%",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaUlncU93THd4dWdtMnU1aFJ2cnk1blotN2liMk5HbGVLYXNpVlJJVWZ0Q3lsMHlEOENDNTlhbFlUQmJBaEdKRlFIQUJxQUdlZG41RjRYRkN2LTV6SUp6Qjd4NlpOUDBFbXlybEJSYTlUVEhfUVpJSjFZSm5vdC1OdS1n?oc=5",
-        "source": "手机新浪网",
-        "published": "2026-12-02T18:10:17+00:00",
+        "title": "黄金交易提醒：金价反弹至两周高位，但美联储加息阴云仍未散，非农重磅来袭！",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHTVlvZElVeFIzemtaT3JTUDRKRlNqY1hoeWtfeXJHeG9ka0FhT25NbXdScTEtRnRJTEU2bzFyVnBYYUU5eUY5ZEVaT0Q0LUZyN25IS1VXckVhTTA?oc=5",
+        "source": "汇通财经",
+        "published": "2026-12-03T23:47:00+00:00",
         "source_count": 2,
         "sources": [
-          "手机新浪网",
-          "新浪新闻"
+          "汇通财经",
+          "黄金网"
         ],
-        "score": 6.537,
+        "score": 6.574,
         "topic": "国际经济",
         "editorial_reference": false
       },
       {
-        "title": "联合国称以色列与真主党部分行为可能构成战争罪",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbUYtMzhaR0ZWR3NxN2c0RnNzQXBQb1FFQkVyMi1LcHRKc2RjT29qVDdZbWR5blVyTXhabWtsc2s0WTZRZ0F5TGJ0ZVk0UlRmMkl4X1EzZG0tNzNYNk1uSnRIdXhFc3IwYjVuMXVtY3pBMjZsQk1aQVpZVUtQSFV2VDdIUjNhYmdiaXc?oc=5",
-        "source": "旅日侨网",
-        "published": "2026-12-02T06:34:23+00:00",
+        "title": "美国总统特朗普：美联储主席沃什向他透露，就业数据预计走高。",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KeFRDeTJJT0xPVTZ6cVd4dllOYjNROUFQSzJFWVJkdWswMVpULUN0WDYta1RRdGdvd1lQQU9YaHh1emRES0JPTFhNQQ?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-03T20:13:38+00:00",
         "source_count": 1,
         "sources": [
-          "旅日侨网"
+          "新浪新闻"
         ],
-        "score": 7.231,
-        "topic": "冲突与安全",
+        "score": 7.26,
+        "topic": "国际政治",
         "editorial_reference": false
       },
       {
-        "title": "李强同主要国际经济组织负责人举行“1+10”对话会",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWSnJfTmtyYkVLQkR4VVhyVUM1Wk1nZjE2NmpHVGtwbHp0YVFOMGpUZUF6NkI2VWx2cG1PT3dRY2F4aXV4MUYtdWp1cHBISjlaSW1VSVpjTHZwMHdwd0h3dHgxX25DTDNobzdfZExyYmFFM1ZNbHVLWDlIdw?oc=5",
-        "source": "中华人民共和国驻大阪总领事馆",
-        "published": "2026-12-02T05:51:00+00:00",
-        "source_count": 3,
-        "sources": [
-          "中华人民共和国驻大阪总领事馆",
-          "中华人民共和国驻美利坚合众国大使馆",
-          "新京报"
-        ],
-        "score": 6.301,
-        "topic": "其他要闻",
-        "editorial_reference": false
-      },
-      {
-        "title": "冲突再度升级，俄军瞄准英国外交据点，现场燃起大火，伤亡惨重！",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQREdmcHFwejhYa2FYMEN6ZFVCUXlIYkJjNnYyZXRrVTNjSzAwVFJQS0lNV1ZnTmQyOXJCWFItU2dTMzcyNnNJUC0tQkZWVVhTeTJGU0JYOHFmTWh0ZmNKQUxSbXF4TFN3WURFWTVHM3RWc1p3bGJJNmtwTWwzQ0gwcEJuVVc4TjE1LUItbg?oc=5",
+        "title": "要闻解说 - 德国成近期第六个驻乌外交机构遭袭国家，波兰提议北约拦截俄导弹，美警告战争外溢",
+        "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxNeGFZaGt0RTZiVVYzSy1ybjFZUE0xVGdyMC05akhvS29LNjlTM25Jb2cxMEZ5ZW9DTW9rY0NkNmF2OEs2aUM1cGdGejZLYTdmVnJXTkdOSnhjTUZaa0ZncXJQMldKT2hmcGFIV295ZlRzb2dyRTVFUkdNalVSbFZ5ck00aGZBRnZLNjdQeVJnVXE5alV3YWZuZFhEOVRUYkNyTlBCX3ZfMWdGRm1SdFRxTlhRblk5Z3BKOVI2VlRJTFVCZ0ZScHhjSzVXQjgzdzZ5X2xseFZRLTlYQ184aGtBTlJpLVdDY2k5NjhHaWpzVnhuWGNNY21iREUybWJHQVhfS3lac1QzNFVIWHU0Z0k5V0IycERCdXNlSWxVRjJHZEQ5RUtoelBxOEExbDRlTzFJanhlRUxRNTl5a1NzMExjTkNqMWdZLTBsWHlwYWpyNUVMOGFVNzlRYnVDMnFsenI5MEVBQTBvdnFHUmNYdFpQaG5tdEItVUlKeE9LS1otSlNXUmNRcXhPNGduSW1DNXpsVUFsQlFZSURfXzQ4SmdDWjlYVkJUdFJPS3M5dFF5dzNMUWg3aC1UVWlGRHJnLUpmaFNsVnFRM1JKRGFHNGJpMi1hU1VtMkdOR2tJN3FnZ2xob0pSSkxwa2NPSzQxOVdNemJjNHBOb1B5M2s4TjBjUFVobE5uM19fNlVULTFYM0djaWFPR2pjUmZQNEQ?oc=5",
         "source": "海外媒体",
-        "published": "2026-12-03T00:32:27+00:00",
+        "published": "2026-12-03T14:33:07+00:00",
         "source_count": 1,
         "sources": [
           "海外媒体"
         ],
-        "score": 7.323,
-        "topic": "国际政治",
+        "score": 7.548,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "美媒：鲁比奥私下怀疑俄罗斯不打算认真谈判",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XNHF4TEdhWVBPMnQzMGpuQ2s5OWZmc09RYUl4NDBpSURxZlljaGpmTVZLMlNoc3VsSGhZMnFuNFBLdUR3eExSaFh0eGFZbmtXNExxeWdPSDhyWHN6T3RUUUFON3BUeDdhSjV3?oc=5",
+        "source": "联合早报",
+        "published": "2026-12-03T23:38:56+00:00",
+        "source_count": 1,
+        "sources": [
+          "联合早报"
+        ],
+        "score": 6.0,
+        "topic": "其他要闻",
         "editorial_reference": false
       }
     ],
     "ent": [
       {
-        "title": "短剧演员岳雨婷自曝：被副导发导演房间号邀戏，要求走正规流程后被贬低“在长剧里什么都不是”",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ2ZOSm9fTUY5Y20zWnlPZ3pHVnA0ZFhDUFpITXR2NUR2cl82Zmk1UkROalNycU5CX2dXeUVQTG52U1FwblRkZGh5TEJqQ0RDWlF6MXJkRC04TWNFSERvSzZReHlFV3lfeHVWNUJsVkEyeEpXS0pIbjFOUVZNLUlIWGRoRW8?oc=5",
-        "source": "新浪财经",
-        "published": "2026-12-02T05:41:17+00:00",
-        "source_count": 3,
-        "sources": [
-          "新浪财经",
-          "海外媒体"
-        ],
-        "score": 7.528,
-        "topic": "电影与奖项",
-        "editorial_reference": false
-      },
-      {
-        "title": "传奇演员迈克尔·凯恩，去世",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KeUlzVDJFSG5ELWE0T0NINzVHMXY5aVBEUDNiWEl5SThXWm44ZkxKNHpJcDY0dVV6NExxclVuSmNHSXp5TFI2X1QxX0Q?oc=5",
-        "source": "凤凰网",
-        "published": "2026-12-02T02:11:17+00:00",
-        "source_count": 3,
+        "title": "知名演员、主持人那威去世",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XQXlZWnRPOTIwMmVBUlZycEhxNXdzVTVEX0M0SGlndlphOWl3aTl0SWxvVGx1RDVIMGVQdVg3Y0FId3hvOHdWYnU4SWZ1eUY0MkY4eE8tTk9TX18zeGxUcA?oc=5",
+        "source": "四川在线",
+        "published": "2026-12-03T14:45:34+00:00",
+        "source_count": 4,
         "sources": [
           "凤凰网",
-          "央视网",
-          "新京报"
+          "四川在线",
+          "新蓝网",
+          "海外媒体"
         ],
-        "score": 7.481,
+        "score": 9.201,
         "topic": "明星动态",
         "editorial_reference": false
       },
       {
-        "title": "演员巩俐首部剧集作品官宣，由巩俐本人领衔主演并担任创意总监",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wOGxJSUV0SnFraFR0WkdKVUVBSjctM0NTRm9iQUlFRDFDMmZ6WnR0djJyTWhqQ3RDcFpZY2FUdnZxRlF4VEQ3aUt4OHNUOWVrYV9RX3d4TWk4TjNHWHc?oc=5",
-        "source": "上观新闻",
-        "published": "2026-12-02T07:25:00+00:00",
+        "title": "高珠活动明星佩戴作品怎么挑？从蔡徐坤到周也，TASAKI珍珠与钻石组合值得细读",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11S3hLRmk3elpiVEhMT2xSQzA0M1M5YmNodnFRd25DQUx6UVNpdlQ0dzRHYlNlM2o0VnFEOE9Jam55SkpxdU9ERDRIams3Mk1zeUpUQnpaXzM4WVVSTXZ4bkFQN2RkUll1dnppckh3ZjJVZw?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-03T17:05:49+00:00",
         "source_count": 2,
         "sources": [
-          "上观新闻",
-          "海外媒体"
+          "手机新浪网",
+          "新浪新闻"
         ],
-        "score": 7.374,
-        "topic": "剧集与综艺",
-        "editorial_reference": false
-      },
-      {
-        "title": "杭州新一批演唱会官宣定档！",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hXy1YOTZWaUVEUUVLU1p2UEhYOXhlX3R6cExTT1MtX0k2NnQ5VVMzTW1EV19nWWFCU3dMMHNmcWlSbUxHN2lMcTFjXzd0SzEzaVB0X1g0R085NDBIX09FRXFB?oc=5",
-        "source": "海外媒体",
-        "published": "2026-12-03T00:17:13+00:00",
-        "source_count": 1,
-        "sources": [
-          "海外媒体"
-        ],
-        "score": 6.17,
-        "topic": "剧集与综艺",
-        "editorial_reference": false
-      },
-      {
-        "title": "出道近40年只演电影的巩俐，要演电视剧了！是一个“关于母子情感关系的故事”",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV1l5eUlydTJqM1NuNDQtWVgxYkk4RThISVFZSG10UTBNbTcweF9rWjNqYWdfeTZpeWxZNVNKeElzdTZHRDBSYjdnNm90T3BtWlJMbldkQ0xFRDY0aUdQeXQxOG5jTGJvMk5aYWd0cHMyMmJYdW8wbmZPRXlMNU5qdjl4Zw?oc=5",
-        "source": "新浪财经_金融信息服务商",
-        "published": "2026-12-02T15:07:34+00:00",
-        "source_count": 1,
-        "sources": [
-          "新浪财经_金融信息服务商"
-        ],
-        "score": 6.066,
-        "topic": "电影与奖项",
-        "editorial_reference": false
-      },
-      {
-        "title": "“蝙蝠侠失去了他的管家”，英国知名演员迈克尔·凯恩去世",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQkU3UzNkVXBhcEpweU9yOEc0RjFOdmEyRFd4VXNDbmZKa2pzdG5ZYlA3M2UtM0FyV0JEdDJYODNLNnJxQ3JQWnBySGJ1QjZBNFRXczNheThHWThfUHV4cjJ2cGl4MjEwbGpveGNZcXAzQWxsWEFKWUFQTnpac01na3RjWnFnSTVUdzV2Ug?oc=5",
-        "source": "海外媒体",
-        "published": "2026-12-02T13:34:00+00:00",
-        "source_count": 2,
-        "sources": [
-          "中国新闻网",
-          "海外媒体"
-        ],
-        "score": 5.813,
+        "score": 5.925,
         "topic": "明星动态",
         "editorial_reference": false
       },
       {
-        "title": "薛之谦北京演唱会粉丝点歌《陪你去流浪》，大合唱戳中无数心事",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zdHVsc1J6bUNrRWtMcXBTVE1FY2wtMTZnUE5kcEFOUGZ4STh3Qy1mUEdCODdmNHdhWkFWOXI5bGFhMEpLWVNEaGRMM2E2VlpBM0g0dHNQYUJOLVozbjZTU2FEYzRDT0QzamJHbmYwSjhPYTQ?oc=5",
-        "source": "手机新浪网",
-        "published": "2026-12-02T14:13:45+00:00",
+        "title": "李俊昊连演出场馆也拿下……粉丝演唱会3场门票全部售罄",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wZ3M3U3VtRDZPdWU0VmhFV3AyNjRGXzI5dHpNR21FWnlhWF9WdkxhTXVGTWFaelJoaGZkWlplWmpSV0pYOE1URlFlZjF0MnBNYmU4eHVR?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-03T23:10:14+00:00",
         "source_count": 1,
         "sources": [
-          "手机新浪网"
+          "海外媒体"
         ],
-        "score": 5.743,
+        "score": 5.873,
         "topic": "音乐与演出",
         "editorial_reference": false
       },
       {
-        "title": "周渝民演唱会宣传新剧我们的蓝调时光饰演李东远",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Va3JPS1ZfMlZCVUhnakRLcnM3N2xjUFllVk1FQUtLV2xOUDBTNDFnYUxLU09XaVkyQ1NDTE05OGNkamY1YTZ3ajNpYVVNcXdoMGl0YlAydUNUa0ZqSy1tMF9rSzA1LVBLenVDRjAwYnFPNnc?oc=5",
+        "title": "周深3小时演唱会结束又赴音乐缘计划加班",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uakhpNkRmX1RNRlZVb0RlNFBzYmFKMGNKaFJZcGN1MW45aktVb0VTb19NYm9DTks3RzhNTGx3RGZ3empWdnhkRW1lQWg3VEF0MEQxYTBxc3BwZ0dwbUVhNnBZRzBGZnQ0V1ZhVXFlc0lNUQ?oc=5",
         "source": "手机新浪网",
-        "published": "2026-12-02T08:05:06+00:00",
+        "published": "2026-12-03T10:53:06+00:00",
         "source_count": 1,
         "sources": [
           "手机新浪网"
         ],
-        "score": 5.653,
+        "score": 5.844,
         "topic": "音乐与演出",
         "editorial_reference": false
       },
       {
-        "title": "电视剧不为人知的故事陈铭生杨昭双向回应",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYa2xmMjE4aXZjWmlqUVlncDBRbDFlUUgzVVhxXzRfd3RSNEQ4YkQ5UHUtUGFkQjdwaDdfNENoOXd4SkE0b0tiTUw2djMzMmtwSExHN1U5enRPWUFJck9lZFU1TmxLMmVyYWRuRXZrdlVUcHM?oc=5",
+        "title": "五月天演唱会电影港澳上映 阿信盼观众在戏院拥有摇滚区感受",
+        "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNRGo2cFpocDFSLWhGSlotTlNORDZlRnc2a0RBNnN5LW5kSHBTdmVLYW93WWViaUotNlNJX0RBQUZpZzNKUXRpdTFMOXA2OS1yUUdrVlhMVWVKMFMtUElCeFBVX1l6YnZDNFo5TUFsRktXcDBkVWVQMWREVnhnQkJtRGdlcndPeThlSFJnbWc3UDVZUFBFMWplUnZJc2s3ZnJMd3B4ek9YT1BWUTVEamJPeV9FVXoxY29ydFBIX2xNSGNNaE4zNWJBMXhoUVZWNW04eXFCQzZWNXlYaW9vSHVydDZxeC1ndVpMcGdINWdlX0tXUDZnNzYtWS1BUHp5YkJDbkl4VmdxdDNkcUxLYVVSRTFOS0dEM3Y5RGlCWG5nRzFWeW9SalExeWVETW1zNUlIQkhrZG1rZTZWdnd5U2hXLTVRWTV3LWlTTGNGNUc4YVM1SGRvS0xXS256ZkVPM3pPbjYwM2E5VlhMR1JOMWxqNXotNFM0QUNxSEhSVEFPa2V3X2ljVEhPWUc0d05oNzRPaTc2bXBBTUtQVG9QUjdrOVUwWWxUeFA5RFE?oc=5",
+        "source": "星島頭條",
+        "published": "2026-12-03T16:35:54+00:00",
+        "source_count": 1,
+        "sources": [
+          "星島頭條"
+        ],
+        "score": 5.777,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "孟子义12月综艺录制，新综开整吧东北艺人环游世界",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KT09pS083dnFwRHFNYUU2aEd1Z01JbTkyV1ItclRxLWQ1amp3OWpRdWpnV0VPMWpkbWRHZEc5VXhleVVKRDcwQ0FHZ2NYWnQwQ2laaEhockRRWE1WTjFFV2JmRGdSel9UOWc0dnR5SGRVamM?oc=5",
         "source": "手机新浪网",
-        "published": "2026-12-02T23:39:34+00:00",
+        "published": "2026-12-03T05:38:27+00:00",
         "source_count": 1,
         "sources": [
           "手机新浪网"
         ],
-        "score": 6.06,
+        "score": 5.668,
         "topic": "剧集与综艺",
         "editorial_reference": false
       },
       {
-        "title": "[中国电影报道]电视剧《疾风劲草》北京举行见面会 主创暖心分享“防骗秘籍”",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yOTVaRGRPTmZOLVVKTkh4bnVFdG9GU0p4Wmx3cTlwNGtsZHdRREp3VUVZSUxYNFRuSDRXT3Eyb2JXbG5CWU5DYkRfWGdNSk9UejZWb1lPSHJrOW9FUEd4NkJDSnhORTdMMzcwbGFzMDQyVnJDSVE?oc=5",
-        "source": "央视网",
-        "published": "2026-12-02T15:56:00+00:00",
+        "title": "#媒体原创 把演唱会搬进影院全场都是摇滚区第一排！《五月天 5525 大电影：昨日重现》12.31 跨年上映双篇章分两段赴约，每一位歌迷，都是影片主角跨年夜，影院和五月天相见！@五月天 5525 大电影：昨日重现 #五月天大电影官宣定档跨年 #五月天 （[原创] 记者：林",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05UENyN1Fya243RXJzT1ZnVWNMSTlVdFQzNldkR3dwZnV3MnlISjNObXM1UTlSaXBrM3FxSEpJd0NhNDBGLWppcFlDVU5FajIyM3FqVnJ3?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-03T05:11:11+00:00",
         "source_count": 1,
         "sources": [
-          "央视网"
+          "海外媒体"
         ],
-        "score": 6.008,
+        "score": 5.611,
         "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "上海5场演唱会审批定档",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WcXYxbUtYbmYxRmtscm9lRFVQS2Z5aEdCcVhsZnhOQ0dzVHBraWhQUHp1MTdWY28zVWtoa09kcmFRQ3loV3JnZHRUb3Y?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-03T04:00:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "凤凰网"
+        ],
+        "score": 5.594,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "知名歌手蔡琴游杭州西湖，即兴开起“游船演唱会”，网友：我怎么没能偶遇#媒体原创 #蔡琴",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWVNvT194RnZPZlh3SHBSeDBQRFN5eEY1Nms2QWdCaG9KQkhHZWhCX1l6akNicG5ONmNMTnBFOE55Y2NfeExuSGVqekdMRklkYWhUOGJWMFVNdTA0WnFqaGRtaHdyQmxUX3pBV1g1Y19WMUt2SGZRTmpXTzRwYkRlRWJLYnF3b0d6cW9PRA?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-03T14:28:16+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 5.816,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "胡先煦王安宇再录综艺 观众不代表",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05eXVpWXRTZ180VllPTGdFbURXSkNTdE9xcEFCWG5xWXZEYkxvUDhWWFl3aHo5MWh6T2JaU3pMZ1hjNGp3X0Y2UWZNTmx0dndBZEV2eHZfSm1jb2d0QmlmM0lTY3lxUlpNbTB5N1VsMkVjZw?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-03T23:33:52+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 5.169,
+        "topic": "剧集与综艺",
         "editorial_reference": false
       }
     ]
