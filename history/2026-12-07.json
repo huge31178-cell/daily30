@@ -1,0 +1,468 @@
+{
+  "version": 3,
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T02:26:46.390278+00:00",
+  "generated_at_beijing": "2026-12-07 10:26",
+  "window_start": "2026-12-06 09:00",
+  "window_end": "2026-12-07 09:00",
+  "method": "精选日报重要性参考 + 新闻媒体独立报道 + 政策民生和重大事件优先 + 同题去重与领域均衡",
+  "warning": "个人新闻索引；相关媒体多并不代表事实已独立核实。精选日报只作排名参考，不会直接复制其全部新闻。",
+  "reference": {
+    "available": true,
+    "source": "每天60秒读懂世界",
+    "date": "2026-12-07",
+    "url": "https://60s-static.viki.moe/",
+    "matching_articles": 1
+  },
+  "stats": {
+    "cn": {
+      "candidate_count": 339,
+      "feeds_available": 10,
+      "feed_count": 10,
+      "publishers_seen": 91,
+      "events_found": 294,
+      "selected_count": 10
+    },
+    "world": {
+      "candidate_count": 303,
+      "feeds_available": 10,
+      "feed_count": 10,
+      "publishers_seen": 81,
+      "events_found": 196,
+      "selected_count": 10
+    },
+    "ent": {
+      "candidate_count": 261,
+      "feeds_available": 7,
+      "feed_count": 7,
+      "publishers_seen": 40,
+      "events_found": 183,
+      "selected_count": 10
+    }
+  },
+  "source_errors": [],
+  "sections": {
+    "cn": [
+      {
+        "title": "医保新规！福建最新通知→",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05QVdONUZwMk9oaUhJTDVMaVJfNHVZRDlCSkQ2ekpPdFFLLUdqQ0lfNlNUdWVYREJHT3Y3SE1TVE9pZF9iVl9yeDVJa0RFX0JZWDFYX3JGMERQUG9jaks4RGpUSkREMTJ4YlVrUzE2RXhvQ193Q0E?oc=5",
+        "source": "新浪财经",
+        "published": "2026-12-06T11:39:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪财经"
+        ],
+        "score": 7.955,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "福建药店刷医保卡有新规 规范个人账户使用",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02WVlyVS1YVHBVY0VUWVFzbVdhcUxKdFRkYUFmbkZzNGpCMGFDN2FfNTBCbTEybnBERzVoOFgwanN6SFhvZG1Yb0twdE5QUGozX3RweldTQ2lWZEZkTjhfVmNhX3RHZ3JjSGhPazBkTm4?oc=5",
+        "source": "中华网",
+        "published": "2026-12-06T10:02:49+00:00",
+        "source_count": 1,
+        "sources": [
+          "中华网"
+        ],
+        "score": 7.832,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "第十六届中国航展明天开幕 太空人工智能系统航展首秀",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNSk4xRDVuRndEbkRpZjFEZHJZXzBKTU9oa0V1TXM0NjBpb2Y5cUVkNjdLSVVPV2lpZjlsejZNeGZJcDVDSWZ0dW45R2RSZEF1WldCUjV1bXg4Q0JKaVRZZXZvYzRucDgxSkUw?oc=5",
+        "source": "华龙网",
+        "published": "2026-12-06T10:55:24+00:00",
+        "source_count": 3,
+        "sources": [
+          "凤凰网科技",
+          "华龙网",
+          "新浪财经"
+        ],
+        "score": 7.555,
+        "topic": "科技产业",
+        "editorial_reference": false
+      },
+      {
+        "title": "社保第六险要来了！湖南明确时间表",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBMMkp5UUkwbVVHd2NEMjFYZm9wS3RtZDBYNDBBSjQ2SXlvNGxtQUtTeHo4bjBXN1ZSSTNfWHpLcXFIS29CWEtqcHgzU0Q?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-06T03:59:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "凤凰网",
+          "新湖南"
+        ],
+        "score": 7.092,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "枪杀美医保高管，行凶者量刑前发声：“我当然不是什么英雄” 请求检方判25年以下监禁",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIQVdkazJLUkE0N19VUkg4dFdtbEVWanhqeDhYV1pJemF3RG1DQjMta0JIdEpLMUFVRnQzTjlHMTlHRkVOUThmVWZmX0p2VWZPZWtsQldscG5lazg?oc=5",
+        "source": "极目新闻",
+        "published": "2026-12-06T07:58:44+00:00",
+        "source_count": 2,
+        "sources": [
+          "极目新闻",
+          "海外媒体"
+        ],
+        "score": 7.046,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743603.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-06T02:51:43+00:00",
+        "source_count": 3,
+        "sources": [
+          "中国共产党新闻网",
+          "中国新闻网",
+          "人民日报"
+        ],
+        "score": 6.856,
+        "topic": "其他要闻",
+        "editorial_reference": false
+      },
+      {
+        "title": "国务院安委会办公室对福建泉州、山西太原开展安全生产约谈",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BWGJ1amZBS25oT0Vra3BXOVRQUkhIVXdHV0U2R0pNWnYtVFNsSHZYS0xFRUxvTk15UktyOW1KNmRJdkxQWDY4bEdQazhRUzVzTFh0TkgwekRoTFFCNzIxUg?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-06T04:33:40+00:00",
+        "source_count": 2,
+        "sources": [
+          "新华网",
+          "海外媒体"
+        ],
+        "score": 7.288,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "中国航展今日开幕！“首秀”打卡指南来了",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUWEzZi1JVVVPZ1RSVzhfdnVqSGhXWEhCdjBqNW8yTzFvazNiaktLOC10VklCUncxRk1mMnlMMmkwNmkya2dBbFlwcjd6X1NUbmhkUDJNMW5CQnJHakQ2T3ZuVy1ZUDJydlEwVXMtY2U3ZGVjM0podzhkaU5tRkJmYXlBaFdod2trNWZBa20zVQ?oc=5",
+        "source": "21财经",
+        "published": "2026-12-06T22:18:35+00:00",
+        "source_count": 3,
+        "sources": [
+          "21财经",
+          "上观新闻",
+          "湖北日报传媒集团"
+        ],
+        "score": 6.506,
+        "topic": "其他要闻",
+        "editorial_reference": false
+      },
+      {
+        "title": "中国官方发布首批商业航天公共试验与中试验证平台目录",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743930.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-06T14:49:58+00:00",
+        "source_count": 2,
+        "sources": [
+          "中国新闻网",
+          "国家航天局"
+        ],
+        "score": 6.372,
+        "topic": "科技产业",
+        "editorial_reference": false
+      },
+      {
+        "title": "准确认定和处理侵犯群众医保权益行为",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0Ulg3V2dRM1hucXhBdHdQU0JxM0J1UGlQemtQTUpIWTBGSFB5QzZzTlBRN3pXc2pycUhFX3RHd2d2YUswOXp5Zm9qal9VWGU4UEY5MnFiYktUT1BWZjhOYk9IRERNTlhk?oc=5",
+        "source": "南粤清风网",
+        "published": "2026-12-07T00:59:42+00:00",
+        "source_count": 1,
+        "sources": [
+          "南粤清风网"
+        ],
+        "score": 5.9,
+        "topic": "经济民生",
+        "editorial_reference": false
+      }
+    ],
+    "world": [
+      {
+        "title": "中国常驻联合国代表团发言人就美国等国发表涉华人权错误言论发表谈话",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBReDdTNXVtMXV2Z3VTeS00Y21uYTN4WUNUSEdpQjZLNzV1M09qZVl0QmZOSVZobFlSeURXdE1jYW03b29kWGpUYUQ1LWNhLXMwUmNJYWVGN1E2XzFHT3dwWk52eU9hTnFBYXNpbkw4cm9xel93bVktWg?oc=5",
+        "source": "央视网",
+        "published": "2026-12-06T12:45:33+00:00",
+        "source_count": 4,
+        "sources": [
+          "央视网",
+          "新京报",
+          "新浪新闻",
+          "海外媒体"
+        ],
+        "score": 9.811,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "特朗普指责美联储利率过高，呼吁大幅降息",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wQ3BjS29CeEZsYmlkcC1xWGpxUUdYaTg5YWk2QzRtLVRLaXZpR0RCVGpZZkJuX1hDUEZnRnpWWVdWeEpPOWpyUXFScw?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-06T15:18:20+00:00",
+        "source_count": 5,
+        "sources": [
+          "上海有色金属网",
+          "富途牛牛",
+          "新浪新闻",
+          "新浪财经",
+          "金十数据"
+        ],
+        "score": 9.729,
+        "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "美中情局局长：普京短期内无意就俄乌战争寻求外交解决方案",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xSTIta3dLVU5wRzRfZXdOb0lmclVXWHJBQ29BQ0lkTUNWWnpfakg2ZHVwdEpzajNObzh0YW5DYldDS3dncU9BRl9rVExjWm1ISW9RTmRDZGo4bEZBQWJFLUEwaHh6a3B1TGN1VQ?oc=5",
+        "source": "早晨报",
+        "published": "2026-12-06T07:30:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "早晨报",
+          "联合早报"
+        ],
+        "score": 8.915,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "李在明夫妇正式入住青瓦台总统官邸 系韩总统时隔1672天重返",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743974.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-07T00:00:30+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "score": 8.104,
+        "topic": "国际政治",
+        "editorial_reference": true
+      },
+      {
+        "title": "伊朗：本地区所有战争贩子都在以色列",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5LdjdlMUpwWjlpeTZ0U2RId3ppT2JRaTBPb3FMNlNSal9tQW5lYVpta0c2Y3AxVHYySVhuODExOGd3Vm5HNkw5RWVrMm8?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-06T07:41:20+00:00",
+        "source_count": 2,
+        "sources": [
+          "京报网",
+          "凤凰网"
+        ],
+        "score": 7.393,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "刚刚，集体拉升！黄仁勋，最新消息！伊朗外长：伊方从未离开谈判桌！特朗普敦促美联储大幅降息！金价、银价怎么走",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0NlZtTU1CYWU4ck9rWkdla0hxaVdyV3JocHItV01TdFFrQkUxWDBld1dtS282SkZPaGpZajlQM1kwb3p3QTVxb2U5N0dvSmY5YzJoZkVZLVJjV0xHcVROQU1R?oc=5",
+        "source": "同花顺财经",
+        "published": "2026-12-07T00:01:58+00:00",
+        "source_count": 1,
+        "sources": [
+          "同花顺财经"
+        ],
+        "score": 7.216,
+        "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "美中情局局长：普京至少要到明年春季，才可能考虑通过外交途径结束俄乌战争",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOUl1UVJWWDdZRkZxTUtvY0p3Q1RUTmVOcU16M25pZjlxSHFRSmNpT3c4dVlTd3VmZGJpN3N5dXIycWhnQ3lOYXJhT2M0M0ZJM1hCSGc5ZkVOZEdDYWlwSFRBR0N4X3hMZnAtU2NQNVJNMU1KcU9EYkZnbUsxNGJlbllvbHAzazV0RkFGVA?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-06T15:07:26+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 7.356,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "白俄总统提议特朗普出任联合国掌门，机构陷入沉寂，他或能很快搅活",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb21KV3BrRFRNS1hVa0hwTW9lLUtPenkyQzd1djR4TERqODh5Z194SFFvVFZMVkpfRlNlYWcyUTBMRkIxd1ZCdzJsaTJsRVNncF9mbFlyUV9TcHN0emtFRXFDa1JPSFA0SnNjZUhpdjYyUXUtMnBBT2NPS1hWRS1lbGNKVjV0MWY1QzNvTQ?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-06T19:43:30+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 7.343,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "特朗普敦促美联储大幅降息",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aWjhVMzFjT1ZUWU5VRWs3VVZMTTlFbEhtQ2VMbmR4UlRiLU9vZG1nZ2dfV1NJcnl0Y0J1akhHMTFRMXJ0a1FqbnRPbkhoS203ZVdfTE1JSlVPMUczN3VEOHZHQWNtekd4aWRaVFBpZUxjbGt6bTdVOA?oc=5",
+        "source": "央视网",
+        "published": "2026-12-06T16:10:52+00:00",
+        "source_count": 2,
+        "sources": [
+          "央视网",
+          "新浪财经"
+        ],
+        "score": 6.671,
+        "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "外交部长菲丹：我们正竭尽全力结束战争",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11WEp1a1NXYzA0QjBHQV9yVGpNM3ZLWXdPazE4Wm9PLWpfXzZSZkxBTjF0ajJUcEhfX2JoMXFWeXBZTTM5MWppQ1ZxV1pZUExRODdOSWp5cHVlTmlP?oc=5",
+        "source": "TRT中文",
+        "published": "2026-12-06T14:20:27+00:00",
+        "source_count": 1,
+        "sources": [
+          "TRT中文"
+        ],
+        "score": 7.355,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      }
+    ],
+    "ent": [
+      {
+        "title": "薛之谦演唱会突发疲劳性失聪，左耳几乎听不到声，医生：救治窗口期很短",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVTRPOWNKY3NPcHNWcFdYLUtnTVE4NXRwN0JhYV9qX0pOZEUtdTl0eWRJRHQ2WlE3cGU3M1VXLVAzWFNZRzFXbnRUU2hpZ0g2SkZPdVE1cFJnaFVMS194QVlQNGNlUy12WHA1QmFhcnAySzZ5R2hLU0xXTzY1NHgweTFGU3pqN0ZjY0YtTw?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-06T09:12:22+00:00",
+        "source_count": 3,
+        "sources": [
+          "上观新闻",
+          "凤凰网",
+          "海外媒体"
+        ],
+        "score": 8.97,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "周深佛山演唱会现场返图|周深|深深的巡回演唱会_新浪新闻",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBrWEVWQWdmSVN1aE15RVVCdTE3eVd1TkxWM2MwNmk2REg5bzdzZE9ILTRERU1TZkZXRDV1LXJwN1NsQmFpVWlZamlybWs4NWxjdUg0TE1CVXRmVDBqTzZIUEJ1SQ?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-06T06:18:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "手机新浪网",
+          "新浪新闻"
+        ],
+        "score": 6.325,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "一张图盘点，电视剧三平台破万的演员！ ​",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1dENjQmgzYktfT25odzAzRTA5cHV0cEM4YzM2YnJuN1lvQ1hzc2dlcmktNy0xTnlid2NrTjJHS2g3Y00yV2VBZTU5VWdnYUFRUkdjMktuR1h0T3JuZ1ExcXBZSGV4SGpuY3ZhYlVRbHZUM3c?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-06T21:23:06+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 6.037,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "沙丘3首映后演员格局洗牌，甜茶最年轻金球影帝，赞达亚一年四片霸屏，罗伯特成新任007",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zemxlTUkyLWVhQXJVTk10Uk42TktkREQ1VkpHdVFmMmF5TkNuTk9XTTdST09VOHg2MEdLbzBoT2I3eHJic0IxLXE0V08zUC0xRjJETkNJb19FUm9uUHIyV3l2emN3cE1PRTgyeDVQbERieWc?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-06T20:55:10+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 6.02,
+        "topic": "明星动态",
+        "editorial_reference": false
+      },
+      {
+        "title": "第八届海南岛国际电影节在三亚开幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10743952.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-06T21:54:51+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "score": 5.985,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "徐冬冬宣布：明年退出演员行业，全家免费代言椰树",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41ZlhNeC1sOHBoZEEtR0RiemlmNFdxSmEtSUxER0t2RmM2ZF95cWxRM2V0bm8wUDNqUXRrS0x3ZnJVbG1POFFocUx1Vzg?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-06T10:17:07+00:00",
+        "source_count": 2,
+        "sources": [
+          "凤凰网",
+          "驱动之家"
+        ],
+        "score": 5.967,
+        "topic": "明星动态",
+        "editorial_reference": false
+      },
+      {
+        "title": "电影《饥饿游戏：收获日出》票房破8000万元",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Fc3hjd1o1a2s5MU96OENhcm5JUDZRUVFMTUo5NWhXOV9NVUdGZk84Vm1fZ1RuR29SV2RZRUJ2UldtVjVpZnpWRWxBUkZDTmM2S29HaHJqMTVEMWdCVnJFUw?oc=5",
+        "source": "东方财富网",
+        "published": "2026-12-06T07:27:16+00:00",
+        "source_count": 2,
+        "sources": [
+          "东方财富网",
+          "海外媒体"
+        ],
+        "score": 5.874,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "[环球综艺秀]杂技演员支雅南手握长绸空中起舞",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vNUN6ckx2NVhCWVZzMEhRMENmZnlxY2NYblNfX0habkNkZ00xYzVRZUVDWjN6M2E2aWxFY0NqYlhFYjNBbGVEbTFEcElfUGdFdElCZllpckFZYUJlOC1SdzRjRVRZWXY0SzdFOHBhMGI5bDEzX0E?oc=5",
+        "source": "央视网",
+        "published": "2026-12-06T10:52:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "央视网"
+        ],
+        "score": 5.774,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "新就业形态劳动者歌手大赛冠亚季军揭晓",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oNm1nZzdGbHBwRGV5NHlLc1FlZlU2M285YWtSYU5LVzZ1Xzktak1QSFIyMHBhM1p0VmZmZVYyTWNzSW83VVpZY1VENDN0b0RaOVlB?oc=5",
+        "source": "三湘都市报",
+        "published": "2026-12-06T15:50:54+00:00",
+        "source_count": 2,
+        "sources": [
+          "三湘都市报",
+          "海外媒体"
+        ],
+        "score": 6.047,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "[环球综艺秀]罗马尼亚杂技演员挑战高难度空中杂技",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQaEtsZkNrQ0JHRlcycE5NXzI3cXl2aUVZUFdWSXRVdC1UcUJtcWUyOGc2QXR6aHRpVXlPdG5Calh1elVEMnBfRHVJcTZaSDlvLVg4ZDVMdWdGN0xaVkUwZGNPWTY4TlpJQndXOTFTLXFYcVlOenc?oc=5",
+        "source": "央视网",
+        "published": "2026-12-06T10:50:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "央视网"
+        ],
+        "score": 5.773,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      }
+    ]
+  }
+}
