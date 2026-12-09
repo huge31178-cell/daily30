@@ -1,350 +1,467 @@
 {
   "version": 3,
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T02:28:48.483143+00:00",
-  "generated_at_beijing": "2026-12-08 10:28",
-  "window_start": "2026-12-07 09:00",
-  "window_end": "2026-12-08 09:00",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T02:27:33.514951+00:00",
+  "generated_at_beijing": "2026-12-09 10:27",
+  "window_start": "2026-12-08 09:00",
+  "window_end": "2026-12-09 09:00",
   "method": "精选日报重要性参考 + 新闻媒体独立报道 + 政策民生和重大事件优先 + 同题去重与领域均衡",
   "warning": "个人新闻索引；相关媒体多并不代表事实已独立核实。精选日报只作排名参考，不会直接复制其全部新闻。",
   "reference": {
     "available": true,
     "source": "每天60秒读懂世界",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "url": "https://60s-static.viki.moe/",
     "matching_articles": 4
   },
   "stats": {
     "cn": {
-      "candidate_count": 94,
-      "feeds_available": 5,
+      "candidate_count": 383,
+      "feeds_available": 10,
       "feed_count": 10,
-      "publishers_seen": 1,
-      "events_found": 81,
+      "publishers_seen": 123,
+      "events_found": 316,
       "selected_count": 10
     },
     "world": {
-      "candidate_count": 103,
-      "feeds_available": 5,
+      "candidate_count": 343,
+      "feeds_available": 10,
       "feed_count": 10,
-      "publishers_seen": 5,
-      "events_found": 28,
+      "publishers_seen": 99,
+      "events_found": 236,
       "selected_count": 10
     },
     "ent": {
-      "candidate_count": 24,
-      "feeds_available": 4,
+      "candidate_count": 224,
+      "feeds_available": 7,
       "feed_count": 7,
-      "publishers_seen": 1,
-      "events_found": 2,
-      "selected_count": 2
+      "publishers_seen": 50,
+      "events_found": 160,
+      "selected_count": 10
     }
   },
-  "source_errors": [
-    "聚合·科技产业",
-    "聚合·中国要闻",
-    "聚合·国家政策",
-    "聚合·重大社会",
-    "聚合·民生经济",
-    "聚合·世界局势",
-    "聚合·全球要闻",
-    "聚合·国际政治",
-    "聚合·国际经济",
-    "聚合·国际社会",
-    "聚合·影视综艺",
-    "聚合·明星娱乐",
-    "聚合·华语音乐"
-  ],
+  "source_errors": [],
   "sections": {
     "cn": [
       {
-        "title": "（经济观察）政治局会议定调 2027年中国楼市政策主线明确",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744523.shtml",
+        "title": "2026年度全国基本医保参保人数13.31亿 连续两年增长",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745030.shtml",
         "source": "中国新闻网",
-        "published": "2026-12-07T13:13:59+00:00",
-        "source_count": 1,
+        "published": "2026-12-08T10:34:03+00:00",
+        "source_count": 5,
         "sources": [
-          "中国新闻网"
+          "21财经",
+          "中国新闻网",
+          "凤凰网",
+          "珠海网",
+          "经济观察网"
         ],
-        "score": 7.828,
-        "topic": "政策政务",
-        "editorial_reference": false
-      },
-      {
-        "title": "中国物理学家黄燕萍入选《自然》年度十大科学人物",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744587.shtml",
-        "source": "中国新闻网",
-        "published": "2026-12-07T21:47:13+00:00",
-        "source_count": 1,
-        "sources": [
-          "中国新闻网"
-        ],
-        "score": 7.543,
-        "topic": "其他要闻",
-        "editorial_reference": true
-      },
-      {
-        "title": "11月末中国外汇储备规模为33841亿美元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744510.shtml",
-        "source": "中国新闻网",
-        "published": "2026-12-07T13:11:57+00:00",
-        "source_count": 1,
-        "sources": [
-          "中国新闻网"
-        ],
-        "score": 6.628,
-        "topic": "其他要闻",
-        "editorial_reference": true
-      },
-      {
-        "title": "3.8万余份孕妇血样被非法走私出境 国家安全部最新提示",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744603.shtml",
-        "source": "中国新闻网",
-        "published": "2026-12-07T23:26:09+00:00",
-        "source_count": 1,
-        "sources": [
-          "中国新闻网"
-        ],
-        "score": 6.227,
-        "topic": "政策政务",
-        "editorial_reference": false
-      },
-      {
-        "title": "中国央行黄金储备“25连增” 报7894万盎司",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744517.shtml",
-        "source": "中国新闻网",
-        "published": "2026-12-07T13:16:01+00:00",
-        "source_count": 1,
-        "sources": [
-          "中国新闻网"
-        ],
-        "score": 6.049,
-        "topic": "政策政务",
-        "editorial_reference": false
-      },
-      {
-        "title": "中国海警舰艇编队在中国钓鱼岛及其附属岛屿领海内维权巡航",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744512.shtml",
-        "source": "中国新闻网",
-        "published": "2026-12-07T13:17:39+00:00",
-        "source_count": 1,
-        "sources": [
-          "中国新闻网"
-        ],
-        "score": 5.119,
-        "topic": "社会热点",
-        "editorial_reference": false
-      },
-      {
-        "title": "中国科学院发布网传“游客有偿进入‘中国天眼’基地参观”调查结果",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744550.shtml",
-        "source": "中国新闻网",
-        "published": "2026-12-07T13:59:30+00:00",
-        "source_count": 1,
-        "sources": [
-          "中国新闻网"
-        ],
-        "score": 4.877,
-        "topic": "社会热点",
-        "editorial_reference": true
-      },
-      {
-        "title": "双休从软性期望变为求职刚需 倒逼企业调整用工规则",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744337.shtml",
-        "source": "中国新闻网",
-        "published": "2026-12-07T09:17:12+00:00",
-        "source_count": 1,
-        "sources": [
-          "中国新闻网"
-        ],
-        "score": 5.611,
-        "topic": "其他要闻",
-        "editorial_reference": false
-      },
-      {
-        "title": "法国外交部长巴罗将访华 中方介绍此访期待",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744520.shtml",
-        "source": "中国新闻网",
-        "published": "2026-12-07T13:24:14+00:00",
-        "source_count": 1,
-        "sources": [
-          "中国新闻网"
-        ],
-        "score": 5.881,
-        "topic": "政策政务",
-        "editorial_reference": false
-      },
-      {
-        "title": "开局之年新兴赛道活力涌现 澎湃中国经济持强劲动能",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744326.shtml",
-        "source": "中国新闻网",
-        "published": "2026-12-07T08:27:58+00:00",
-        "source_count": 1,
-        "sources": [
-          "中国新闻网"
-        ],
-        "score": 3.439,
+        "score": 14.226,
         "topic": "经济民生",
+        "editorial_reference": true
+      },
+      {
+        "title": "最高检挂牌督办福建宁德吉坑隧道火灾事故案",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744976.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-08T09:03:16+00:00",
+        "source_count": 2,
+        "sources": [
+          "中国新闻网",
+          "每日经济新闻"
+        ],
+        "score": 14.027,
+        "topic": "社会热点",
+        "editorial_reference": true
+      },
+      {
+        "title": "俄外交部强烈抗议日本计划在北海道部署导弹",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tTDJteGhvb05kbVRZekJtQ0ZIakhPUi15Ukx5eTV3NURBbTJMTlJLR0h3M3ZZdVJ4alkzakFaeWNMbUxpbE1VU21BR05HTFFNX21ubGNiWDBQMEtURWo1Vg?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-08T16:03:00+00:00",
+        "source_count": 3,
+        "sources": [
+          "中国新闻网",
+          "中国日报",
+          "海外媒体"
+        ],
+        "score": 9.177,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "2026年前11个月医保基金预付927亿元",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8ySXlZazFMZm9rZjdpMlZzczFGM3djRkJwMXFwdFNpenJVUWFhQnlnRmhLSlc5dmtJNnJKLWFaSGpndGNiZW5tTVd5bnVsZklEOHBzVUVSNmd5OGtOUWM4Ng?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-09T00:06:57+00:00",
+        "source_count": 3,
+        "sources": [
+          "中国新闻网",
+          "新湖南",
+          "海外媒体"
+        ],
+        "score": 8.927,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "李强同波兰总理图斯克会谈",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745242.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-09T00:27:56+00:00",
+        "source_count": 4,
+        "sources": [
+          "中华人民共和国外交部",
+          "中华人民共和国驻美利坚合众国大使馆",
+          "中国新闻网",
+          "海外媒体"
+        ],
+        "score": 8.502,
+        "topic": "其他要闻",
+        "editorial_reference": false
+      },
+      {
+        "title": "大“申”说辟谣丨警惕“社保新规” 别被谎言欺骗",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUUNHNC0wVkFGOTlPYnJJTjVHOF9OdDliM1JReEhURzRwdDRtQTZqcTNFV3E4anlLZC1PdzBSVVNpaEt6V010eUgwMlItNWZMNE0wLU9KbVcwdnFRTTN3d19qSWlDOUxteUNlTDktWUxQRW9aMExnLUhyQ1R6NXROSzljWkhFUQ?oc=5",
+        "source": "新华网",
+        "published": "2026-12-08T09:54:07+00:00",
+        "source_count": 1,
+        "sources": [
+          "新华网"
+        ],
+        "score": 8.07,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "3.8万亿社保基金迎投资新规：投资工具箱扩容，中长期增量资金配置可期",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfTFVQYjBmT0hmTXEwOFRTTEV5OGpBTWRXQTJYUjJHcGZyYmRxS2ZtSG1hVWtzb05rR0Q1R1pPRzBQZmQ5Ni1YV2xRU3EzQjRsdE1qWlV5MWhsa2pGN3JJMGNNcnI?oc=5",
+        "source": "新京报",
+        "published": "2026-12-08T12:51:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "新京报"
+        ],
+        "score": 8.043,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "川观早8点丨我国部署开展服务业发展促就业行动；2026年度全国基本医保参保人数13.31亿；韩国拟将刑事责任年龄门槛降至13岁（2026年12月9日）",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xd00wMklpMUZfMXdqU3ZOUnYyQmJ3dFlVck5CUDhCQmxYY2d6NlJQR21Ta2xmMHc3WGc1TkV0NDgwVjRlZjB0MmlxNnFQQQ?oc=5",
+        "source": "川观新闻",
+        "published": "2026-12-08T23:58:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "川观新闻"
+        ],
+        "score": 7.639,
+        "topic": "经济民生",
+        "editorial_reference": true
+      },
+      {
+        "title": "3.8万亿元社保基金投资出新规，有什么变化？",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aVjhucGZicnZkQ0MwT21wY3BvZWFlclFldWJKVUhfcmVFa1NvdGRQYlQwVktHSjdWZnVlQVN4MTlvQmFCWTM5UFN3X0lkaGdETmc?oc=5",
+        "source": "大河财立方",
+        "published": "2026-12-08T14:01:57+00:00",
+        "source_count": 1,
+        "sources": [
+          "大河财立方"
+        ],
+        "score": 7.95,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "华尔街投行，唱多中国AI股，6只半导体股获点名",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNl9hX2xodlRwTVBYSE5ueWJjdFdSRmt0aXBfZ1NGWE5PUUpmUW16Z1pVMG9JWkNDOVZPSnc5UWlNUGhHZHZEUERPVERNdXhCRUh4ZFFrb2tlNEdTMTRoSE1BT0RhNXB3OGlrYWU4REQ4T2R2d2tUVUk1TU85MWFIN2JPcFJiOU5zb29OU1BOQQ?oc=5",
+        "source": "21财经",
+        "published": "2026-12-08T09:08:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "21财经",
+          "财联社"
+        ],
+        "score": 5.769,
+        "topic": "其他要闻",
         "editorial_reference": false
       }
     ],
     "world": [
       {
-        "title": "特斯拉与SpaceX宣布终止合并谈判",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744600.shtml",
-        "source": "中国新闻网",
-        "published": "2026-12-07T22:50:13+00:00",
-        "source_count": 1,
+        "title": "[新闻直播间]太平洋战争爆发85周年 外交部：防止军国主义复活是中美共同责任",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iSDNLRVVwVGM3dGIwWW93dmFFWWlwa1ZSZFRqTUhELTN1dDJWWTBJdVE5c3czV0ZyM1lHUTEzS1NLMVhSNkVmUE1US0FuaHZxOVpVMjdSOVlXRUI0UmFDd3Y3bkk5c2ZIaHpfX0t5ZUhLLXp5UGc?oc=5",
+        "source": "CCTV节目官网",
+        "published": "2026-12-08T10:08:00+00:00",
+        "source_count": 4,
         "sources": [
-          "中国新闻网"
+          "CCTV节目官网",
+          "中国网新闻中心",
+          "凤凰网",
+          "海外媒体"
         ],
-        "score": 8.664,
-        "topic": "其他要闻",
-        "editorial_reference": true
-      },
-      {
-        "title": "外媒：伊朗方面称最高领袖穆杰塔巴未授权开展核谈判",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744601.shtml",
-        "source": "中国新闻网",
-        "published": "2026-12-07T22:51:55+00:00",
-        "source_count": 1,
-        "sources": [
-          "中国新闻网"
-        ],
-        "score": 6.039,
-        "topic": "其他要闻",
-        "editorial_reference": false
-      },
-      {
-        "title": "胡塞武装称沙特空袭也门多地 致6人死亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744597.shtml",
-        "source": "中国新闻网",
-        "published": "2026-12-07T22:12:07+00:00",
-        "source_count": 1,
-        "sources": [
-          "中国新闻网"
-        ],
-        "score": 6.009,
+        "score": 12.299,
         "topic": "冲突与安全",
         "editorial_reference": false
       },
       {
-        "title": "英国将向乌克兰提供新一批“风暴阴影”导弹",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744589.shtml",
-        "source": "中国新闻网",
-        "published": "2026-12-07T21:52:04+00:00",
-        "source_count": 1,
+        "title": "美国10月国际贸易逆差为1203亿美元",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tTVlKTFYtT0NpMGRBc3RKdjE5RFBFalc0UFU2aEd2UDRGVUVRWVFaczY3TVJmT1kwc1lxcUN4OUx0eThCNnVfZHZabEVkNjEwWmdqTHJiT2MtYVNxblp5Nm00RmVvRGJC?oc=5",
+        "source": "央广网",
+        "published": "2026-12-08T15:41:24+00:00",
+        "source_count": 3,
         "sources": [
-          "中国新闻网"
+          "京报网",
+          "央广网",
+          "海外媒体"
         ],
-        "score": 5.934,
-        "topic": "冲突与安全",
+        "score": 8.354,
+        "topic": "国际经济",
         "editorial_reference": false
       },
       {
-        "title": "韩国总统李在明执政以来首次从青瓦台官邸上班",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744295.shtml",
-        "source": "中国新闻网",
-        "published": "2026-12-07T08:35:06+00:00",
-        "source_count": 1,
+        "title": "中德举行第九轮外交与安全战略对话",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcDRQdDBicVpEeTh6SUxmaldTM0U5dUQyTDFXZ1J0VUpDSlUzRGp4YjhyZjk5cF8yYmVqemY4Yy1UUy0tZWFHM2hYenc3MkFwSXFUS193ZHJYUV9zTkFHSHV0NE9JRHJQV2lJX0puN2w3U1MtMXFFeFpwWlJfaHFRYg?oc=5",
+        "source": "人民日报",
+        "published": "2026-12-08T03:37:03+00:00",
+        "source_count": 3,
         "sources": [
-          "中国新闻网"
+          "中国新闻网",
+          "人民日报",
+          "极目新闻"
         ],
-        "score": 5.581,
+        "score": 8.084,
         "topic": "国际政治",
         "editorial_reference": false
       },
       {
-        "title": "美媒：美国拒绝日本增产“爱国者”导弹请求",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744431.shtml",
-        "source": "中国新闻网",
-        "published": "2026-12-07T11:25:17+00:00",
+        "title": "为何不邀请泽连斯基参加G20峰会？特朗普最新回应：如果泽连斯基能结束战争，我第一个邀请他",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZOXphUWlkZGZjUDVqUTUtdU4xNTFzTEtPbk5TMTB4ZEpPNFc4OTBVeDdCN0N3VzExemJUdk1VVGFqSGkyZW5fY09rZFFMNXZMT0otM0FCTGtHMkJqTmFEbg?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-08T15:56:37+00:00",
         "source_count": 1,
         "sources": [
-          "中国新闻网"
+          "海外媒体"
         ],
-        "score": 5.652,
+        "score": 7.568,
         "topic": "冲突与安全",
         "editorial_reference": false
       },
       {
-        "title": "泰国曼谷及周边7府发布涨潮洪水预警",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744573.shtml",
-        "source": "中国新闻网",
-        "published": "2026-12-07T14:56:45+00:00",
+        "title": "美越关税谈判之际，越南发布60亿“特朗普大厦”项目公告",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16RGxmWHEzako2WTdOMmVTVTl2LUMzWFNLTkxuanE3SGFxeXRvU21FcGZNTlhlc0V4cTJ1Vmt6a1lJY3FSQWRYa0pLLUNPNHhzeGRYYmVXd0tDTEd4N1VsTQ?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-08T16:07:00+00:00",
         "source_count": 1,
         "sources": [
-          "中国新闻网"
+          "海外媒体"
         ],
-        "score": 4.873,
-        "topic": "全球社会",
-        "editorial_reference": false
-      },
-      {
-        "title": "人类活动导致的气候变化让厄尔尼诺更强",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744290.shtml",
-        "source": "中国新闻网",
-        "published": "2026-12-07T08:42:38+00:00",
-        "source_count": 1,
-        "sources": [
-          "中国新闻网"
-        ],
-        "score": 4.642,
-        "topic": "全球社会",
-        "editorial_reference": false
-      },
-      {
-        "title": "以军称哈马斯三名高级指挥官在空袭中丧生",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744430.shtml",
-        "source": "中国新闻网",
-        "published": "2026-12-07T11:19:37+00:00",
-        "source_count": 1,
-        "sources": [
-          "中国新闻网"
-        ],
-        "score": 5.641,
-        "topic": "冲突与安全",
-        "editorial_reference": false
-      },
-      {
-        "title": "调查显示英国就业市场持续降温",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744436.shtml",
-        "source": "中国新闻网",
-        "published": "2026-12-07T11:39:50+00:00",
-        "source_count": 1,
-        "sources": [
-          "中国新闻网"
-        ],
-        "score": 3.366,
+        "score": 7.27,
         "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "[新闻直播间]太平洋战争爆发85周年 中国外交部：和平来之不易 战争不能重演",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XX2dIYXphZWZEcTYzLVg1WkRxUFBpcnF2V1lwdHh0T2xrVFZVUE9pTkRBczljX18xVDJDUFYzRUJqRVR6TGNrYmI0R3dHSVdsNC0ybzRjOElpYUFaekVUbFNQZzAzZnA1cnhGV2c4UmxEblVXV0E?oc=5",
+        "source": "CCTV节目官网",
+        "published": "2026-12-08T08:16:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "CCTV节目官网"
+        ],
+        "score": 7.436,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "2026年联合国水大会聚焦加速落实涉水目标",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZWJRZzE0OFJfMlRVV1l0TFdQYU0ycWVkZmszVGhnZVpSOGxwZHYybi1RTDhUUlJXVnBUNVhKLU5lUXFsd2xkaGo1Q2trNFl6c1BnUHN6bHJPdTZwdnlhalRUcHVaSjdJRG01RE9DSXhZemprdjA1ekJIMXhJcnV3TEtGVzhXZw?oc=5",
+        "source": "新华网",
+        "published": "2026-12-08T15:20:08+00:00",
+        "source_count": 2,
+        "sources": [
+          "凤凰网",
+          "新华网"
+        ],
+        "score": 6.599,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "中国手术机器人在意大利“上岗”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744948.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-08T08:35:14+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "score": 6.481,
+        "topic": "其他要闻",
+        "editorial_reference": true
+      },
+      {
+        "title": "商务部副部长兼中华人民共和国国际贸易谈判副代表凌激与英国商贸部国务大臣萨瓦尔举行视频通话",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PMlRYbmJueU83OFQ5MU92VFFCOWstREJDYXJ5U293bTVCbG9sbGp6OUszSkxvVzRYdUlCZzVCeFpoelMxSXQ4WV9Ua3V0VUVGUGxZSDAzY05WYmtxUEZRVQ?oc=5",
+        "source": "证券之星",
+        "published": "2026-12-08T13:17:11+00:00",
+        "source_count": 1,
+        "sources": [
+          "证券之星"
+        ],
+        "score": 7.059,
+        "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "美财政部制裁协助伊朗的全球运输网络",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745237.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-09T00:10:27+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "score": 6.058,
+        "topic": "其他要闻",
         "editorial_reference": false
       }
     ],
     "ent": [
       {
-        "title": "“瓦力狂欢夜”来袭 “乐见长沙”路边音乐会上演电竞狂欢",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744161.shtml",
-        "source": "中国新闻网",
-        "published": "2026-12-07T05:54:01+00:00",
-        "source_count": 1,
+        "title": "演员宋祖儿，全平台账号改回本名",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9uOFMtMEphS3B2eVhmX1lrSkJhREE5QVFFNUlzeTFpTGJnazFzZnNFQURtSmtnUXlTckZYZmpZOTFqR2IwYTExZ0lsU3c?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-08T05:58:00+00:00",
+        "source_count": 4,
         "sources": [
-          "中国新闻网"
+          "凤凰网",
+          "新浪新闻",
+          "海外媒体"
         ],
-        "score": 3.871,
+        "score": 9.113,
+        "topic": "明星动态",
+        "editorial_reference": false
+      },
+      {
+        "title": "电影《悲惨世界》总票房破1000万元",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SS2tKdVR2b2dsYnVORy1GcHJ4OEFXQnAzRjNVc0IySWZNLWw4NS1VaVl0OXpCaVdlX1Rnb0FPSmFKeFhRczlXU0h3OTV1SWtNRkYzNE9jQ09ObzZvSG5RLU5ETGhoQQ?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-08T10:02:29+00:00",
+        "source_count": 3,
+        "sources": [
+          "新浪新闻",
+          "新浪财经",
+          "海外媒体"
+        ],
+        "score": 7.612,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "海南岛电影节金椰主论坛：AI时代，我们还需不需要电影？要怎样拍电影？",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56WFMzNFNJNnczdkFkVHZKbVpCUlNLWHBDTmZXbmttckRibk55NUI0dDZNbm5pN0publVjZEx3UFJCRUZHOHphb0dOUi1IcUk2RUh4ZlZB?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-08T05:06:14+00:00",
+        "source_count": 2,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 7.53,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "首个卫视跨年演唱会官宣了 江苏卫视濠江之约",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpUGhDT1J2STE2RmJjaTZSWE1DOVZtNndKdjRaVWdvbXdWMTBsdjAzNWNZdHF4OXFRV01SUDM3Y3Fwa1hWaWdSZ0pJc2lxelptVHRqWVRIbUEzbGhMbmJ5b2lmZ01xQTRvYmViUl9LekRacF91?oc=5",
+        "source": "中华网娱乐",
+        "published": "2026-12-09T00:59:13+00:00",
+        "source_count": 2,
+        "sources": [
+          "中华网",
+          "中华网娱乐"
+        ],
+        "score": 6.74,
         "topic": "音乐与演出",
         "editorial_reference": false
       },
       {
-        "title": "新就业形态劳动者歌手大赛总决赛冠亚季军揭晓",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744072.shtml",
+        "title": "歼-35A真机最新实拍！明星装备带你解锁全新空战模式",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxcVJtd2xHV1BJNVlEZW83QmNadkdyQjFSOHpoUnk0QU03UTRTNjNfSmJRM0dsTU14d013ZmpITi1jYjJVVWNjQkc2QXVHbVJyQndGbE5FM2RraUVtdms2V2tQX21OcWdl?oc=5",
         "source": "中国新闻网",
-        "published": "2026-12-07T03:04:12+00:00",
+        "published": "2026-12-08T23:37:24+00:00",
+        "source_count": 2,
+        "sources": [
+          "中国新闻网",
+          "央广网"
+        ],
+        "score": 6.26,
+        "topic": "明星动态",
+        "editorial_reference": false
+      },
+      {
+        "title": "又一部电视剧在杭州取景拍摄 出门偶遇明星的概率加大了",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdnJFNkZuWEZBS0NDQTJjSGJUakdqX1dxSTdKZ3VaX0hvd3llVE52M0xFc2NrVjM3eHRPVWNxcFVRT3JpNTc2T2FpQzVpeW03Zk5rX0haZV80VExnbHdoeUhEbllDdFliS0t5WTM3bHM5OUJmYTBjTmlaOUxQajBBZg?oc=5",
+        "source": "杭州网",
+        "published": "2026-12-08T23:10:52+00:00",
         "source_count": 1,
         "sources": [
-          "中国新闻网"
+          "杭州网"
         ],
-        "score": 3.8,
+        "score": 6.223,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "《后会友期》小卡上线即售罄，综艺也开始做粉丝经济了？",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ha2tsOXYyVTV4azN5eXlQemVmemVtOTdTa1ZIb1otS0VqT2ZrSllSbzJReV9WLTg0WnFSbERmWnkxMVRqX1pEZGg3VUFmdl83WHAwSWJxUENEZF9vc05ldzZMWHhDNzRhdW95Ty1ybXpFb0NuUklKd3JvQ21NcGc?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-08T23:59:33+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 6.175,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "王源跨年演唱会追加呼声不断，岁末音乐之约一票难求",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sTk1LSEhhWGFwRm5CcTg0bTBWYUtwdDhVck1PNnpxQkd6WXgySHhIQm5qOGlOZEZ0TnhTRExBNFY0YVozdmtzWUZ4cGNCTHN6SHhGSnR3SjlTeUpFTEdfeWFjN2JiWWNZeDIzN2ZCNlVBQQ?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-08T22:30:27+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 6.044,
         "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "王俊凯演唱会电影预售票房破1000万，映前4天点映及预售总额破千万",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WX1RXZUFXRkd0X3RxRmw3cVZrUFVQOEpQaHVZazduQTd3cGZlRXhLaFB2dUN1VTVrUGxOb3FNSm5lS3BMbnczY204eG5UM0l2TGpsbXFTUXhpQjhXbEFxSUlkLWI2dmk2dUtyaTNLaHE?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-08T19:44:36+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 6.133,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "电视剧此刻的生活最新解说：唐嫣、朱珠、古力娜扎新剧",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0Q0NEMmtMclNBV1MtYzlpWFVfQXRGR24wU1NlS29ONHYxNzEzRU5RYVNQWk5CRTFjSlQ1a082SThPbExiYlZaaGNra2hRSUZLRWF3eDllY1p1Yld5bXZqQnc1S1I2SWxqZm9ablZnMzEwdVk?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-08T20:58:54+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 6.071,
+        "topic": "剧集与综艺",
         "editorial_reference": false
       }
     ]
