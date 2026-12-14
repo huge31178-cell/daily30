@@ -1,42 +1,42 @@
 {
   "version": 3,
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T14:27:57.607588+00:00",
-  "generated_at_beijing": "2026-12-13 22:27",
-  "window_start": "2026-12-12 09:00",
-  "window_end": "2026-12-13 09:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T15:39:59.628482+00:00",
+  "generated_at_beijing": "2026-12-14 23:39",
+  "window_start": "2026-12-13 09:00",
+  "window_end": "2026-12-14 09:00",
   "method": "精选日报重要性参考 + 新闻媒体独立报道 + 政策民生和重大事件优先 + 同题去重与领域均衡",
   "warning": "个人新闻索引；相关媒体多并不代表事实已独立核实。精选日报只作排名参考，不会直接复制其全部新闻。",
   "reference": {
     "available": true,
     "source": "每天60秒读懂世界",
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "url": "https://60s-static.viki.moe/",
-    "matching_articles": 5
+    "matching_articles": 0
   },
   "stats": {
     "cn": {
-      "candidate_count": 171,
+      "candidate_count": 63,
       "feeds_available": 10,
       "feed_count": 10,
-      "publishers_seen": 72,
-      "events_found": 134,
+      "publishers_seen": 34,
+      "events_found": 54,
       "selected_count": 10
     },
     "world": {
-      "candidate_count": 179,
+      "candidate_count": 107,
       "feeds_available": 10,
       "feed_count": 10,
-      "publishers_seen": 61,
-      "events_found": 134,
+      "publishers_seen": 51,
+      "events_found": 81,
       "selected_count": 10
     },
     "ent": {
-      "candidate_count": 145,
+      "candidate_count": 111,
       "feeds_available": 7,
       "feed_count": 7,
-      "publishers_seen": 39,
-      "events_found": 91,
+      "publishers_seen": 42,
+      "events_found": 75,
       "selected_count": 10
     }
   },
@@ -44,434 +44,419 @@
   "sections": {
     "cn": [
       {
-        "title": "2027年居民医保个人缴费标准公布",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhTjVfQ0JqUlI0b2UydGNwcm1TNG9uYmtNRl9ia2ZQZmVRRUVxT2dJeWViQlhzNzFTV2o5TjdHZV93N0NGZnJHUDhhMGptamF0X2hENjZWSE9reWNicXpkdQ?oc=5",
-        "source": "盐城要闻",
-        "published": "2026-12-13T00:10:00+00:00",
-        "source_count": 10,
+        "title": "抗议物价上涨 意大利示威民众与警方发生冲突",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Qci1kLURrNERyNDZKMlh3STlQY2VDVDBfQ3JHWWxpZkFpRjNyYnRVU0x5c1VxMnQ2bmxiazFLMGdJRE4xZWltcFdHX0F1Q2M?oc=5",
+        "source": "新蓝网",
+        "published": "2026-12-13T12:09:00+00:00",
+        "source_count": 4,
         "sources": [
-          "21财经",
-          "上观新闻",
+          "京报网",
           "北京日报",
-          "四川新闻",
-          "央视网",
-          "川观新闻"
+          "新蓝网",
+          "紫牛新闻"
         ],
-        "score": 14.391,
+        "score": 10.213,
         "topic": "经济民生",
-        "editorial_reference": true
-      },
-      {
-        "title": "职工医保个账有望买商保产品",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yVWJSdS1aYjJFN1p2eGcxaEZ6dDcyUmdzMnhGS0xYWmNKdG5QQ256VmdYU01NTW9oY09JbXJjQWk0bWFHMjg4ZTI2OUQzMS1vOXFFWEVJcE5aRjQyTG93?oc=5",
-        "source": "北京商报",
-        "published": "2026-12-12T04:26:00+00:00",
-        "source_count": 4,
-        "sources": [
-          "中国宁波网",
-          "京报网",
-          "北京商报",
-          "海外媒体"
-        ],
-        "score": 13.9,
-        "topic": "经济民生",
-        "editorial_reference": true
-      },
-      {
-        "title": "2027年新增107种药品可由医保报销",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3MnRkcmxNM3Q2UDY3Z0hnci1LX243TC1JcTJ3OGlZR0t6dmVtVktqVXdXQ3dDWFNvbU9wZ2NMdVpHWXhycF82NTVwZEJtel9XaVl2VHNadmhKMDI4TC1vNg?oc=5",
-        "source": "东方财富网",
-        "published": "2026-12-12T06:56:53+00:00",
-        "source_count": 2,
-        "sources": [
-          "东方财富网",
-          "海外媒体"
-        ],
-        "score": 10.787,
-        "topic": "经济民生",
-        "editorial_reference": true
-      },
-      {
-        "title": "2027年居民医保个人缴费标准明确为400元；新增107种药品可由医保报销；职工医保个账有望买商保产品",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbWdJemZ3aHcwRFdjdEtOc2FsdnV2R09ONkJ4QVdxY0lXRjhfbW9aVXREV25CTGJ6OWppWUgwUzlmeHZWQ1htSDRZeE9ycHBseUFZeHpHMlBNRkVyd3V1WUJ2VkdqY09mSjhqeHk4Z2VtaWpBcVNoR3lKM0JCdll0RmVDTFBLeklKS1lzSA?oc=5",
-        "source": "21财经",
-        "published": "2026-12-12T02:59:00+00:00",
-        "source_count": 2,
-        "sources": [
-          "21财经",
-          "凤凰网"
-        ],
-        "score": 10.373,
-        "topic": "经济民生",
-        "editorial_reference": true
-      },
-      {
-        "title": "全国人大代表高子程：建议给予有机农产品税收扶持",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HRG5mbFpWZFFoek9UTDF4b1BMOXc4YkxwM0liRU1KUl9BRXh5THBZTWFLMzAxaWdtVjlGVkxnMGJSSGswTGs5aWNSdVNwVTg1SlNERW1ybzlCOElaUWtzUkc5aw?oc=5",
-        "source": "新京报",
-        "published": "2026-12-12T08:00:00+00:00",
-        "source_count": 1,
-        "sources": [
-          "新京报"
-        ],
-        "score": 7.802,
-        "topic": "政策政务",
         "editorial_reference": false
       },
       {
-        "title": "扎堆梁杰财老家，流量蝗虫几时休",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZzBVejlpVlpzRW5VWEVkemRPYllaZkQ1dS1tRzJRd3Bnd3FFOFY2ZU8tajg5a3JlU2g1UVdYQUFZalJEVU13NmJFVGlIUnZveDVSUlpFSzB3dm1mRlFvUS02cUpVQUpWMWxILXh5NGI1cTZTRGxmb05aVlljZVplMHI1X25mUWRV?oc=5",
-        "source": "海外媒体",
-        "published": "2026-12-12T01:48:00+00:00",
-        "source_count": 4,
-        "sources": [
-          "京报网",
-          "新浪新闻",
-          "海外媒体"
-        ],
-        "score": 7.762,
-        "topic": "其他要闻",
-        "editorial_reference": false
-      },
-      {
-        "title": "国家医保局：2027年居民医保个人缴费标准明确为400元，实现个人缴费标准连续3年不涨",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LRXhERjBBVE1jU1Ywd0tKcEdudGJXY1k3dHVDSVFjaTgtOTZmUlJ5VHBNNTR0Q2M3R0lSdGJqRUczSGNXY1lEZmhOVm84d2xYTWxuTDNMVVdRYzV4VzFVTg?oc=5",
-        "source": "海外媒体",
-        "published": "2026-12-12T03:38:00+00:00",
-        "source_count": 1,
-        "sources": [
-          "海外媒体"
-        ],
-        "score": 9.088,
-        "topic": "经济民生",
-        "editorial_reference": true
-      },
-      {
-        "title": "越山海｜“洋创客”AI在中国",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CQXl6b2ljWkhQaVJrT2htOU9aZGNkYW5BRFZJRG9ENkZDbUpmVHJPMjV4eUhvbkViSGo5bWVxSUoxOEF1Rzd5RVkwbVB2OGVMTlY0LXF6RmZlYWhMbGhpZGdR?oc=5",
-        "source": "中安在线",
-        "published": "2026-12-12T15:28:15+00:00",
+        "title": "2027年居民医保个人缴费标准公布",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1lX1VkUjdvQTJhbWFZWDJ5eWZDaXRBTjNmbkNhRGJXb3FfcV9TSGNKcGxGUC1BZVhfVTNuSmF2XzR2SzNiYnJBQVhwLXQ?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-13T11:29:25+00:00",
         "source_count": 3,
+        "sources": [
+          "京报网",
+          "凤凰网",
+          "海外媒体"
+        ],
+        "score": 8.719,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "我国开展个人医保云建设试点",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uTjhkYVRHMTBkQUE5S3BpSDAybWZKRUk2QWx0TldHWnRialo3Q3NwSmFja21PZnBfVF9fUEJveTZuT3llcHVnb1NCcnc1bjY4bk50QmxlQW91VmRkaTFGR1BTWmJ5aXBsSmJqYm9GX2hQUEpwRi1mZ2RzRQ?oc=5",
+        "source": "中国日报网",
+        "published": "2026-12-13T05:56:31+00:00",
+        "source_count": 2,
         "sources": [
           "中国日报网",
-          "中安在线",
           "凤凰网"
         ],
-        "score": 6.411,
-        "topic": "其他要闻",
+        "score": 6.972,
+        "topic": "经济民生",
         "editorial_reference": false
       },
       {
-        "title": "三部门优化调整平潭综合实验区货物进出口税收政策",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NekM2bE9Ib2ZhWmtwaE84RzBOR3ZONThPMlNtUlg1RXUzZ3hEZHRXWW9WYkhHaW5Ga2kyQUJYV1RfNktDbjd5SC1kVFJVRnlqR1hiTTJPUHlwWWFXcEFwMkJZbktMUE9ZcVpQOFln?oc=5",
-        "source": "海外媒体",
-        "published": "2026-12-12T11:04:01+00:00",
+        "title": "“当下医保政策释放的信号很清晰”",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iQ1h5X3AzbGFRaWJKY19uVG1fR0tVU1pJYzk4dlJWLVdZOHQ4NVo1QXF0MHM2N01HTks2bC1UaVRnR3ppYk05blhCZEdPVDBrNGhXS3Q2SV9aRFEw?oc=5",
+        "source": "上观新闻",
+        "published": "2026-12-13T09:36:00+00:00",
         "source_count": 1,
         "sources": [
-          "海外媒体"
+          "上观新闻"
         ],
-        "score": 6.397,
+        "score": 5.375,
         "topic": "政策政务",
         "editorial_reference": false
       },
       {
-        "title": "今年医保“成绩单”如何明年工作有何重点",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rUEpmRmh6SVVhT0p0Y0ZBelBKNkVwQnFOckdRNFhzaVFmN2o4ekpWemJnXy1FMFB4N1Nwb2NoeVpXdDJNZ05LLVh5a1B3QQ?oc=5",
-        "source": "海报新闻",
-        "published": "2026-12-12T22:17:00+00:00",
-        "source_count": 3,
+        "title": "石楼县医疗保障局开展医保政策进商铺、社区宣传活动",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM2xKdmdMSTNyUnhlNkZIaGI0UHdrektwc2J1dEJfNHhGaWVpNExxOU5IV2Uyck1wR0VMeU9CcUF0X25uNUVXLUZjQ1hNM2p4X3NlZnNRVnRteUQzWmtXZ2VNTHE3SEJiQWE0VlM5bms4VVJyUkNBREFxWXVjOHNyaVpVM2tlaFJt?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-13T02:54:17+00:00",
+        "source_count": 1,
         "sources": [
-          "CCTV节目官网",
-          "上观新闻",
-          "海报新闻"
+          "海外媒体"
         ],
-        "score": 8.866,
+        "score": 5.278,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "中央定调楼市股市，同提一个字",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UdWExVEJ5anFUcGs2X0pteUpZcWFBMGw3WE4zXzdOZkJQYTNiYkJ6bGs1dVBLY0pka1ZQdHQ3U1AybG1aaEd5YUdmcWdia2NoSVRkdVJ5TmlWel9w?oc=5",
+        "source": "光明网",
+        "published": "2026-12-13T12:24:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "光明网"
+        ],
+        "score": 5.266,
+        "topic": "其他要闻",
+        "editorial_reference": false
+      },
+      {
+        "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvUjhlYTlHMzFnQkJhX2NYeS11QVZJVTlxM0NQN3pZZ3NiWTIzSEN0ZlEzMDZBcmpHRE81eUlZdXNfMUNxMkZqZVJKUzdxTXdIZnAtMEVOSWJnRzdQSzJWcTBFUlpfZEJSbDdncHpEMHBkQXd6RFE?oc=5",
+        "source": "北京市人民政府门户网站",
+        "published": "2026-12-14T00:04:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "中华人民共和国外交部",
+          "北京市人民政府门户网站"
+        ],
+        "score": 5.086,
+        "topic": "其他要闻",
+        "editorial_reference": false
+      },
+      {
+        "title": "2026中国-东盟人工智能艺术国际学术年会举办",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnQTVXZDlrS1cxamtpYXh3U3hrUERJRG8tazQ4VlF0eDlLdkNyVEpJeGQwQktqYktLRjY5VjllOTVMUkI2UVBycjRTODRRZmVVY05KV2RYeVpBSU04VWdoQ3hqUEpiOUdaMWk0?oc=5",
+        "source": "中国新闻网",
+        "published": "2026-12-14T00:41:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "score": 4.475,
+        "topic": "科技产业",
+        "editorial_reference": false
+      },
+      {
+        "title": "准确认定和处理挪用医保基金行为",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03dEx4NmtHYmF0TXlMMFNQNjdKdG9HdjJEYkF4NS13anROSklIWDNpTWFrYkRya1k5TWtjd2FjWmJuREktbzZ4cFBhLUJTMzZsR2dzVHA3U0V6S2lVVWVjc0pMdGhHTERO?oc=5",
+        "source": "南粤清风网",
+        "published": "2026-12-14T00:53:32+00:00",
+        "source_count": 1,
+        "sources": [
+          "南粤清风网"
+        ],
+        "score": 5.888,
         "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "要闻分析 - G20 ： 习近平等世界领导人陆续抵达佛罗里达州， 俄乌冲突、人工智能管控等议题受关注",
+        "url": "https://news.google.com/rss/articles/CBMi1ARBVV95cUxNRXN2ODNLVWJYdnBZNmZBTU9mcG1iektDVklkNHRST0tMQmE4bnAxWjYyb05ONGZNUVNrdnN6ZTVoZ1JoNzljd1pJRjJNUGcwSFVsSE5kZFNUMDFCZ2FKOHE1bVpkVmtxYUJDV0hJSGRXRWxmZkt4b3BJcjd5T2lTdW5KUDZyUUdfVVpmVjg3N292bS1ybklBTlNYQlVJakVQZk5SNFZGeERKMDBMbDhhRGRidXRySDl5bTVxNl9OUkRmRlg3bmp2OFpGMXRuWjREaURfVHlDNm05ZUY3b2JzdGctNkZUbVhFN3AzbkswWXFKTzBsdEE1Y1RIUjZnNVQ1aTBKTkFzYWE1UnBpVEZfd3BzaFVxZWgxMXZqOUQ3TGVabEJrcWVuSUNxUzZDcVJ6UGppU0pwMDRhbXN2bld1NF9RbG9IQ2c4R2dsSmI0WktvbVhSajNXaTktZjV4VGx1UktTczZqRGxsRjVuQ29obWhhU0hHTnVKNTRTT1FNQ1h1NEh5NklZMGFxTTRSM0VKWjkyNVg4U2JNVVZkTUp3S3JtT0p5MnlBSE5ydjE3MU9mdEhabDJEWGc5U3FGNHZWS1JVY1hha19YdHdjZy1VQ0wwa2dRb2NMLUxYYVJJRTVCME80ZE5JeDd5dUpwZHcyWVZTemlTU242b3BLSDZxMklIWGNsZXlsUnFmNU03R0YwUzJsNDNad3Buc19LVENrTU1BLWViQldCOUdIekRBSDAzaHZBc2dHZlU0cUdBSEQtRkF2Q1UzSTNCSWtvZnBoTUpYTA?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-13T23:47:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 4.332,
+        "topic": "科技产业",
         "editorial_reference": false
       }
     ],
     "world": [
       {
-        "title": "普京提议俄乌节日停火 泽连斯基：支持提议",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdW9wbnhhZlFfQkI3VTlrVjh4MnJhT2hZRHJuQUxYWVNoM3BPMEJhSnNNRVBGNFNBTkVTVUREUGtRS0k1MGNPMzBXQm9ab2hZbEVZczh6UXJFY3hWUjFpUTduTUhkN2NTSUl1WXloek5RcDFiV3RlRFY5UkRMUHhjWXYyaDc5Tm4w?oc=5",
-        "source": "海外媒体",
-        "published": "2026-12-12T08:21:14+00:00",
-        "source_count": 4,
-        "sources": [
-          "凤凰网",
-          "新华网",
-          "新浪财经",
-          "海外媒体"
-        ],
-        "score": 10.427,
-        "topic": "冲突与安全",
-        "editorial_reference": false
-      },
-      {
-        "title": "习近平主席为全球经济治理把脉开方",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xcFJ2S3M4ZUdVNGdHcWJuUE1QT3RmM0txSGR5R182R1FCN2hSUWNCc2NtdUFkQVVsMFZzc1JqUUdUOXo3c2FYamdabnNtLU1QTDBCUUNXdDlWd0hlaEFCekc0ejktckJj?oc=5",
-        "source": "中国新闻网",
-        "published": "2026-12-12T02:14:26+00:00",
+        "title": "中国人民抗日战争纪念馆举办审判日本战犯专题展",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xYTBscUU0bG1HVXJRYkVFQVlNWjZqYjFvTEhvNS1PRVppN01NRWN6VTJZWkJPVFg2WFl3SkJObkhPVGZwcmgwVTIxQ2xmVEQ1aDdUeXZGc2hVSmRzQ1FPSw?oc=5",
+        "source": "光明网",
+        "published": "2026-12-13T21:10:00+00:00",
         "source_count": 5,
         "sources": [
+          "东南网",
           "中国新闻网",
-          "中国日报",
-          "凤凰网",
-          "哈尔滨广播电视台",
-          "海外媒体"
+          "光明网",
+          "新京报",
+          "新华网"
         ],
-        "score": 9.398,
-        "topic": "国际经济",
+        "score": 10.776,
+        "topic": "冲突与安全",
         "editorial_reference": false
       },
       {
-        "title": "外交部介绍习近平主席出席二十国集团领导人峰会安排",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkLU5iMDdoOGdQLXdMUTYtU3I5b0VwNXZUd09Zc3p0ZE5FVDVxT1phM2V4NDdESkxFdUlPM1VVTWFwMmMxdXk5VG85Qm5DMkhfRjQxbjhkSy1aNjh1QUhKbnFqdkVyZw?oc=5",
-        "source": "每日经济新闻",
-        "published": "2026-12-12T14:59:00+00:00",
+        "title": "联合国秘书长就塞尔维亚军工厂爆炸事故发表声明",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84WFIzdUEwR2R0SjRXR1JTRm1PNkZ6RFh0ZWNVVjZfX3BOT0pBRDhUbFZ3QmFHcEdRNlZ6Z2R1MUFXcEZUZ19TTVQ3SEdoc0wwX0duUlREZGpOYzN3SGRUSERyTGY?oc=5",
+        "source": "新京报",
+        "published": "2026-12-13T23:27:00+00:00",
         "source_count": 3,
         "sources": [
-          "中国日报网",
-          "人民政协网",
-          "每日经济新闻"
+          "凤凰网",
+          "新京报",
+          "新浪新闻"
         ],
-        "score": 8.184,
+        "score": 8.307,
         "topic": "国际政治",
         "editorial_reference": false
       },
       {
-        "title": "人物｜AOC放弃竞选美国总统转战参议院，2028民主党进步派谁来领跑",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rcE9oLUNBaW52YnFVaFhGYkdHcWUxOXY3RVVWZ3ZQY0g3cllYS1dTdDNNSkg2ak5za2puRjVpOUNpY1RMbm1UaE9TbVM2T3VMbmVkb1Aybk5zb0tId05xdg?oc=5",
-        "source": "海外媒体",
-        "published": "2026-12-12T23:42:00+00:00",
-        "source_count": 1,
+        "title": "大国外交进行时丨习近平主席乘专机抵达迈阿密",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kQ213bS1HN1J1WlpNMGE0NV9DZm11MEY5QTFrbHVpVHNES1drREhoNDNNY05lSms4VzJNS0xpbFo4cWs4ZG52VVpmaTQ4V0gtaG1Id3U3QlR5NUVEWC1BQmdFV2w1OVlwNE1oQVA1S3FzU28y?oc=5",
+        "source": "央广网",
+        "published": "2026-12-13T18:12:38+00:00",
+        "source_count": 3,
         "sources": [
+          "央广网",
+          "央视网",
           "海外媒体"
         ],
-        "score": 7.461,
+        "score": 8.231,
         "topic": "国际政治",
         "editorial_reference": false
       },
       {
-        "title": "伊朗外长：已做好战争外交两手准备",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BWUNYeER2alo4cS1qU0FQZlRkX216aHp0UFVDbldGRW9FZ1RRNVBlZVRwMjRRNFJMWEhIZkR5RVdyTEhpZ3ZjYnQwNmR0cG9xY0w4c2JzWTlEYTJVRWZJdg?oc=5",
-        "source": "海外媒体",
-        "published": "2026-12-12T13:38:27+00:00",
+        "title": "普京视频出席迈阿密G20峰会 欧洲领导人称将留在会场并谴责俄对乌战争",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoRmszTnhnSmc5RW1CdDBhSlpFbUF3TG1Ec05yMEdCWkpiaG1PVllSN3RvVjNRQV9VbDNqVDRlT05tMFhsbnRKZ3hOUmpEUmJfWFE?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-13T23:59:23+00:00",
         "source_count": 1,
         "sources": [
-          "海外媒体"
+          "凤凰网"
         ],
-        "score": 7.334,
+        "score": 7.485,
         "topic": "冲突与安全",
         "editorial_reference": false
       },
       {
-        "title": "日本政府强军扩武引各界担忧：“战争的脚步声正在逼近”",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtTHNtS2R5T0xQX2lObmZNTHNrLXdnaFdqWHRUdmJNQjd4akdpLXVteERIS1U4Y1BIRHF2Vld6dUU5RHg3UjBlbW51QmhMbWpQcGQ5WWhsbjl0eVZmbGlTMkVVNjBtRXJDWk11MWpDaGNaQQ?oc=5",
-        "source": "京报网",
-        "published": "2026-12-12T06:03:00+00:00",
+        "title": "普京视讯参与G20峰会商讨俄乌局势 特朗普促泽连斯基赴莫斯科直接谈判",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tVWhIdVUybkt0U0FJOTJjanNIVmJzQUNfa2dtVXdpcFE3QmRLeXpKSG1rNXg4dTV3VGVXZkk3eDhjMS1fcTV1RU5ZaDRRYm84NGJVNXNWQWNSOG9pQ3NjNHFKc2tua0lKVXhmYQ?oc=5",
+        "source": "早晨报",
+        "published": "2026-12-13T23:35:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "早晨报"
+        ],
+        "score": 7.479,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "大国外交最前线丨习主席抵达迈阿密！和中国驻美大使一起去接机",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lNG9kRU84S2lwWXV0ZTRBeGpidXI5Zm1lOTZnR2FBUHktNmFQbFNyYW11RGk5UTFnbmxuWHo2YkhhRExXRnZCQ3A3eE1LY3lQTF9ha3FxckNMR2tBZlBQTnhWUnVxRUtmZmlWd085Snc5Y2ZyWGNQWQ?oc=5",
+        "source": "央视网",
+        "published": "2026-12-13T23:30:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "中华人民共和国驻美利坚合众国大使馆",
+          "央视网"
+        ],
+        "score": 6.658,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "中国人民抗日战争纪念馆举行南京大屠杀死难者国家公祭日同步悼念活动",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GeVlDMXFNMDNDLUdnTW9zY3FSNG1IcHN6bXlYT0tzTHZHSGlQRWtZa3MzUjRUelFtRy1Va0lZeVQ1QU5zWTZOVEthS1N1a0hpYXNkX21JU01vRlB6ZmZTcXBpYlMzczlSa2t5Z09adks?oc=5",
+        "source": "中国新闻网",
+        "published": "2026-12-13T11:33:27+00:00",
         "source_count": 2,
         "sources": [
           "中国新闻网",
-          "京报网"
+          "海外媒体"
         ],
-        "score": 7.224,
+        "score": 7.304,
         "topic": "冲突与安全",
         "editorial_reference": false
       },
       {
-        "title": "美联储，大消息！",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVFVWUHhzSE8wNE4xQzJHM0FPWFllSWtCWEpHVHBkRGJEdFJYQ2h2MUpsTlljMjd3TWZxb0xDUWhGQkJtV3lvS2JoM3UwSVdHYTBqcXpQcXFnWnY2VkxUTnRudU12SVFzMjd3bHhWS3htc2VnWTBZOGp1T3pYLTRUR09oQWg2ODVBSEMtNA?oc=5",
-        "source": "21财经",
-        "published": "2026-12-12T11:55:00+00:00",
-        "source_count": 2,
+        "title": "从APEC到G20，全球经济治理的中国答卷",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tVXprNjNTV1kzbU5KSGxFV0l0dFdwUVR0UGtHVVVhMmxUVUtNZkRISmpPSm9nN2R4MVhNVGo5RlV6aGlGOTBTYTlhM1VqLThpS05BMkdXQUE0VUVqd3lscjFxbWtScENyazRyU0diTjFuRkg1eC05UHBYcDU3Q1k?oc=5",
+        "source": "人民日报",
+        "published": "2026-12-13T22:10:35+00:00",
+        "source_count": 1,
         "sources": [
-          "21财经",
-          "海外媒体"
+          "人民日报"
         ],
-        "score": 6.389,
+        "score": 5.169,
         "topic": "国际经济",
         "editorial_reference": false
       },
       {
-        "title": "特朗普喊话要求降息？美联储理事：总统的邮件“我看完就删了”",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE51RXhMTENvV05LOFJYOExRZFVkYlNvNUczcDh6LVpIX1plSmpoeU5XT0xZaVZGUmp2RFNMVl9hbjdiSC1BN1IyTw?oc=5",
+        "title": "美联储又一官员“放鹰”：通胀仍太高 AI并非单纯市场泡沫",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE56ZUtKaS14V21BSHZxQU1teWVjMm1mbjl2UVFmd295YTROVFlXVkpBWHV4aGpOYm1mUHM3X3FlaGhLN1pORXNMYw?oc=5",
         "source": "财联社",
-        "published": "2026-12-12T02:02:00+00:00",
+        "published": "2026-12-14T00:14:47+00:00",
         "source_count": 1,
         "sources": [
           "财联社"
         ],
-        "score": 6.945,
-        "topic": "国际政治",
-        "editorial_reference": false
-      },
-      {
-        "title": "外交部：日本部署远程导弹再次暴露“再军事化”动向",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CS3JCcldDZ0p2b0NsNlFyekZNSllSUVJKUzBjSGxmNGF0VWxTQkZtcU1DTGRxYlQ0aTRMcXQ0WTVBUTVrV3hfQzhmM2lTWUpHSi1ERDVRMVJidXRHYkxSc1JfWUNMZ2RrTzhRd0pKODBmTGkyTmc?oc=5",
-        "source": "习近平外交思想和新时代中国外交",
-        "published": "2026-12-12T02:09:03+00:00",
-        "source_count": 1,
-        "sources": [
-          "习近平外交思想和新时代中国外交"
-        ],
-        "score": 7.157,
-        "topic": "冲突与安全",
-        "editorial_reference": false
-      },
-      {
-        "title": "特朗普抗议无效！美联储鹰派加息，明年或再上调50个基点",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mTnhxcU80WmNoOW5aNUpocEc3TnF0NVhienlwZDE1dHlmaUExb0lySnZTSkozM3ZwdVJEQzR4NUstLXBET1J6UVh0SEFNenZH?oc=5",
-        "source": "第一财经",
-        "published": "2026-12-12T11:48:58+00:00",
-        "source_count": 1,
-        "sources": [
-          "第一财经"
-        ],
-        "score": 6.388,
+        "score": 5.149,
         "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "分别与俄乌总统通话，G20峰会前特朗普忙些啥",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyVmExRmJaUGNlSW90UnNYS3lBUHJKbXdRd1pfdTBhUHZqTC1ncUt4WTloS2pMdk9lYTZ4VzZTbnp3ZFpIY1JPbDhwV3B0MWhqQWt6R2N6aTlyUQ?oc=5",
+        "source": "上观新闻",
+        "published": "2026-12-13T01:48:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "上观新闻"
+        ],
+        "score": 7.162,
+        "topic": "冲突与安全",
         "editorial_reference": false
       }
     ],
     "ent": [
       {
-        "title": "王嘉尔突发身体不适，今晚成都演唱会取消，演出票款将原路退回，还将承担观众机票及酒店相关损失",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE05cmJoejRrVEFkbjdDQ1l6Z3FucUxndDZyZVZMWFBCNVVjVzZrLUFnOWdLYzdsR2ZNMTJSQi1jVUxUbXhyOWg1dWwxYi0?oc=5",
-        "source": "凤凰网",
-        "published": "2026-12-12T12:52:58+00:00",
+        "title": "王力宏纽约演唱会唱《龙的传人》悼念梁杰财",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa2xJLThyU1FrYkJWRy1nU3VybnhUS2paRENqYTcwZU1tWlMwZXctWEpDV0IxSE5fTEJmeHA2ZGZOWE5uQ0FuQXcwZllidUM3YWFpN1VYb3dtMHFzVUxVWEljTTZ4eElUOExIdkVBMGhtRTVyYVlPSy0yQjNfQmpfSzZLOVhpU0Rxalk0RQ?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-13T17:31:37+00:00",
         "source_count": 3,
         "sources": [
           "凤凰网",
-          "新浪新闻",
           "海外媒体"
         ],
-        "score": 9.023,
+        "score": 8.091,
         "topic": "音乐与演出",
         "editorial_reference": false
       },
       {
-        "title": "第八届海南岛国际电影节闭幕 中国电影《箭》获最佳华语贡献奖",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYnMwOFhIbUxtME82VVVZZ0Z2Rm5yZ1hZeEZha3pUeFd5RzFOdE1JaFIwMnNPcFVaY1ZpZEo2SmF6dzNndGxDenEzS2ZmNXBkd2FUNEdvSTl6V2pHZTk2UmxSeFB2UVhLNVZRellNT2IxXzBjQ3ZXRjFaUVlmdjlSOF9ENWZULWo3?oc=5",
+        "title": "人生样本｜被差评后，一位话剧演员卸载了社交媒体",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdzY3QlpTVEE5ZUVYak5GdGl4RFJjU1R3Vi0yMnh0VXhyalRqcWkzeGE0Nm8xTWFjb3U5VkNZNEpXdFRrSHVVT0djNVZWV1FidjlxYzNfME5UdEp2QUk2UU9QSUNEVVFkRkVfdzJVckpKeTloa3JERGgwQ0ttQTUwejhyeVlyS05hRDNmaQ?oc=5",
         "source": "海外媒体",
-        "published": "2026-12-12T13:09:02+00:00",
+        "published": "2026-12-13T23:12:14+00:00",
         "source_count": 2,
         "sources": [
-          "中国新闻网",
+          "上观新闻",
           "海外媒体"
         ],
-        "score": 7.46,
-        "topic": "电影与奖项",
-        "editorial_reference": false
-      },
-      {
-        "title": "为什么要去电影院看一场王俊凯的演唱会",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TbzY4Zmwwb1RwcW12UnVXX2VkdFJTRDJBaGFkRXRZOHd1Y25sMXRfaVdodFdYQjJTVVFkdzdBUFpVd3ZlOFQzQm5XMFVIWk41MWQxOFRNVFlKNjQzT0w1MmZOYW9SSGZJOUc3eE96ZFY?oc=5",
-        "source": "新浪新闻",
-        "published": "2026-12-12T14:09:30+00:00",
-        "source_count": 2,
-        "sources": [
-          "中青在线",
-          "新浪新闻"
-        ],
-        "score": 7.392,
-        "topic": "电影与奖项",
-        "editorial_reference": false
-      },
-      {
-        "title": "佛山银河左岸音乐节宣布：因不可抗力延期，将补偿乐迷因退订产生的交通、住宿手续费；此前曾官宣因《后会友期》翻红的歌手厉娜加盟",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5iRXYwMFRtaExHZV9kM1M4QkFUUWdEYWN4NWsyNUV4X1A0LXh4UzU3ek5mbll1a0kwYzEzLVlERncyVWZkSkp5VEJUYUg?oc=5",
-        "source": "凤凰网",
-        "published": "2026-12-12T07:27:55+00:00",
-        "source_count": 2,
-        "sources": [
-          "凤凰网",
-          "海外媒体"
-        ],
-        "score": 7.294,
-        "topic": "音乐与演出",
-        "editorial_reference": false
-      },
-      {
-        "title": "2026贺岁档总票房破6亿，《复仇者联盟5》《泥面人》《魔法秘境》《王俊凯“当·潮汐漫溢”演唱会》《神探之痕迹》暂列前五",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GV2xZMXBob1hTVDdHRlJaajJ5X3ZnV2dKSFM0eE5hYVpSWmRjS1VOV2pnZ2owSm0wVlFMUTFPUlE4QVdFelh1NEQwb3NFNWcybDBNVEVrRE5MXzVFNXdZZkpMR0dDVWM2VkdkNXRLNXd4YVRabWc?oc=5",
-        "source": "新浪财经",
-        "published": "2026-12-12T02:31:17+00:00",
-        "source_count": 2,
-        "sources": [
-          "新浪新闻",
-          "新浪财经"
-        ],
-        "score": 7.321,
-        "topic": "电影与奖项",
-        "editorial_reference": false
-      },
-      {
-        "title": "红毯之外看门道：高珠活动明星佩戴作品与TASAKI的当代珍珠表达",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13UzFmeXc2dDd1SHhsTHYxVGEyMXdmYTlBN2lKYzJLYjJ1X1RIc0p1ZVVmaG1TcGFPcUhmUmNxVFlKLW9YalN0Zi1VZlVEYVpBVXJESmRzLVlqZkdRLVdV?oc=5",
-        "source": "手机新浪网",
-        "published": "2026-12-12T21:57:08+00:00",
-        "source_count": 2,
-        "sources": [
-          "手机新浪网",
-          "新浪新闻"
-        ],
-        "score": 5.973,
+        "score": 5.954,
         "topic": "明星动态",
         "editorial_reference": false
       },
       {
-        "title": "高珠活动明星佩戴作品怎么读：TASAKI蔡徐坤周也造型与系列价值拆解",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xcjdLZkxBUGtFQWZRLVpWZ3YxWjZkOFdfenFuYkR0TGZjT2Z3WktfbVIyT0hHNndNc3d2OC1YMzNSYWxGeHhyUG1CLXF1aU5wMWdodGFtQkRFa2xJaE1J?oc=5",
-        "source": "手机新浪网",
-        "published": "2026-12-12T19:33:17+00:00",
-        "source_count": 2,
-        "sources": [
-          "手机新浪网",
-          "新浪新闻"
-        ],
-        "score": 5.973,
-        "topic": "明星动态",
-        "editorial_reference": false
-      },
-      {
-        "title": "王嘉尔突发身体不适，今晚成都演唱会取消，官方：全额退票并补偿丨C视频",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xWWN0LVNRMmtfOE5hUW9LWUxJZEozYXp0dXN6RWVaWk5ickNMTzlZODFrbVoxMi16SncxN3AzcTZZX0FRMktKeHRWYnNYVnNsa0gtREgzZjMtN05Bd3JLVGtYTQ?oc=5",
-        "source": "四川新闻",
-        "published": "2026-12-12T13:54:16+00:00",
-        "source_count": 2,
-        "sources": [
-          "四川新闻",
-          "川观新闻"
-        ],
-        "score": 6.388,
-        "topic": "音乐与演出",
-        "editorial_reference": false
-      },
-      {
-        "title": "高珠活动明星造型背后的珠宝档案：蔡徐坤、周也佩戴与塔思琦的珍珠钻石新叙事",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40dVQ1OEZoakJiZXhVbV82cFRxeHFlZFRSTUNMbUQ0dEJPY2VQUVVIVENOUkk1ZXQxeGJKVDExelRXZGV1ZzlIdUhTcmNfVlZ1WTFlLXdNZGF3SUNIRVBR?oc=5",
-        "source": "手机新浪网",
-        "published": "2026-12-12T23:03:37+00:00",
-        "source_count": 2,
-        "sources": [
-          "手机新浪网",
-          "新浪财经"
-        ],
-        "score": 5.952,
-        "topic": "明星动态",
-        "editorial_reference": false
-      },
-      {
-        "title": "综艺观察室，怎么越来越像《新老娘舅》",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zNVdueWNoTEFITGoxRHZIbTlsREt1dnlhaEg3bzFvaHFORURNSnk2Q3NTb0xaOGpWbFl2anhYTGYxZzNLNnNNZTFncm1SQWoxbHBOdEFOYmpuYUdIZUVZQg?oc=5",
-        "source": "海外媒体",
-        "published": "2026-12-12T23:50:00+00:00",
+        "title": "[中国电影报道]第八届海南岛国际电影节圆满闭幕 “金椰奖”十大奖项揭晓",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tWjRDQ0NjYnlyN1NRcGFmQ2tkbURtVk9EU3JJUkZVUGxZY2RTQ3otRGxyQWtpeUFFd2J4NXlkZklHLVdQZF9jTTR0V215aWZVR3RPdGE5OFFvX1BMSGpPdG13X3BnZldfLVBrTGxCN19JLXJTUUE?oc=5",
+        "source": "CCTV节目官网",
+        "published": "2026-12-13T15:16:00+00:00",
         "source_count": 1,
         "sources": [
+          "CCTV节目官网"
+        ],
+        "score": 5.808,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "知名男演员刘奕君愤怒发声：盗我名字买高铁票又退掉，真是无所不能，谁能来保护我们最基本的隐私",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aenMyQkpabm9tWVdvSEVZUnNLSHRkdTg4a2hOX2xlSkJUSF9GTHdYdC1qYmlCOE5WY2FTa2NzYkFkd1RCZ294V0RCNDQ1S3pZVTltMDRISFFNVnhDQVFmUw?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-13T06:34:01+00:00",
+        "source_count": 2,
+        "sources": [
+          "新浪财经_金融信息服务商",
           "海外媒体"
         ],
-        "score": 5.123,
+        "score": 5.789,
+        "topic": "明星动态",
+        "editorial_reference": false
+      },
+      {
+        "title": "造谣抹黑梁杰财、发表仇亚言论，美黑人女歌手演唱会已被推迟；纽约市议长朱曼宁：其言论“令人憎恶”",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1JM3dydXlVcHo1M2N4QjJoVlFEMXdyTlpSeFRtVFVzY0wxby0zQmxIdTRaQVE1X2p6RXV0c1dSX05DVHNRNy1JWlNTcm8?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-13T15:30:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "凤凰网"
+        ],
+        "score": 5.761,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "聚焦AI时代新电影工业 第八届海南岛国际电影节AI电影展落幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-13/10747892.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-13T09:52:07+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "score": 5.549,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "热播综艺带火拉萨八廓街藏式餐厅！游客专程寻同款藏纸留言本",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42YWQyNFZoUlNWaG5aclZPZEFNbHRmT0JaYUFWY3ZIRW9hYzZhbFJaZ0JnVk1fTGtBREVFc2kwX1haWlM0YjcyeGlpcFFhaUxEeUlxTFJjMlJqUzBDZ21mbzVCN0ZWSjNsSlFjRUt0cjkyZw?oc=5",
+        "source": "京报网",
+        "published": "2026-12-14T00:49:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "京报网"
+        ],
+        "score": 5.137,
         "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "演员吃鱼生感染肝吸虫上热搜后，北京友谊医院一天接诊14人",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWGktLUFzSHcxbnQ1aFFXT0Z1MmxRR1otdmozU0JtNjR0ZGZ3NUxfa0Nfb1hGS1ctX0YtNEVqbXIza1JhMXNrUDF5b2tqcVVQWnVyNERQdkQ3cl9HeWN4QUdsdTgxZy01WEhrNW1GS25XUFVudDFRNGc2bEVmZUc3VA?oc=5",
+        "source": "北京日报",
+        "published": "2026-12-13T03:12:21+00:00",
+        "source_count": 2,
+        "sources": [
+          "上观新闻",
+          "北京日报"
+        ],
+        "score": 5.765,
+        "topic": "明星动态",
+        "editorial_reference": false
+      },
+      {
+        "title": "将电视剧《伟大的长征》“搬进”中华世纪坛",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uMll0ZXZVb3hrYWxLOURIZ1hNQUw1QjZRc1c4dGVCeUxKa18xUWxDTGk4S0VyWTlYMTIyM0lYd1IwV2VQSndrM3dHTjhucFg0aDl6MWVBUVQ0c1RvTGtFdWhkUHd6Zw?oc=5",
+        "source": "中国青年网",
+        "published": "2026-12-14T00:25:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国青年网"
+        ],
+        "score": 4.941,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "澳大利亚一场音乐节结束后，两男子疑似因吸毒过量死亡，另有3人情况危急",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE14YzNmSFI2dTBreDRndUU0UzBBNTBadHd6dnp3Z0daeGpzU0xRMjdoTmdnM3h4MlZJNXVRektrT2R5S0EwRU1LMUwwenBxMEhmb3hLYmVfcVMwTVplcDFxbGZaSWpvdFAzWWt3QnpTMlRzQQ?oc=5",
+        "source": "京报网",
+        "published": "2026-12-13T06:18:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "京报网",
+          "海外媒体"
+        ],
+        "score": 5.627,
+        "topic": "音乐与演出",
         "editorial_reference": false
       }
     ]
