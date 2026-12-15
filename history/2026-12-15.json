@@ -1,0 +1,463 @@
+{
+  "version": 3,
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T20:20:43.618328+00:00",
+  "generated_at_beijing": "2026-12-16 04:20",
+  "window_start": "2026-12-14 09:00",
+  "window_end": "2026-12-15 09:00",
+  "method": "精选日报重要性参考 + 新闻媒体独立报道 + 政策民生和重大事件优先 + 同题去重与领域均衡",
+  "warning": "个人新闻索引；相关媒体多并不代表事实已独立核实。精选日报只作排名参考，不会直接复制其全部新闻。",
+  "reference": {
+    "available": true,
+    "source": "每天60秒读懂世界",
+    "date": "2026-12-15",
+    "url": "https://60s-static.viki.moe/",
+    "matching_articles": 0
+  },
+  "stats": {
+    "cn": {
+      "candidate_count": 84,
+      "feeds_available": 10,
+      "feed_count": 10,
+      "publishers_seen": 44,
+      "events_found": 76,
+      "selected_count": 10
+    },
+    "world": {
+      "candidate_count": 120,
+      "feeds_available": 10,
+      "feed_count": 10,
+      "publishers_seen": 52,
+      "events_found": 85,
+      "selected_count": 10
+    },
+    "ent": {
+      "candidate_count": 102,
+      "feeds_available": 7,
+      "feed_count": 7,
+      "publishers_seen": 42,
+      "events_found": 77,
+      "selected_count": 10
+    }
+  },
+  "source_errors": [],
+  "sections": {
+    "cn": [
+      {
+        "title": "130多种罕见病用药进医保，将关爱进行到底",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQmpfM2psdEVJajVUck5ONFQ1RHdrb3BrNkM0eVo2QnVsdm52dXFrSnJhY01FOFdEYWhlUWI3eXpZVnpRR1N5X2I1Ujd6UGdLMGY0NGV5eEN4N2dKRU55Ull6SHQzWWlCd0h5UlowYjJBeWJ4a2lPcnpVeUpkT2pRRA?oc=5",
+        "source": "北京日报",
+        "published": "2026-12-14T14:51:41+00:00",
+        "source_count": 2,
+        "sources": [
+          "北京日报",
+          "新华网"
+        ],
+        "score": 7.102,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "【提示】有关产假社保补贴的问题，来看市人社局的解答→_上观新闻",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wZ0Y5QTM3ZXlIZjRqZzN4U0d0Z0tkLWNvM1A3R1NDd2kyM3N1d2Z4VWowRm53QVMxQjZyeFBab0NWcmdQUG9CVE5wZVE0YVdxejVZVUlqRVU?oc=5",
+        "source": "上观新闻",
+        "published": "2026-12-14T11:31:04+00:00",
+        "source_count": 2,
+        "sources": [
+          "上海市人民政府",
+          "上观新闻"
+        ],
+        "score": 7.053,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "充分发挥社保基金作为长期资本、耐心资本独特优势和市场引领作用",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUVljSjJMV0R6eURhT1NVUE9nbHVocEFSUmRzcWpiSDVBaEdOT184dkxSZVRxaWVHNUUxcy05ME4tVHlEUkptSkNHNGNpbHJkamhrVmdQZ0tZVE44QnBabXd5aG9XQXJSM2xHNlNUU01xbU5uU3RwaXJWMmh1Tk54S2xZMTFYSjVTSlI0Tg?oc=5",
+        "source": "21财经",
+        "published": "2026-12-14T11:07:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "21财经",
+          "海外媒体"
+        ],
+        "score": 7.048,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "《中国城市人工智能创新发展指数》首发：京沪杭居前三，上海创新环境居首",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBadXpjMFRzUmZRaUdjSTJpRUdDREpMUXg2Y3NzZ1JmUWJla3ZIZGloRjVVZXdsRlp5RzlqNS1YSjdVWmJIZHRPcHlxMW9oOGZTN2tSWkJkOVFzQQ?oc=5",
+        "source": "上观新闻",
+        "published": "2026-12-14T01:30:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "上观新闻",
+          "中国新闻网"
+        ],
+        "score": 5.795,
+        "topic": "科技产业",
+        "editorial_reference": false
+      },
+      {
+        "title": "从“花钱”到“花好钱”：财政政策为何强调“有效”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748709.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-14T23:39:50+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "score": 5.721,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "2026年12月14日外交部发言人郭嘉昆主持例行记者会_中华人民共和国外交部",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBucXVxZkRYZm9KdHhmWG5uZDVjMW5BUHlpYVlUNjE4S19DbTUyWmNrWXNIN281dzZOaXFya2tNc1R1WDFnaU5jNUZtT09JdWRXM0pZWDUzV2FsQ2RGcnFvZms1YUlTMGJOeWFjQUJmQ0I4YzIxaVE?oc=5",
+        "source": "中华人民共和国外交部",
+        "published": "2026-12-14T10:15:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "中华人民共和国外交部"
+        ],
+        "score": 5.685,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "菲律宾北部发生火灾致6死4伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748707.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-15T00:21:55+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "score": 5.351,
+        "topic": "社会热点",
+        "editorial_reference": false
+      },
+      {
+        "title": "耶路撒冷市中心一高层建筑发生火灾，恐有多人被困",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748720.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-14T23:53:17+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "score": 5.304,
+        "topic": "社会热点",
+        "editorial_reference": false
+      },
+      {
+        "title": "中国严格限制稀土出口威胁人工智能产业",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IdFN6b2oxdjhINlBrMWpCZHhHRllKUlBUS0wxYWF1bGR2QTBHbVlNSGlMQ1c0enpNMThQc2hyRHJabWI2SmFXOHI3S0FwLVkwT0FPR0ktcmtIZ29WZFU2YkF3N00zazBHVzc1ekhwdw?oc=5",
+        "source": "纽约时报中文网",
+        "published": "2026-12-14T02:30:22+00:00",
+        "source_count": 1,
+        "sources": [
+          "纽约时报中文网"
+        ],
+        "score": 5.282,
+        "topic": "科技产业",
+        "editorial_reference": false
+      },
+      {
+        "title": "视频｜习近平会见德国总理_热点",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wZEVWbWlnaVJqVVNYSDlMUWV6YU5FdWNMY0hZSE1JOE1zWFZoVG5iTWxCSzdOWmNPOHpiamROUGZxano0NTlIaUYyVG1MSkpRaFE?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-14T12:49:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "中华人民共和国外交部",
+          "海外媒体"
+        ],
+        "score": 4.772,
+        "topic": "其他要闻",
+        "editorial_reference": false
+      }
+    ],
+    "world": [
+      {
+        "title": "泽连斯基：各方已就三个时段停火达成共识",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5EVnBOSEVSWGRrZzVyUHNSakp6NkM5TmZPQ1pWTWp6am1xb3ZPNXRyWHk0YkdCV0NiQ25KZG1qS3FPNV9PVkw0Snk3QnN1MWJRcUhESmlNSGVNU3lfMThkTXlPaEM1RWlHUjMwTkFUNnVqd1E?oc=5",
+        "source": "观察者网",
+        "published": "2026-12-14T23:16:00+00:00",
+        "source_count": 5,
+        "sources": [
+          "凤凰网",
+          "四川在线",
+          "央广网",
+          "海外媒体",
+          "观察者网"
+        ],
+        "score": 10.877,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "特朗普：已同普京通话 愿看到俄乌永久停火",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1PTkZaSE8wODhoSkFtaF9KS2F6UlFndW1CSGF3djl3NmY1UFVBeHNLQkVaZFItWDJvQ3BZWk9nNVlneEpmRmttYmljMA?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-14T23:08:02+00:00",
+        "source_count": 8,
+        "sources": [
+          "中国新闻网",
+          "凤凰网",
+          "大河财立方",
+          "央广网",
+          "新京报",
+          "新蓝网"
+        ],
+        "score": 10.655,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "墨西哥总统称暂不与美国达成关税协议",
+        "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPUWdhNzM4amVJbWNPMTFOd05MamVka2NvZUxsOGVxOU1QVkJjNzIzcTB4R2c0VTRqY3Y0dHhtMGpDc3hPRjRzeGxuX05kRlNHM0dLVE5FOTRvN0FtQUtxcXpfRERQbFNfWUVxT0tSZWdUOXNLYUJtX0tDc3Fsemtoay1RSWREM3daelhwXzUwZ2U4YTdjRmxFelpIcG9PQVhpQzAxSlZJSjJNa1RXLWRHN2w1TGQ2SWdDeUViUmZnek9RT2NWQ1M4cHhaTmxKTE81WnZMZTdiWVhrQWt1NTNUNE5ibW11MklVVlhsS2NEZG9LbXYzTE5XbEptVldHOGFtV3kxYWJuSWVsS0RzOVlUSlZsdmhDTDBHcVMySVlQdFgtWWJjTUg2cWN2RQ?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-14T18:34:37+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 7.136,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "特朗普在G20峰会上抱怨美联储 称希望达成与伊朗的协议 | 环球市场",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5fM0wwNHNwSXk3RUI1Qm5VU0lXaS1wUjhNdmpPVkFKaE4wc3ZvN0QtbDAtekpqNjczNFRtSnROREJyakpmb29KVA?oc=5",
+        "source": "财联社",
+        "published": "2026-12-14T23:25:21+00:00",
+        "source_count": 1,
+        "sources": [
+          "财联社"
+        ],
+        "score": 6.827,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "普京在G20峰会为俄乌战争辩护 欧洲多国领袖批评并促停战",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNUNlS09zeFFUY3BGWUtUazdFTFFSVWpCYmMtMm9yX29YdE5BMGhQc3NyRjNQSVFGZXI0YWZ3LW5LMG53aHdBbmZ4cmZmZUZsdV9jM3FBbXFSeUFwbHItM0JrUndmT1otV2J4cjJ4OEhMSUQxX2sxS2FBU1RFeWx0Zg?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-14T23:54:48+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 7.484,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "G20峰会普京视频讲话谈俄乌战争 欧洲多国领导人当场回应",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81aVZ4SFpiR1dHc1hpdGZJSUVvai1uWE5oWExaWmtucUhlWkpNQUFaX011NHUyRnJ1Nzd4WWJMZjB4N2RlS0RDV3FvWjVFR2puQkE?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-14T22:37:53+00:00",
+        "source_count": 1,
+        "sources": [
+          "凤凰网"
+        ],
+        "score": 7.465,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "大国外交最前线丨关乎世界经济、全球治理、人民福祉！现场关注习主席重要讲话",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96Z3BxSlR6Rnk2NHUxNmRzQU11THM5MDE0YkdMN0tDRWJ2N3BEQ21MX0N2V2NiYVJObEpKblk5WG13TjB6WHVMdkVpYVAtYWVaekgzbHNkU24tMWxqMEFwaFp5M2RXQQ?oc=5",
+        "source": "光明网",
+        "published": "2026-12-15T00:11:57+00:00",
+        "source_count": 2,
+        "sources": [
+          "光明网",
+          "北国网"
+        ],
+        "score": 6.67,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "俄国防部宣布将在节日期间停火3次",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xLVNPQ3dDRGxYRGJLbE5WLUpsTjhtM3F1bEljdkNncVJWcnJ5VlA5dGUzLXduOVJDb3VYTWE3UWlKWG44aDNPVWhVaWY0OWdmWHZFQnVVRmpzc09PZElzMVhaSQ?oc=5",
+        "source": "东方财富网",
+        "published": "2026-12-14T13:40:05+00:00",
+        "source_count": 2,
+        "sources": [
+          "东方财富网",
+          "新京报"
+        ],
+        "score": 7.335,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "中美元首G20关税交锋 特朗普抛橄榄枝拟输美油赴华炼制",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01cm8yNEtBR3ZpUS1GdmZrN0Z0VlgxX1FMNmFrMmxHX2tMdWNlWFhEY21lMUNXa19GNFZLY0JINU1reEdSNkF1UG1mcXRKZEsyVFFEMDdMMTVNZG4wbkNHVkVNOV9jOEMzRDk0?oc=5",
+        "source": "联合早报",
+        "published": "2026-12-14T23:07:47+00:00",
+        "source_count": 1,
+        "sources": [
+          "联合早报"
+        ],
+        "score": 4.913,
+        "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "中信建投：美联储加息路径逐渐清晰，黄金股底部抬升",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42T2hRekpRUVVDVmRFU0lCY2xncDRRVDVvVF9qekRYWm1ESldLQ1FSZUpBSUpHdk5ocTNza3cwbUVSY2pyNXVvVHdha1VOZGhhWDFqdmlDdmRXQ1VzQ0hmRHp3?oc=5",
+        "source": "证券之星",
+        "published": "2026-12-14T23:45:04+00:00",
+        "source_count": 1,
+        "sources": [
+          "证券之星"
+        ],
+        "score": 4.912,
+        "topic": "国际经济",
+        "editorial_reference": false
+      }
+    ],
+    "ent": [
+      {
+        "title": "王嘉尔回应演唱会突然取消：已住院接受治疗",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MOUNsajU1WEFiX29LYjBvR3lNM0NiSUo4VFIyQXd4LVd4Ym0tZVN1UkJLUFo1TVo0czJWc1ZESXZLb3JQb2ZYcTlNeE5rS3puYzctQWxBaUNwNUY2eFNxRnV1a2ZQd0NlME1MVm1YSkxFdTVqSHc?oc=5",
+        "source": "新浪财经",
+        "published": "2026-12-14T06:00:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "凤凰网",
+          "新浪财经"
+        ],
+        "score": 7.273,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "王嘉尔为演唱会取消道歉：抱歉耽误了你们的时间，我已经住院接受了治疗，身体恢复了很多",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kanZseWlhRHVmRGpRbkhESng0Q1NReVFJaUpFd2dJSV9TYnRxV2gxdGZraF9XQm9sNTJUNTFYLTBEN1ZUWGhyS0JpUmw?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-14T01:06:19+00:00",
+        "source_count": 2,
+        "sources": [
+          "凤凰网",
+          "海外媒体"
+        ],
+        "score": 7.251,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "热播综艺带火一藏式餐厅！客流同比增长两成以上",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRjBrX3p3aV80N09DMlZQeWZqcFBvdzlhSjV5dVoyWVRObjBvUXNPYko3Nnl4Wk5EUklEWVEzRzZvZ3ZWcEtsYmt1cjNoOTNaMTVvVUwxZWJ2TEdDQ2d6SFJ0cFAzTTdjeXVGTTVaMEh3d1lGRTh1NU5TSy1KWExqcWpCS05Eb3JB?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-14T06:48:29+00:00",
+        "source_count": 2,
+        "sources": [
+          "京报网",
+          "海外媒体"
+        ],
+        "score": 6.335,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "中国综艺导演吴彤血压飙至200“收病危通知”！拍照传所有节目组：别找我工作",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSjV6YmE3RUZqVllLbGdsVGpqRF9lNTdTTzN3Q1k5NklGSG45S2wtRG0zY0R1ZUV0M1p1RGhXS0ZCR2dpYV9FWWUyMUlac3VCU1RQNkFaeHUtcjdNOTFXYVlxa2k0SkFlVlpkb3BKUEs0QlVMUmdUd0JSTGhZbkcwZDBZT09YZjJxU0tjeldrN0gxaGVPOUJWNGNQYmFraVN3UmpjYW92ZGxaSWc?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-15T00:53:42+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 5.948,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "王俊凯演唱会电影上映，累计票房超5000万元",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FWjJkMmoxOWo5OEh1dUpJTHNXR3h5cmdiR29Xekl1LS1qNF9XOEplcmVuRUlMS0U3ektqWVVmXzJ3SG5fYVhMdE84TE5oemtwMnZfM2NLY3JHMW9qaUFlOA?oc=5",
+        "source": "证券之星",
+        "published": "2026-12-14T12:15:31+00:00",
+        "source_count": 1,
+        "sources": [
+          "证券之星"
+        ],
+        "score": 5.924,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "《好好生活》开播，慢综艺能否找到新切口|瞿颖|齐思钧|王俊凯|节目|嘉宾_新浪新闻",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pQW5jc0lUR2sxbEc5VUIwc1dhUV96VjdKZjhCS0ZVT2RMLXROV29TWWZTMmltaUZFYkpZN0lzZjZsMkJ0N1k3ZlQwT18tb3lyQjhjNTVjRmZKeE1TSVB5NjVrdGlWdnlMTmxOa2RITQ?oc=5",
+        "source": "新浪财经",
+        "published": "2026-12-14T22:19:21+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪财经"
+        ],
+        "score": 5.911,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "演员雪天仍要演“天女散花”？最新回应",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43S3RNelpIZFQ1TmQ2cktqc2RpcDdsSXhCWmI5QzA3V3J3b3hndGFoSmp3R3hvRjlaMUZFOEs2aUdKMzRwTWZKdVdEdUxER0ZoZE83NlpmVExTQU1KSzNTSEcyd05vb1lQLWZTOVhkSFpMRWc?oc=5",
+        "source": "新浪军事",
+        "published": "2026-12-14T13:09:51+00:00",
+        "source_count": 2,
+        "sources": [
+          "凤凰网",
+          "新浪军事"
+        ],
+        "score": 5.826,
+        "topic": "明星动态",
+        "editorial_reference": false
+      },
+      {
+        "title": "李维嘉谈王菲不开演唱会原因：她暂时没有表达欲，也许哪天有了就会再唱",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNHBJZ05Scl9uWnY2UmdLbVZCOEd0ZHBZZ2VBZXJnbGFaUXNYRGtwRFZwc0ZyNDJCMEpMZENUcFlNX0ZPQ0pMUWJBcDZoOExvc0FiTzU3aHU4NjExdUwzc3RFanpaTVQ2UTlQQ0p2RVlDRGtzX05CNlNUeHQ3N1hiM2NJX29jd3Vf?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-14T15:29:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "凤凰网",
+          "海外媒体"
+        ],
+        "score": 6.411,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "票房破5000万！王俊凯演唱会电影引爆院线，粉丝包场正在救活淡季影院",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOTJXTTZaUXdweTQ1SGQ4NG1VX0JTamM0SnJ3UlJvN0VTcW1JNnR4WUwzRXZWaGp1WnZpNkdvS21BeGtGM2pUeUoyb1IxWkVLaWpBaEMzb1d0VXgxSTlRendMMzBBUFZHRGFHZUhCWUZkRTI2ME1oNVBkbXNCcnhxajNpaw?oc=5",
+        "source": "新浪财经",
+        "published": "2026-12-14T11:55:08+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪财经"
+        ],
+        "score": 5.889,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "苏州两场演唱会审批定档",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1VVXFVNHZtLWZFU2gtWFZNbmNsc2FyTlIwZExpcHF0aGdFNmF6QWtRNmcwU2V5cVlGblljS2JGRW41eVFNTF9kM2dDZWQ?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-14T11:30:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "凤凰网"
+        ],
+        "score": 5.703,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      }
+    ]
+  }
+}
