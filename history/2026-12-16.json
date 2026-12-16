@@ -1,0 +1,461 @@
+{
+  "version": 3,
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T12:25:45.841981+00:00",
+  "generated_at_beijing": "2026-12-16 20:25",
+  "window_start": "2026-12-15 09:00",
+  "window_end": "2026-12-16 09:00",
+  "method": "精选日报重要性参考 + 新闻媒体独立报道 + 政策民生和重大事件优先 + 同题去重与领域均衡",
+  "warning": "个人新闻索引；相关媒体多并不代表事实已独立核实。精选日报只作排名参考，不会直接复制其全部新闻。",
+  "reference": {
+    "available": true,
+    "source": "每天60秒读懂世界",
+    "date": "2026-12-16",
+    "url": "https://60s-static.viki.moe/",
+    "matching_articles": 1
+  },
+  "stats": {
+    "cn": {
+      "candidate_count": 113,
+      "feeds_available": 10,
+      "feed_count": 10,
+      "publishers_seen": 54,
+      "events_found": 102,
+      "selected_count": 10
+    },
+    "world": {
+      "candidate_count": 194,
+      "feeds_available": 10,
+      "feed_count": 10,
+      "publishers_seen": 67,
+      "events_found": 119,
+      "selected_count": 10
+    },
+    "ent": {
+      "candidate_count": 140,
+      "feeds_available": 7,
+      "feed_count": 7,
+      "publishers_seen": 53,
+      "events_found": 95,
+      "selected_count": 10
+    }
+  },
+  "source_errors": [],
+  "sections": {
+    "cn": [
+      {
+        "title": "充电宝乘机新规征求意见 3C认证的旧充电宝还能上飞机吗？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749413.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-15T23:16:58+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "score": 6.025,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "外交部：中国将继续携手各国彼此成就、共同繁荣",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tdzJlaXFkZWwyQ3lRcGVGX0piNnRzTE9hZTUzbkpOaUFvdFp1alhNZko5djllZ3RZcDV0V29xN0VDQkF1STR4OF9fdTkwYW53cWx2Z0wxZExIdGhncm55ZEozSTdWZmhEUGxIRVBhTnFJTkIyWlFpZVJGNWd4Y0U?oc=5",
+        "source": "人民日报",
+        "published": "2026-12-15T17:24:50+00:00",
+        "source_count": 1,
+        "sources": [
+          "人民日报"
+        ],
+        "score": 5.789,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "三季报5500亿社保基金动向！新进146只个股，增持195只、减持138只",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5EQU02YzZBUzBiZ2RMcVUwWktaaUdyc0dPUlBRX1NNb3ByVFBLMUxab2F5TERVZ0tvNmY1T0pOcmxUbkdXcUhwVw?oc=5",
+        "source": "财联社",
+        "published": "2026-12-15T18:05:35+00:00",
+        "source_count": 1,
+        "sources": [
+          "财联社"
+        ],
+        "score": 5.649,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "税收局：停用纸本CP55表格 明年7月起MyTax委税务代理",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sNUhoTUFheDhYdmJ1UHZXYy1rcTdFZmU5X3pQeGNFMzQ5dnRZTUo2VjVfQ1FfLU5vdkhHZlhwTE9YRFNna0ZQNm5Vd0dQT0ExRnJKSGFR?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-15T23:55:06+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 5.644,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "习近平会见巴西总统卢拉",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LOVhxZkhhQjh4akVrbEI3NlZlX2tFcDZTcXY0VkQ2RWpVUWxGekpWMXBJcGR6bF9yOVViajl4MGhpZU1FaG1iYnNyU3BwUmw0U3RhQVV3UWhVMUN2d2hDV2R2VE9GVFV2amZR?oc=5",
+        "source": "中华人民共和国外交部",
+        "published": "2026-12-15T23:12:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "中华人民共和国外交部",
+          "外交部驻港公署"
+        ],
+        "score": 5.274,
+        "topic": "其他要闻",
+        "editorial_reference": false
+      },
+      {
+        "title": "习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话（全文）",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XMUtXOS1ES2JSbVNLQ3hmU0ZuX3Z2V21UZkk3RmRtb3JqcjcyYkhmSl9tRnd3TGlDa0trcGt6SldCdXFUeS1SWk5ST2hMeFN0SG4td0RGSkUxa3JPS2U5ZnZhNXp1alRFZG8w?oc=5",
+        "source": "中华人民共和国外交部",
+        "published": "2026-12-15T23:07:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "中华人民共和国外交部",
+          "北京市人民政府门户网站"
+        ],
+        "score": 5.26,
+        "topic": "其他要闻",
+        "editorial_reference": false
+      },
+      {
+        "title": "青海完善医保政策惠及更多群众-政务公开",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55SzVmMG53WG5QUVZsUUd2T2NON0w1QjdQSThncW5hUk1LTUNkT044VUhjSkM5N0NWdGNmdVNwN1M3M1N4cW1lajBXUVFiem1EMGNVRjZLYXRzWWFwVXk4bmsweFZ2RTRhYjNUQmQ2Z09qdw?oc=5",
+        "source": "青海省人民政府",
+        "published": "2026-12-16T00:10:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "青海省人民政府"
+        ],
+        "score": 5.748,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "甘肃5.8级地震竟然62人死！土坯房一震就倒！（视频）",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UOERBZlZESDJreGVhZjg1WjZ6Qm9DUTdGemxHWkFTZlZGLVpUZGJySmVtZ1pxT0ZKdDh4Uk11RnZBV2FqSkVHU0lMTjZ3T1JTU2xSQThJeWNCd25keUs4SDhtbmZRQ1df?oc=5",
+        "source": "人民报手机版",
+        "published": "2026-12-16T00:42:11+00:00",
+        "source_count": 1,
+        "sources": [
+          "人民报手机版"
+        ],
+        "score": 4.996,
+        "topic": "社会热点",
+        "editorial_reference": false
+      },
+      {
+        "title": "粤港澳“湾区社保通”网点已服务港澳居民超百万人次-中新网",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGYWJtdDYyTVZmOEd0SzVzRnhEUTlxU1FQWldTYTkybEs0TzFhazVJTUREY3l3SEJMaHNjallOY0xQalFIRUVrM1ZUNWRwWFBYTUVTdTlHVW5BdmgwRmp3MTlqd1dWV2pVa0E?oc=5",
+        "source": "中国新闻网",
+        "published": "2026-12-16T00:20:11+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "score": 5.59,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "美国忽视了人工智能最重大的风险",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaVXpnZjRZTWVWaTVXQjRldW5xclZWa0k5WGJLc3MxSGpFTkRDSXNLYURjYkRfSFh2WVFYN0lCYW1pcmN6ekpjRnd5NW14NzN1UmRLYU1DSEZCMW1ZNXVEZE1oOWFraHQ3UmF1Sw?oc=5",
+        "source": "纽约时报中文网",
+        "published": "2026-12-16T00:26:08+00:00",
+        "source_count": 1,
+        "sources": [
+          "纽约时报中文网"
+        ],
+        "score": 4.342,
+        "topic": "科技产业",
+        "editorial_reference": false
+      }
+    ],
+    "world": [
+      {
+        "title": "习近平同美国总统特朗普举行会晤",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fNWNRd24wUklRbXNyTmhMcVBUQUxsTVB0Z3FqWU01NXlIbnF2X25za2M2ZTZQQVBlY2FkWFlKZVYxS2ZyS2dORE1DQmwwVDdUWUt1NXNVQzNQUTlQcTZlZllzMHZmODFQdDJBbE5VS2RFdw?oc=5",
+        "source": "京报网",
+        "published": "2026-12-15T23:25:00+00:00",
+        "source_count": 18,
+        "sources": [
+          "上观",
+          "中华人民共和国最高人民法院",
+          "中国新闻网",
+          "中国经济网",
+          "京报网",
+          "光明网"
+        ],
+        "score": 12.299,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "俄乌两国启动迄今规模最大的换俘行动",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KN0ptS1U4MjFTVnd2aUZpOFpMenNOclVGQ2dzMHlPZ0lHVU05d2FaWnZnSDNfVGIxN0t0U25Rdk5GdXAwZnl1V3dTMA?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-15T22:00:55+00:00",
+        "source_count": 3,
+        "sources": [
+          "CCTV节目官网",
+          "凤凰网",
+          "新华网"
+        ],
+        "score": 9.287,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "特朗普在G20峰会再提俄乌永久停火，斡旋之路难在哪？",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40ZmUzdnF4SHFrVzI1cGJlTERORExpM0F0QVYwa0JaX2t1OWsta3VXUkpYbHlIWlVKbmFhVVE0OF9WQkVJa2lXdHUwYmxmNjREM3pnd0p1ODFiRUJRSWc?oc=5",
+        "source": "京报网",
+        "published": "2026-12-15T12:54:47+00:00",
+        "source_count": 2,
+        "sources": [
+          "京报网",
+          "国际在线"
+        ],
+        "score": 8.974,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "荷兰首相在G20峰会直言：国际贸易并非零和博弈",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wNGdOdElUME1KTWNqaU5lX0cxbWljOHZOYWs4bmNQTnU4RGhibWsyMWNmUFcxblhqMU5IMWwxSTVCU0FXMzZxX1JTTUtLb19XU2d4WGVlcDZ3d0p3N1hyRGpZa1hTUzN1eno2enBwYTFtZw?oc=5",
+        "source": "京报网",
+        "published": "2026-12-15T12:50:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "京报网"
+        ],
+        "score": 8.703,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "越南取消几乎所有美国商品关税",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORjdVU0ZsbVdQSThEaUROdGZPWFNyX3VDaFVCQkxjbEZ1UDZzQkh4SlJKb0hTcVIwcHF4ZVpnN290MUZfdDlVMV9tWGoydWJLOWJ3Mlh3MHJQRFBjZGpSdkdxSGdfQUszb2VfQ3laYS1PRWxBdHpSY2RmRGlmTFlXN1ZIX3o5X1VTU0VQXw?oc=5",
+        "source": "21财经",
+        "published": "2026-12-15T12:15:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "21财经"
+        ],
+        "score": 7.944,
+        "topic": "国际经济",
+        "editorial_reference": true
+      },
+      {
+        "title": "俄乌启动大规模换俘 双方各释500人",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQTzNQTGlLbkk5bzczTTJ4cTRfbTNlVU9kbWpfeVozMHJEZjdYNzlUYjl3ZG9nUkx5M09wT2RON0ozZG1yOVo1ai1PaTRCT1BSbVBSRkhqWUo0dlJOR19yMUx5cHFuNDV1cWM0WWxsQnRINDdLdUh1Nk1LY041dXJPaGo4N0lmQUJzM0txdXB1WWxsUlRMYlhsOHRmU19fOU1pLVpMODBkWmdJRGN3OWkwTGFNWWF5WkZDd3dtVXgxUF9jbFFlNFdWTkF5TXB2dExNYVI1NE91Sm9xWks0c05uemJEQUhrTWdNS2JBdXB4WUh3Y2NvaXhfTWhUbGJJWnFOUG90bk5VQlU4ZjFh?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-15T18:03:38+00:00",
+        "source_count": 2,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 7.752,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "联合国：利比亚政治僵局持续近五年，亟需推进选举和机构统一",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BcmFNMUZlLTdBX0hVU29Wa2ZuUXl3d0J1cjNtUC1waVU4TUlOeUxCUGtaR2tkdUwzc1A0MFNjcVJvdHpVb3lvbnpzYkRwdnByOEM4VDdhNA?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-15T17:48:17+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 7.385,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "拾光纪·“贸易畅通对全球经济‘肌体’健康至关重要”",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UNlI3cXpYUWFuS2UyUXJ3UmhLVk9kMmVfQzZPY3BSeW9hclhsWjhhR2JNYnhBUl9XTnBIdGljNTgweV9EVGhFSWRNS0RhaWJLdGVCWk52bTVpQzZXYWow?oc=5",
+        "source": "千龙网",
+        "published": "2026-12-15T12:07:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "中国日报网",
+          "千龙网"
+        ],
+        "score": 6.392,
+        "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "俄国防部：岁末年初俄乌交火线停火3次",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Wb0tKRGNjZzJVSEpZUmlrcGdrVWstSnBhWmVxeW5hM2ZMOW1hNWdHaHlFLUlheFpOSUlTY0VuUGN5dnRHUktkQUVaaw?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-15T22:19:32+00:00",
+        "source_count": 2,
+        "sources": [
+          "CCTV节目官网",
+          "凤凰网"
+        ],
+        "score": 7.681,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "世界新闻 15-12：普京总统发出“迈阿密信号”；在二十国集团峰会上警告人工智能的危险性",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT2dpV2ZCc3FiNUo5MF9acEdVcmI4VnpEeG0xbW9NT1ZlaEV1MEVUSXNLVTVneWRSX2F1VVYwZTVWMk5EOS1TeUhQclQ4ekFad0xMeHNWWkpXU0RIQnZsTy1xN1VUc0ZxSFQ5MmlMR1A0aUNxTEZ1eF9EYjNfTlQ4cHZRTHR5U3g5cE5mYWpZcTNaTzNIb3M4WmYyV1hXaHItOTY2STlqV1lQYXlGVGlyeHpGUzl5RUdobHZpbFBURzQ?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-15T03:55:49+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 7.313,
+        "topic": "国际政治",
+        "editorial_reference": false
+      }
+    ],
+    "ent": [
+      {
+        "title": "2026年度电影总票房破330亿-36氪",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uNjNBQkQyNkR1N2c0ZUQtRG5sVXc3UFk1MHJLblJfZnhmTzBrZjE3RDFuWmlyalNTOGlpM1pSLXg2VWpEN29hdUVIdUpxTjEwWlRzZWVzcW4?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-15T07:58:04+00:00",
+        "source_count": 4,
+        "sources": [
+          "中国青年网",
+          "海外媒体",
+          "海报新闻"
+        ],
+        "score": 8.863,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "《复仇者联盟5》明日上映，预售票房达2.59亿元，打破过去三年科幻片预售票房纪录",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5xR1VnV3hRZ3VFRnpBOEx3dTNSMFB1RjduMVVBdnhzWTY3OXFnUTJYNk9MNW9ES05IREpEdWNIQlBvRW4zUEtmT2J3U1I?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-15T04:18:51+00:00",
+        "source_count": 3,
+        "sources": [
+          "凤凰网",
+          "海外媒体"
+        ],
+        "score": 7.948,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "“李维嘉曝王菲不开演唱会原因”冲上热搜，王菲称“我暂时没有表达欲”",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRkRRa1VIaS1nZ3dzUTNGcXM4cFFTWGxWLVJEak9xZXpEOWN2NUFYOHFvVVo3OHNfVERwNDhhb0l2YU5CZkFpWFlXMl9OREM2MmNacElvZXdXWXJKbG44eWJvazU5YkdDbTZJV3pKbl96M2trakphaHktMW1EZGRjV2d2UnB5Y0J3?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-15T06:22:38+00:00",
+        "source_count": 3,
+        "sources": [
+          "上海热线",
+          "凤凰网",
+          "海外媒体"
+        ],
+        "score": 7.928,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "时隔23年，王菲突然发布新专辑！网友：还有机会等到演唱会吗？",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV183YWllbGJtSjRwZDl5a3ZzTnR4dE9MbWs0WkZaeXVtU0swR0pNSjU4d2FOYV9nNjIyNU5UYTNBWllWa1pTT3h6M1lzYUZCZ2Q4ZFluemF5X2tKZUdWbWd3Z2JVMVMxU3l3bTdmeWRGUEVOZUsxQ2ZkcTBjM0dMZHBzOGFVYU05?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-15T10:06:02+00:00",
+        "source_count": 2,
+        "sources": [
+          "中国新闻网",
+          "海外媒体"
+        ],
+        "score": 6.333,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "河南一景区演员雪天跳水，网友感叹敬业并建议取消此节目，景区回应",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nNTB4SHl1WjdxdXl4aXdBWm9pM2FKOEI4eC1iU0FXNnVkQ0R6VmlrazdCQ2FmdW1ORzVrR1BTN09uMEwxbDlKSktZTkVYTnBTQy1JT19VZkhnWmZhMlR3OVpzOUVBQQ?oc=5",
+        "source": "观察者网",
+        "published": "2026-12-15T22:14:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "海外媒体",
+          "观察者网"
+        ],
+        "score": 6.17,
+        "topic": "明星动态",
+        "editorial_reference": false
+      },
+      {
+        "title": "2场万人演唱会定档宝安",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXSm1fcUg4WUJpSmYwXzQzcVgwY0ljUkF4RldrNGxZS0dQeVZ0S1dONkZFZEZ5bHR2Z290dDFMMVN1ekI3YmVXUWJ4QTU?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-15T11:23:43+00:00",
+        "source_count": 1,
+        "sources": [
+          "凤凰网"
+        ],
+        "score": 5.702,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "电视剧《家在澳门》开播，在烟火日常中书写青春成长",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JWlpfcVh2bk9oVnhjUkJrWm5paHBEZDdiTTFGWXJyWTEtWWFhZ2RwbUNyc056QkNsVm45ZzlXU0NmSG9XTkVyQkdtRmtnYkpDNGxrcDViVWZpcVBHX3h6dmpxWnpqTDVm?oc=5",
+        "source": "中国新闻网",
+        "published": "2026-12-15T05:18:27+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "score": 5.663,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "六日票冠，18项纪录，演唱会电影的爆发时刻",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OV2c3RXRsVWhZTWlOT0NlZXJjcl9DQnE2TTNvTjlyRFRsMEZud3NTU2N4TWRkZVU1cm1jWGYtaFFJZVBpbERmdkkxZ1BkM0JkX1pmN1lxQU1nSUtFcURJbWF0UUlrOGFXeFkzcnJ0cHRzTWVmN1Nsdg?oc=5",
+        "source": "新浪财经",
+        "published": "2026-12-15T14:18:50+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪财经"
+        ],
+        "score": 5.744,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "又有演唱会定档苏州",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkMXBWWnQ1aW15ZENFREJMQjUwd1lhc25Cdkg2a3YzQk1SaTk5a3NzSkVQR3AwbWM1UWFBTnRSd2h6OUVfMDFvZU5ENWtLcVBZTnJJU21oR3dIbmlEZlpzUA?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-15T13:51:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 5.927,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "新专辑“空降”后，王菲《是名》光影音乐艺术展即将启幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10749117.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-15T09:39:23+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "score": 5.576,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      }
+    ]
+  }
+}
