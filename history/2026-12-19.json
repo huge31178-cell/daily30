@@ -1,0 +1,470 @@
+{
+  "version": 3,
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T06:12:47.670982+00:00",
+  "generated_at_beijing": "2026-12-19 14:12",
+  "window_start": "2026-12-18 09:00",
+  "window_end": "2026-12-19 09:00",
+  "method": "精选日报重要性参考 + 新闻媒体独立报道 + 政策民生和重大事件优先 + 同题去重与领域均衡",
+  "warning": "个人新闻索引；相关媒体多并不代表事实已独立核实。精选日报只作排名参考，不会直接复制其全部新闻。",
+  "reference": {
+    "available": true,
+    "source": "每天60秒读懂世界",
+    "date": "2026-12-19",
+    "url": "https://60s-static.viki.moe/",
+    "matching_articles": 2
+  },
+  "stats": {
+    "cn": {
+      "candidate_count": 314,
+      "feeds_available": 10,
+      "feed_count": 10,
+      "publishers_seen": 105,
+      "events_found": 263,
+      "selected_count": 10
+    },
+    "world": {
+      "candidate_count": 304,
+      "feeds_available": 10,
+      "feed_count": 10,
+      "publishers_seen": 81,
+      "events_found": 212,
+      "selected_count": 10
+    },
+    "ent": {
+      "candidate_count": 171,
+      "feeds_available": 7,
+      "feed_count": 7,
+      "publishers_seen": 46,
+      "events_found": 114,
+      "selected_count": 10
+    }
+  },
+  "source_errors": [],
+  "sections": {
+    "cn": [
+      {
+        "title": "赵乐际对印度尼西亚进行正式友好访问_全国人大",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ncEFnMlJDOXRvRkpkVHhWQzdMekN5aHBIOWIxSl9UX3dNZ0ZteC1zYnBZWFJIQmIyb0gzcjh5V3hUTmJjRFRqbXhVbTNZS0xWUUM4LVhTa20wT1lSN2VpYVNWbTFnNnJVMkhGNFJNR2g?oc=5",
+        "source": "北京市人民代表大会常务委员会",
+        "published": "2026-12-19T00:14:29+00:00",
+        "source_count": 3,
+        "sources": [
+          "中华人民共和国驻日本大使馆",
+          "中国共产党新闻网",
+          "北京市人民代表大会常务委员会"
+        ],
+        "score": 9.469,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "外交部发言人就日本政府通过新版“安保三文件”答记者问",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751434.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-18T14:34:16+00:00",
+        "source_count": 3,
+        "sources": [
+          "中国新闻网",
+          "新京报",
+          "海外媒体"
+        ],
+        "score": 9.286,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "AI变革数学居首 中国两项成果入选",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQZjRPYzRxWG00UEVSX0FEMDRNMlVQR1hWU1hIZXNYRVFJV0h2TjdaSmliTUdWZXIzRkJkM1NoRDNfbzBpTmlPWkktcGFvT3FKS21OZ0ZRS3FOOEcxT2RtWU5RRTVtNk92N0FDdGNkZExBcEdKbG41Yg?oc=5",
+        "source": "新浪财经",
+        "published": "2026-12-18T16:15:28+00:00",
+        "source_count": 3,
+        "sources": [
+          "央视网",
+          "新华网",
+          "新浪财经"
+        ],
+        "score": 9.023,
+        "topic": "其他要闻",
+        "editorial_reference": true
+      },
+      {
+        "title": "财政部：前11月全国税收收入17.41万亿元，增长5.6%！个人所得税1.8万亿元，增长22.3%；证券交易印花税增长44.2%",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5qakNvYXdhS2ZzNVlSaFpCczNsaVZHcW9ZU3VjWkZLYS1MODhmSG1KWU5OWmJrSjNUODYtWmxNdjFRWHVENmZDNlpmRmk?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-18T09:12:07+00:00",
+        "source_count": 1,
+        "sources": [
+          "凤凰网"
+        ],
+        "score": 8.488,
+        "topic": "经济民生",
+        "editorial_reference": true
+      },
+      {
+        "title": "王毅将出席世界人工智能合作组织理事会全体会议",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751039.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-18T07:54:57+00:00",
+        "source_count": 3,
+        "sources": [
+          "中国新闻网",
+          "海外媒体",
+          "联合早报"
+        ],
+        "score": 7.831,
+        "topic": "科技产业",
+        "editorial_reference": false
+      },
+      {
+        "title": "“湘医保”APP 业务全面迁入“湘易办”",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRRDRQblVvbE01aDVfWHV0clRCYjVLRDltcHdwdVpCQVpKTTFNSEwyXzNCazZYNi1QZzRfMG1pRWdvZ1FrQ0JOeUlTQXJTcmQ5X0RPRnBrQ2dvZU1JTFZKQTVn?oc=5",
+        "source": "湖南红网",
+        "published": "2026-12-18T14:46:43+00:00",
+        "source_count": 2,
+        "sources": [
+          "华声在线",
+          "湖南红网"
+        ],
+        "score": 7.321,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "有余额即可共济！福建发布医保个账共济新规",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5mMnVpajlQMTNadUpRWGtRZThvdE5EbE1XcS1KcDZWX1dXVlZaOV84SHBhSHQwbHRfMjl1NVp0bWVjSGZIYkpZY0ZPTVA?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-18T14:01:23+00:00",
+        "source_count": 1,
+        "sources": [
+          "凤凰网"
+        ],
+        "score": 7.89,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "当街枪杀美国医保巨头高管，28岁凶手路易吉被判35年零5个月监禁",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcmxXb01vVjhRMFIzeWxWTDk3elh6UjZOQjdHdG9kYmR4Z01Id0EtLUUzVEs4MDZ2U0k4OUZ6M3h1eVl0Vl95bnFIT1d0dXlvR0VLU2NGMzl0UGl4MTJlUzV0UC1nNnBpbVdIX01VajN3SU85UG1scTlWeDZ6RnZGaUxmRGdMZno4Yi1pdg?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-19T00:52:06+00:00",
+        "source_count": 2,
+        "sources": [
+          "每日经济新闻",
+          "海外媒体"
+        ],
+        "score": 7.248,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "日本央行：预计将根据经济、物价和金融形势发展继续加息",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xdTJsWWNucGg0N1NuaTg4eUVYdDNNWkRkejJwSjBXdzJtYUw5Ulpzc1pvSElsOGVuYUI4dk5UUzZUbmstWHg3RDEwak0xRGNnMWY4S2ZpZUNUVUE3SU4xVw?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-18T03:01:18+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 7.729,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "多部门增加调拨5万件中央救灾物资 支持皖鄂湘低温雨雪冰冻救灾救助工作",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751435.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-18T14:43:29+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "score": 5.63,
+        "topic": "其他要闻",
+        "editorial_reference": false
+      }
+    ],
+    "world": [
+      {
+        "title": "安理会致敬即将卸任的联合国秘书长古特雷斯",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oMEgtM3VLQW5mc1ZQT21aVEU5QjVtSWFDcnZnRTFweU4yLXVwSGdUbUJaRnU0aW5RWHFodVdoTGJrZERVSWhSOHh2ODRqMDEzbWhnSGJKYmRWQkJlOV9qRw?oc=5",
+        "source": "光明网",
+        "published": "2026-12-18T21:10:00+00:00",
+        "source_count": 4,
+        "sources": [
+          "东盟头条",
+          "中国新闻网",
+          "光明网",
+          "新华网"
+        ],
+        "score": 10.024,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "日本通过新版“安保三文件”，外交部回应",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc1JKSTJsVXJCZERYNkZNR0hTZ1hrOVVTVXlHM28yTHJDNWJWOHU5SDA1MHVJQVUtVjlzOGgzRUJvUHAzazBJRjR0VFZNeUFFcTF4Qkt4b2dJX0l0N1dKdFNOMWJUM1RCWkhLR3lhVjBtMmJaQXVLWlZqZThuZ1VwS3JJUmR4RGZVd09CNw?oc=5",
+        "source": "21财经",
+        "published": "2026-12-18T08:14:00+00:00",
+        "source_count": 4,
+        "sources": [
+          "21财经",
+          "中国新闻网",
+          "新京报",
+          "界面新闻"
+        ],
+        "score": 9.746,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "中方对联合国刚果（金）维和部队停火监督核查安排表示遗憾",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xcHBEeUdSVkpFM2lCenUxQl9BT2pUN0hKWXAwb1Vzc1dlMmZGS3hfMTl0X2ZIQ2hmTjlZRHBlWjUxNm9JTkh4WTJIOUdEM21YNnlmdEdIZzNNc2FWWDlXWTlMUTVtaHdWUHc?oc=5",
+        "source": "紫牛新闻",
+        "published": "2026-12-19T00:14:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "紫牛新闻"
+        ],
+        "score": 7.749,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "分歧明显，俄乌和谈前景尚不明朗",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbXJsWHYzY193c3lVcXQzdTBXZlpSaXBKcXNiVndKemtMTVpTdzFHOE9JRG10aTRzYWN6aDEyX214b0RpUTcyU1pndHZ3Z29BS1pYaU13VTlQZUhaQm1JMUZoeUhUS2lkNGtySjBENHlnbDRaQi10MnpZN1Q1NXUtWktLSF9qcTRJVWR3dXdlbURsaE92TkpUVnBneEZ0YWNKdUdLYk92aC1oTHRxSWc?oc=5",
+        "source": "北京日报",
+        "published": "2026-12-18T15:56:14+00:00",
+        "source_count": 2,
+        "sources": [
+          "CCTV节目官网",
+          "北京日报"
+        ],
+        "score": 7.668,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "外交部谈日拟通过新版“安保三文件”：国际社会将密切关注日方后续行动",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94Z3lGcXpfVFpxd0Vqa0EtOTZvTVUxTXRWWnhYYk1RNzZfTmNBR1JZNGNuSUhHbWJhRWs1Vi1PVjRQbEc3N0F3d2F1WHh0N2ktQ2hCcXNLQi16X2FRd3k0eXp1bnhxdklSb0FUelRiOEg4SEJFUjRfVQ?oc=5",
+        "source": "新浪财经",
+        "published": "2026-12-18T22:45:58+00:00",
+        "source_count": 3,
+        "sources": [
+          "中国日报网",
+          "新华网",
+          "新浪财经"
+        ],
+        "score": 8.297,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "商务部副部长兼中华人民共和国国际贸易谈判副代表凌激与欧委会贸易和经济安全总司总司长约根森就中欧贸易投资磋商的重点议题举行视频会谈",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzZzRFUFowY21zYnZlMEVWaDZrbC1waWl6N1Y0cC1SS2ozeXFhdFJkaFZaN3dNWEQxYjl1TnFIci1JTWowTGQ5MU15WkxDYWJtQUMtanhQWWZydGpjN240aV9oZw?oc=5",
+        "source": "东方财富",
+        "published": "2026-12-18T11:19:33+00:00",
+        "source_count": 1,
+        "sources": [
+          "东方财富"
+        ],
+        "score": 7.071,
+        "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "中国外交部：不接受、不制造、不拥有、不扩散核武器是日方不可推卸的义务",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlZzFmUzhnR2tOSl9LT0NYN1ZTTFZBdDdwVkVjRDJBYzA3MlF4Rk9iOWlBTWtoWENIR05mTVNaeG5Fdk51MU1VaTVxbw?oc=5",
+        "source": "东盟头条",
+        "published": "2026-12-18T22:00:13+00:00",
+        "source_count": 3,
+        "sources": [
+          "CCTV节目官网",
+          "东盟头条",
+          "海外媒体"
+        ],
+        "score": 8.286,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "泽连斯基称与特朗普进行了磋商，讨论延长停火的可能性",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQzdLN1FiTkFzbHhhVkRrd2tLeFExYmpQX0wwcy0yN3NrLVVyNmV4TDc0YjYxWFJpdExNbmdLSUZpTnp0bVYzNUFkcGZhTnV3YS1CYy1UUnpkTlJjeUhwWVFzZkwxRG1FbFZDNmZ4eVd3bHMzdDJfQW1xT3RlcVFmZFh4T1l5NE0t?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-18T23:31:28+00:00",
+        "source_count": 2,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 7.495,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "鹰派美联储遇上四十年低点日元：日本央行的难题才刚开始",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX09lQVFXTTUwakhFMm5Tc2QtUUJVZDJ4MC1BNzdMejNtdDBta1d4VVd3YzBPT1pZTFNpR0Q2c0hwTEgxMS1ZYW9KX2laREk1M0lJQmdJaFczbTRuQ3V6bGM4YVB4SGMxYnhtQnYtT182NTBzMmcxZGF4Z2FRc0pfREZvZzdQbWJ6MkF1eEUyaVZocWNJ?oc=5",
+        "source": "新浪财经",
+        "published": "2026-12-18T23:17:53+00:00",
+        "source_count": 2,
+        "sources": [
+          "新浪财经",
+          "海外媒体"
+        ],
+        "score": 6.555,
+        "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "马克龙：希望俄乌节日停火转为持久休战",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIOXJXc19GQ1BjbktTLW5ic21SalAzajMxcjZKTnVyOHBJbDZBRXhLNWJ6R2xhc2c5ejdIM0UwZFBhOGRSb3p0WXpjR0tkb1pZTURZUEJtT0wxOERu?oc=5",
+        "source": "网易新闻客户端",
+        "published": "2026-12-18T16:28:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "海外媒体",
+          "网易新闻客户端"
+        ],
+        "score": 7.376,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      }
+    ],
+    "ent": [
+      {
+        "title": "女子花1180元请母亲看那英演唱会，到场发现眼前有“黑线”，要求退款被拒",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZE5ydGZ3QjNhVDJVWWRHeno1cDFJeC1IZW12bGNDaWJDUEpwcWJkYXFLRHFfWkRXOVJlU2FqTWs0dm9mQkpxbU5FSklyLWFKVzVXdktXSmtyd2xHbV9qRFJ3bjNlcElNdjBxWnBTMGp1aEJkeXZxblRkaU9XSk1WNDdkcGlyOWM0TUdRRA?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-18T05:00:27+00:00",
+        "source_count": 4,
+        "sources": [
+          "凤凰网",
+          "新浪财经",
+          "海外媒体"
+        ],
+        "score": 9.548,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "电影《复仇者联盟5》内地票房破5亿",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hZHNZazNBaFNMVGtjeVlFaVd2anJFUUlFWWJ0NDg4NDJzZkZoMTctbG1ISFYyUGVNaDI2RkxNMFFXcS13eC1kcFYwR0JycmtEQlBGU1N1RDg?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-19T00:30:41+00:00",
+        "source_count": 2,
+        "sources": [
+          "东方财富",
+          "海外媒体"
+        ],
+        "score": 6.183,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "深圳，又跑出一个明星IPO！",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5feGdzMVFxaTI0ZS1nZUFkdWFOdjlhU0VNeFZjUG9oeHJpbUk4QUZsMzhGOTE5ZHJEeDJRU05rSzBROXBVZmRnUHZzc1ZmVGNRbTBINTF4ak1BZnlzUkVxVA?oc=5",
+        "source": "证券之星",
+        "published": "2026-12-18T11:51:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "海外媒体",
+          "证券之星"
+        ],
+        "score": 6.028,
+        "topic": "明星动态",
+        "editorial_reference": false
+      },
+      {
+        "title": "田馥甄小巨蛋演唱会12月12日开唱 陈建骐任音乐总监",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lTWoxbmgzZ1lKLWRGay1LdWJiVWlJbmRyRmZLdUNObUVmQllvWjFEYjVHdkpoMEJIeVQxUFJqbE5xWU45aDhFYWN1S2xUU2phMXN2MGg0X205RXJVQUV6dXd0MHpWbThieDEzcUF2TVN0UmM?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-18T21:13:41+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 5.935,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "年底娱乐圈的“期末大考”来了，后天海口直接变成大型追星现场。[憧憬]12月20日腾讯视频星光大赏在海口五源河体育馆开锣，官宣阵容相当能打：时代少年团马嘉祺、丁程鑫、宋亚轩、贺峻霖组团到场，刘宇宁、鞠婧祎、赵今麦、张凌赫、陈都灵也都在名单里，横跨演员、歌",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16UmdSeU1nRkR3TTd2czlxc0R4aDJYMHNlOG9wd081S0dXZ0R3bjZmUU9yWFUxT3hzWGxQdElfMFlCOXQtN0o5bWtvOVI4QlkwcWhRa2hHektXUXlRVDUtVmpnQQ?oc=5",
+        "source": "手机新浪网",
+        "published": "2026-12-18T15:04:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "手机新浪网"
+        ],
+        "score": 5.835,
+        "topic": "明星动态",
+        "editorial_reference": false
+      },
+      {
+        "title": "户外旅行综艺《旷野地图加载中》定档，大张伟许凯周笔畅等加盟",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EeGthSmIwNzBSVFN4R3hMd3d4TGYyLTJNYUdkaDJQZFNzWjlnQUJlMDNTcV9VOE9KbDV3eVN6V0hPd3p0Q2ZRTVkxSWVpZm44SmhwOHktZi1fZGVsZy11UmIyQnc?oc=5",
+        "source": "新京报",
+        "published": "2026-12-18T10:18:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "新京报"
+        ],
+        "score": 5.816,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "2026 年 12 月电影票房突破 10 亿元，《复仇者联盟 5》以 5.88 亿领跑",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lZlJpc3haYTRYVHRkaHlvVWVVQ1BOSlNiU3VNOVo2V1NOczhZTUZRcDRuRC1HclZndjlMSmthN09YdjhQM2xNeEJjZE9TTGxDc0lORmdn?oc=5",
+        "source": "腾讯新闻",
+        "published": "2026-12-18T12:30:38+00:00",
+        "source_count": 1,
+        "sources": [
+          "腾讯新闻"
+        ],
+        "score": 5.768,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "中戏已删除演员荣梓杉新生发言内容，待播剧《咸鱼飞升》、综艺《花少6》删除其名字",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GYUZSazVzMWlneXZQWDNJUHptSU1INHRCUHZQZ1pYTGNMUXJxVnVCeUZ2LW5OQ1B0bDlQV2VZa0NjYWs3dEt3M05pZEswbzQ?oc=5",
+        "source": "新蓝网",
+        "published": "2026-12-18T04:22:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "新蓝网"
+        ],
+        "score": 5.679,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "刘德华朱丽倩油画婚纱照 演唱会首公开结婚油画",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoQ1Y2dWJ5bFRkanNLX2VwQlR3RkdzWURONHM4SFd1ZnhCb0VhTGF3Z3RTT3dnOEllSEE5Z2JuS3FOLUJfdlM4MXlCR1hQdlpEb2kwZ2YteGxjZ1dzVHI5bkxfVkp4NWh1cGRkSEVCb0U?oc=5",
+        "source": "中华网",
+        "published": "2026-12-19T00:35:22+00:00",
+        "source_count": 1,
+        "sources": [
+          "中华网"
+        ],
+        "score": 5.894,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "《沙海之门》荣梓杉角色换人补拍，导演回应：欢迎大家推荐演员",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aRVJOMUpJOXJqX0UydkNscTZUMThDMllYSk50TDFBMDc5QktEbW5OamF0U0VMSUFvbHhWR0pwVVhDaURYTkNFSndiaFJETmoxUFU2VVMyV1o5WEhfMGxxNW9RWHo?oc=5",
+        "source": "新京报",
+        "published": "2026-12-18T08:44:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "新京报",
+          "新浪新闻_手机新浪网"
+        ],
+        "score": 5.764,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      }
+    ]
+  }
+}
