@@ -1,0 +1,458 @@
+{
+  "version": 3,
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T07:34:20.016810+00:00",
+  "generated_at_beijing": "2026-12-22 15:34",
+  "window_start": "2026-12-21 09:00",
+  "window_end": "2026-12-22 09:00",
+  "method": "精选日报重要性参考 + 新闻媒体独立报道 + 政策民生和重大事件优先 + 同题去重与领域均衡",
+  "warning": "个人新闻索引；相关媒体多并不代表事实已独立核实。精选日报只作排名参考，不会直接复制其全部新闻。",
+  "reference": {
+    "available": true,
+    "source": "每天60秒读懂世界",
+    "date": "2026-12-22",
+    "url": "https://mp.weixin.qq.com/s/fByZgDwLdHOgMH7HL9609g",
+    "matching_articles": 5
+  },
+  "stats": {
+    "cn": {
+      "candidate_count": 202,
+      "feeds_available": 10,
+      "feed_count": 10,
+      "publishers_seen": 90,
+      "events_found": 183,
+      "selected_count": 10
+    },
+    "world": {
+      "candidate_count": 276,
+      "feeds_available": 10,
+      "feed_count": 10,
+      "publishers_seen": 79,
+      "events_found": 192,
+      "selected_count": 10
+    },
+    "ent": {
+      "candidate_count": 176,
+      "feeds_available": 7,
+      "feed_count": 7,
+      "publishers_seen": 58,
+      "events_found": 105,
+      "selected_count": 10
+    }
+  },
+  "source_errors": [],
+  "sections": {
+    "cn": [
+      {
+        "title": "事关肿瘤治疗 CAR-T医疗服务费用纳入医保支付",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752680.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-22T00:01:22+00:00",
+        "source_count": 4,
+        "sources": [
+          "中国新闻网",
+          "搜狐网",
+          "海外媒体"
+        ],
+        "score": 10.623,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "我国建立新药首发价格形成机制新规将于明年1月1日起实施-新闻中心",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLQ0RCajJSYjdaWGZjOGRTaUxKb2JDYmZieFowTjh4NGp4WVVKU0pQV2JBWlpsN0RXa21WTnlVZFZEOTc3NXRFUk9NajBIbE9Gb3RZUU5TbUVRTDg3b0txWTc0SWZZWmU5?oc=5",
+        "source": "中国宁波网",
+        "published": "2026-12-21T11:05:06+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国宁波网"
+        ],
+        "score": 9.367,
+        "topic": "政策政务",
+        "editorial_reference": true
+      },
+      {
+        "title": "国家医保局：建立新药首发价格形成机制，除麻醉药品和第一类精神药品外，其余新上市药品实行市场调节价；明年1月1日起实施",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YQk9jTElQRnNzTGRhNVcxN3dLdS1GT1NVd2RrZWVyMUFURXBRVkpJVVlzMVhzODJuT0NjanJ3NHVmblhya0ZyWHJldjlUQ3J2aEZfNmVxM3MtV3BhTXhZYQ?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-21T10:26:11+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 8.165,
+        "topic": "经济民生",
+        "editorial_reference": true
+      },
+      {
+        "title": "社保基金新规明年施行 长周期考核首入规章",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Jd2d1UXYxMldtNVZmNWl0ZUtESUJCX2UtMC1yOVBpY3RUS2xIUFhsNTFPaFJ4MHplUVZBUXhxS25MeVBESUIxTWRVNk1Wdlpka3RJYmc3WXVkdV9paVhqRw?oc=5",
+        "source": "同花顺财经",
+        "published": "2026-12-21T18:22:42+00:00",
+        "source_count": 1,
+        "sources": [
+          "同花顺财经"
+        ],
+        "score": 8.023,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "下月起实施！社保基金投资新规四大重要变化",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZl9Dc01naEZLajM0czBoTEZERzFpdkFLdktkZVhnTDlEY2J4REg4cDc0Yi11Uk5rNVhXb3pxZl9NWjVSYlBTR0VYZVkzelNPVF9VLWdBVWhWUGFzVTJGQVVaQU5BT1BGMlRvcjBOaUJIRGMyS0hjdUxuam1FdTdMVTZSZnp2WGVVODAzSw?oc=5",
+        "source": "21财经",
+        "published": "2026-12-21T12:14:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "21财经"
+        ],
+        "score": 7.864,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "“汉语盘点2026”年度字词揭晓，“智”“词元（token）”“人”“人工智能治理”当选年度字词",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9EbEFLVEJWQTB3eW92TzRQZTh5dENSQTkyREhzZThlaFIzd2J6Sm1TMGJ6NE1uLUdPOUxRWVZ2bkQ4OWgtZExDQmgyMXh6WGdJVEhyeHdJUEZKekhjeTBNMTlDVGgyNE13VmQ3R21pWmtXZw?oc=5",
+        "source": "京报网",
+        "published": "2026-12-21T08:40:48+00:00",
+        "source_count": 1,
+        "sources": [
+          "京报网"
+        ],
+        "score": 6.509,
+        "topic": "科技产业",
+        "editorial_reference": true
+      },
+      {
+        "title": "世行上调2026 年中国经济增速预期",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcXNwM0tvRVphb0xkTG9JaHB5ZlA2amhzRUNuWWh1X3htYzdONFRmbXpVUmtTbnVkUm91ZUVONWlhQmpqd3NCaGJPLTdMb0R5bFVLbkhJTG5rRDA0ckFaTFAzM0FtNWRJdWpGM2xrZHg3ZEtzUmVET0VUbzZaRTE1eDBB?oc=5",
+        "source": "天津日报",
+        "published": "2026-12-21T22:00:01+00:00",
+        "source_count": 1,
+        "sources": [
+          "天津日报"
+        ],
+        "score": 6.749,
+        "topic": "经济民生",
+        "editorial_reference": true
+      },
+      {
+        "title": "大华股份：子公司中标36.94亿元中国移动人工智能超节点设备采购项目",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LTXB3ZXpHVzhJenEtMXJtS053aUdDWDNvUEpTNmZvZno5SmZQWHNMNGtPbVo4anQxNDI1WlgxblZQekVnZGpkRkc2bnMwTTcxWEpJMGNjOFU4QkgzYjg2Rlp3?oc=5",
+        "source": "证券之星",
+        "published": "2026-12-21T11:47:23+00:00",
+        "source_count": 2,
+        "sources": [
+          "东方财富",
+          "证券之星"
+        ],
+        "score": 5.931,
+        "topic": "科技产业",
+        "editorial_reference": false
+      },
+      {
+        "title": "外交部发言人介绍王毅外长出席世界人工智能合作组织理事会全体会议有关情况",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZF9LNVNJNHdGRlgwQW50YXgyUzJzMHAtbF9YQU4zdlBIY1hrc0Y3N21pc3hkajB3UXVGUEhjUk5mQzQ5Rk9GQWVMRjB6WHdRbVRpT3VGNG5USml5TFVsVE9tX3R1c1hmUkpCcTNOOEdqSHZaR0M3STNGdUFLQS0tSWZxU2dKV0dUNk1mcGNNNmg?oc=5",
+        "source": "中华人民共和国外交部",
+        "published": "2026-12-21T11:07:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "中华人民共和国外交部"
+        ],
+        "score": 6.918,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "王毅：开创中国—中亚命运共同体更加美好的明天",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16RllodkF6TFkyTTBrTS1EdXF2SlZlZ0pTQzNENnE0NjdodV9rdmVha3ltdDZqN3RGUWNyOW85Q1QyTHo5MXJXN0ZYMXRtQ3VmZjdQa3FObEhkUS16Y0V4R21ncnB5aFhC?oc=5",
+        "source": "中国新闻网",
+        "published": "2026-12-21T13:27:08+00:00",
+        "source_count": 2,
+        "sources": [
+          "中华人民共和国驻大韩民国大使馆",
+          "中国新闻网"
+        ],
+        "score": 4.832,
+        "topic": "其他要闻",
+        "editorial_reference": false
+      }
+    ],
+    "world": [
+      {
+        "title": "安理会通过决议 向联大推荐波拉德为联合国代理秘书长",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752671.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-21T23:46:01+00:00",
+        "source_count": 9,
+        "sources": [
+          "中国新闻网",
+          "凤凰网",
+          "北京日报",
+          "搜狐网",
+          "新华网",
+          "海外媒体"
+        ],
+        "score": 10.105,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "“英法正准备迈向对俄战争”",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xZEhZQ2RYRi14UTJRQ29oRU95OW54SDBYR1plelBvZjdpZ1hFdy15QXNTamY0SVVEbXdMY1VQU2xzUW9ua1JpOTZpeDdXMC00VXJHQnlHTURBM0F3OG41Nmc0aG5yTU9CRGpVR3daay04Mzh4Zm9jag?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-21T23:15:54+00:00",
+        "source_count": 3,
+        "sources": [
+          "中华军事",
+          "凤凰网",
+          "海外媒体"
+        ],
+        "score": 9.179,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "美联储明年1月加息25个基点的概率为85%",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ENlhUYnNudktJc1pMalhmLXB1dEFTSjhnVDhuOFRfcWtNOENleGF1blpSQUUxdUFYMWtBR0hTTWlNYUpmMGw2dWFpaExQOFFpcV9B?oc=5",
+        "source": "大河财立方",
+        "published": "2026-12-21T22:02:39+00:00",
+        "source_count": 3,
+        "sources": [
+          "大河财立方",
+          "海外媒体"
+        ],
+        "score": 8.219,
+        "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "美国国会通过首部预测市场法案，拟禁止涉及死亡、战争及恐怖主义的合约",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nVW1Rdnd5ZTQ0dkZRcHo1S3Zma2FRUHpDRjNJMEdaaWk3RG1pd1lyaWtmckJTQmJ0UlRFVmJWZnQ0U1NJNEQ5bVNsQ0VXRmxnbE1qRnFZbk1OOWFQQ2JDbW9TQ1ZaUQ?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-22T00:02:12+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 7.676,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "特朗普施压美联储：将利率降低3个百分点，可在未来十年内为美国带来20万亿美元收益",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GcVJ3WTFiTGNJSEoxVEIzRHdGSWZCNk5uMk5mcENwTlRibzdoSVFuYU12R0t3ZkJ4RWs4WXRwMVZsWUJvOEVwRkdhbTBRaGxlY3NEal96WlZjYVREVUhZWg?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-21T06:51:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 7.433,
+        "topic": "国际经济",
+        "editorial_reference": true
+      },
+      {
+        "title": "中国外交部：中方坚决反对没有国际法依据的非法单边制裁",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wdFF4SkhjbnhVWS1idnJaTEFQWWlaU1FJcUkyNTY2cF9LZWFzWFB1SUstdjNIS1JYdTY3el82VWMzYk15UkU1WG5OSQ?oc=5",
+        "source": "东盟头条",
+        "published": "2026-12-21T18:33:54+00:00",
+        "source_count": 1,
+        "sources": [
+          "东盟头条"
+        ],
+        "score": 7.236,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "[东方时空]法案搁置美国国会能否制约总统战争权力？美国国会难以全面制约总统权力和政策走向",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10UnItLTE4TW5ad0ItblE0c1M4VU5VLTRmV1AyMXBXRlJOUlFxMjVTR3NMY2dTM1dKalpwQWZURGFkQVBnd19fMlVDbmE1NGY5UW5icnpzX1RvX3R6YW42NzlGX0UzZFBEbHU4TlRWVTE4dkl6T0E?oc=5",
+        "source": "CCTV节目官网",
+        "published": "2026-12-21T12:42:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "CCTV节目官网"
+        ],
+        "score": 7.321,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "外交部回应中国公司被美制裁，百亿私募曝兑付问题 ｜830晚报",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYmZYNkxKMzdMSnk0QkcxcXZnTlU2dElrZXJzbG84c3dpdU16eU9RU1MwUWR2Z3M2cmVkeF8wREdTRVV1R1hhaEx5bndyVW5JeXA1N21IQV8tNjBLR2h4Sno5WTExcW5Pd0daRHh2V0kwdU9sSl9Xcldkb2xjTkZzUjRJcXRzLUNIeEN0UzNn?oc=5",
+        "source": "21财经",
+        "published": "2026-12-21T12:30:02+00:00",
+        "source_count": 1,
+        "sources": [
+          "21财经"
+        ],
+        "score": 7.148,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "美联储，大消息！特朗普喊话！",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aSmY0bVRfVDBhZ1VTck1OSms1Mm1hVFF5UFFSZFhtdE1jVnIzLTFZTEV4ZWkwVy1oa3FaVlN4OXAwV2ZfSmdMVDh2TmlzdFFvTVRxOFAyZW1nZ0dP?oc=5",
+        "source": "证券时报",
+        "published": "2026-12-21T23:36:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "新浪财经",
+          "证券时报"
+        ],
+        "score": 6.85,
+        "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "[东方时空]法案搁置美国国会能否制约总统战争权力？法案受阻将给美国国防军备带来哪些影响？",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FQTdHdEhBNG1RNnVLS1FWMHlCSVRKaW1heUdIcU9BOWRuOF9TbXZaRHFjbjhIbkdFWGJGR3p6YmRaOTRjNlJzeUw2TmFja1F0M2loRlZuLXNVMlVmSW5QZ3E4U082ZWRUV2lFVXJxXzRCSk55dXc?oc=5",
+        "source": "CCTV节目官网",
+        "published": "2026-12-21T12:40:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "CCTV节目官网"
+        ],
+        "score": 7.32,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      }
+    ],
+    "ent": [
+      {
+        "title": "46岁男歌手舞台上突发跌倒！“出现大脑缺血、身体严重透支”，演出紧急取消",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jZ0V2RVBGbUxyeW1NMWlJdkRXLUFKaXJ1cHFRR1J3NExyRkN5V29Tb3dtUExBclpDLWJtdVNocWFmcmExWEU2NmdBLUU1MzdSVG5MT2c5ZzlEWWpOMHdwYw?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-21T01:00:01+00:00",
+        "source_count": 2,
+        "sources": [
+          "凤凰网",
+          "海外媒体"
+        ],
+        "score": 7.219,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "家门口追星安排！海口五源河体育馆明年将办25场演唱会",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wdTh0ZDBQMDJNRlladzRvRkRwYV9RWUUyNWMyWlBxalB6NFczQzJ6b2tCdndVaHhyNjBOanM3NkphRm1mbXdlZmFPWW9ZcnpBWGh6NUdGNHA4MThPYTBqaA?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-21T03:47:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "凤凰网",
+          "海外媒体"
+        ],
+        "score": 6.326,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "2026年贺岁档电影票房已接近15亿元丨财经早餐",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9peFgxMHFyc2hOZG5NX2NuSU5xcG5qWnVVZmp3QWJaVmw4X3p0X3IyX1hKaXh3NWhteTd2dC1ES1R5SFBtbjR0bXc3RkpPc2g4dm1ULTBoTlB5bk56eFZ5RlpHcw?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-21T22:43:10+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 6.017,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "演唱会电影走红，电影产业迎来新增量？",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB6WDNYaUdDLW5VVXFYUUR4M01QZC05YXhyU2FoYXZCV0dtS1VPRWNwZ2tyTmhvcW9mVFZGWk9XTDIxX2hSaEkzYURIYW4?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-21T13:51:03+00:00",
+        "source_count": 1,
+        "sources": [
+          "凤凰网"
+        ],
+        "score": 5.807,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "女演员涉税风波致主演电视剧陷入播出困局，制片方索赔3500万元 法院判了",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94YmctSGhmQ0E5a0c2V2cwMU9pUE1DVDRPOGg5cThlTm8wSmN0V0Y2TDRYSTg1NWRpbXQ3cV9lSkFnTjU1Q2dtbDhQSEFaajFnMUhRckNR?oc=5",
+        "source": "搜狐网",
+        "published": "2026-12-21T12:07:33+00:00",
+        "source_count": 1,
+        "sources": [
+          "搜狐网"
+        ],
+        "score": 5.762,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "审批通过！成都又一场演唱会定档！还有跨年晚会明日开票",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WSFQ5QlFmUk44Z2dvSnBIQXo3d1dsZWxyczJRcUViOXNMOUJYWHR3NXRmWWlhelQxR1RydG5tUkt0eGNqS2VWMV9tcGE?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-21T12:58:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "凤凰网"
+        ],
+        "score": 5.725,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "女演员袁冰妍，被判赔近2500万元",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FSGVUZFozbkpheXZsNGpfQUN6akNZSldEZERfZTFhdThsTnNVSlcwY1hfSVpDRWhHVWszLTFVRk55dUZpMnFHWDZqdnNZeDBHOFVZUVJB?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-21T15:31:55+00:00",
+        "source_count": 2,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 5.842,
+        "topic": "明星动态",
+        "editorial_reference": false
+      },
+      {
+        "title": "《一生所爱》原唱卢冠廷现身张杰香港演唱会",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xQ1ZqQ3ZzSmJULU4zV1N0V0N2RU1SVWJiWFV0M1lBajJyZV9Tejk5SEF1MTBCWHo2WC1xWno0amF2WWRJeU00T3RMR01GNUZxOUVmbHpJSWJZVlNvWTdNYlJvWDdLTzE4SFBXbllfWENsRmRUN2c2N2pmaUNUWjQ?oc=5",
+        "source": "中国新闻网",
+        "published": "2026-12-21T02:28:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "中国新闻网",
+          "新浪财经_金融信息服务商"
+        ],
+        "score": 6.221,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "全球电影票房都在复苏",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40ZmNFZjR4T1JxQ3lUVVd3R3ZQSkZKclpRZjRuY2V0VkREamV2WVE0dXctUG9ITE0zMUgwZnJBTE5FdUIzWWlZbmw2SjBJNTRYNXpPeWxodjZ1by1obzhHLUVVUQ?oc=5",
+        "source": "手机新浪网",
+        "published": "2026-12-21T08:44:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "手机新浪网"
+        ],
+        "score": 5.713,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "逝者 | 演员安雯去世！曾在87版《红楼梦》中饰演晴雯",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pSFRzWjl4R2FTNEJwMUI1Y29rbFJqeHZ2VjAxWjk3dWNOMWJrbk1Xak82dXZSck1RZFd2N0FyNGxXMXlHaUp1a3gyRkgzcmZoOEt1SndBZTNyUkZqME9ObWEzOW05dFUta2stM0Y3MEZRMGxRdWI1THJhNFY?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-22T00:47:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 4.447,
+        "topic": "明星动态",
+        "editorial_reference": false
+      }
+    ]
+  }
+}
