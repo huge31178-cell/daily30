@@ -1,0 +1,464 @@
+{
+  "version": 3,
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T07:16:04.903934+00:00",
+  "generated_at_beijing": "2026-12-27 15:16",
+  "window_start": "2026-12-26 09:00",
+  "window_end": "2026-12-27 09:00",
+  "method": "精选日报重要性参考 + 新闻媒体独立报道 + 政策民生和重大事件优先 + 同题去重与领域均衡",
+  "warning": "个人新闻索引；相关媒体多并不代表事实已独立核实。精选日报只作排名参考，不会直接复制其全部新闻。",
+  "reference": {
+    "available": true,
+    "source": "每天60秒读懂世界",
+    "date": "2026-12-27",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzkyNDE4NDQ0Nw==&mid=2247499202&idx=1&sn=4924d685c09e7e9bd7f1260abb3d9114",
+    "matching_articles": 0
+  },
+  "stats": {
+    "cn": {
+      "candidate_count": 89,
+      "feeds_available": 7,
+      "feed_count": 10,
+      "publishers_seen": 34,
+      "events_found": 76,
+      "selected_count": 10
+    },
+    "world": {
+      "candidate_count": 237,
+      "feeds_available": 9,
+      "feed_count": 10,
+      "publishers_seen": 67,
+      "events_found": 157,
+      "selected_count": 10
+    },
+    "ent": {
+      "candidate_count": 172,
+      "feeds_available": 7,
+      "feed_count": 7,
+      "publishers_seen": 31,
+      "events_found": 130,
+      "selected_count": 10
+    }
+  },
+  "source_errors": [
+    "聚合·中国要闻",
+    "聚合·科技产业",
+    "聚合·民生经济",
+    "聚合·全球要闻"
+  ],
+  "sections": {
+    "cn": [
+      {
+        "title": "中国证监会与中国人民银行、国务院国资委、金融监管总局等交流 进一步完善资本市场稳市机制",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZzg5Mkl3ZWRpNWtEVlJhRkItWDNXZFV6b014TUYtNlB3Tm1VUDNhN0wtSzdqbTVvVzlMQkhzSVFRc3BfTXVlM1h4cThCam9NakNwaXplN3NXbmxvdk9PYW03MXloaHphWkNheGd5SUFManZwWW0yQ1Z5SDdqUlc2dlN3?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-26T17:42:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 6.794,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "国务院食安办挂牌督办哈尔滨猪肉事件",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XLTF0ZXhzN3J1N2ZvWnZxN3hoMERSaVQ5MmtqcHpmODRYYzZhekZiT1otUU9McTZRUy1xM3pYdm5vV3FTOHhkQTJzLWZNdkZRcmR3aXZhYlVpN0FycnNxMQ?oc=5",
+        "source": "东方财富",
+        "published": "2026-12-27T00:54:37+00:00",
+        "source_count": 1,
+        "sources": [
+          "东方财富"
+        ],
+        "score": 6.009,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "新版医保药品目录明年1月1日实施 将给患者带来什么",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755433.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-26T22:22:26+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "score": 5.752,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "赵跃：《社会改革专题论文集 》连载01 第一篇 关于振兴中华民族的若干重大改革建议——纪念中国共产党成立90周年",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zcHE0MGVNYk9NSEdhSWd3Y0pzbURIalpVUmtXUkI3cHZPUFBQc2VhaUYtaXlTNjlGSG1ySUlieDktQkVMNk9QUmE0M2ZqRV9TbUVQZVA3TThRb251X1ZaZWtYaEIyUUY4?oc=5",
+        "source": "乌有之乡网刊",
+        "published": "2026-12-26T07:16:09+00:00",
+        "source_count": 1,
+        "sources": [
+          "乌有之乡网刊"
+        ],
+        "score": 5.491,
+        "topic": "其他要闻",
+        "editorial_reference": false
+      },
+      {
+        "title": "08:13:51【财政部将于上午10:35-11:35招标发行两期国债 期限91D、30Y】",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB6MVVIem9BdEtVM19HTWRmYUx2ajJVVzRVRURmTDQyQ28zaTZPZjBTbXJlNVY4UC1xblNHdUM4NFZuQmltemdiWA?oc=5",
+        "source": "财联社",
+        "published": "2026-12-26T15:51:50+00:00",
+        "source_count": 1,
+        "sources": [
+          "财联社"
+        ],
+        "score": 5.467,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "巴西南部一养老院火灾致14人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755429.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-26T22:03:21+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "score": 5.267,
+        "topic": "社会热点",
+        "editorial_reference": false
+      },
+      {
+        "title": "广州人大立法连中“三元”",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fLW9rdS1CbUp0TnJpamNvSnJhV05Kc2k4TWw2dGhERDN3MHpJMHZaWEkzbjBkNVR6TWdkYk95WGFpRzY3T3ZYNHFfakZwU3FtTmc4cl9LWUo1QndIOXNneDhSYmJoak9kbWNhYXpUVXBwby1k?oc=5",
+        "source": "广州市人民政府",
+        "published": "2026-12-26T01:38:23+00:00",
+        "source_count": 1,
+        "sources": [
+          "广州市人民政府"
+        ],
+        "score": 5.699,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "新京报社社长毛晓刚：让中国品牌被看见，更让中国品牌被尊敬",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTTB6Z3FnOE5PbDZvZ0x1OUxyOFEwTl9ncXNPUWNUMTQwNWR5Vkh4ZTBXUWJfRHNUUWF5dlMxelZVSXktV3o5cTJRMEh6ai1INndTXzEtcmtoay1jam9CYVYwWVl6TW44Uml6QnNIcXQtRDhYeER4eUtzdXYxSHVOczg2dkZvcFB4?oc=5",
+        "source": "搜狐网",
+        "published": "2026-12-26T11:45:14+00:00",
+        "source_count": 2,
+        "sources": [
+          "搜狐网",
+          "新京报"
+        ],
+        "score": 4.757,
+        "topic": "其他要闻",
+        "editorial_reference": false
+      },
+      {
+        "title": "众智园在北京启动 将建设国家众智人工智能产业园",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755396.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-26T13:01:46+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "score": 4.305,
+        "topic": "科技产业",
+        "editorial_reference": false
+      },
+      {
+        "title": "政策宣讲进企业 扩面提质惠民生",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcFZzb0xJU09xTkxWXzJGdV9tUjh4ckpzVXNEYUJxRXMyTDVpcU5jRHFNMzJna1dpOHctVHM1SWtyTGlWV3hWSG9HMFJmWjUtQm1FZTZNXzZRck9SamZVVE1JZHdnRTQxeEFEWTRmN1VNaUhXaWNjNjEyZW94Nmwzekw1V25EZVp0ZjROa1RHYTRGSDA?oc=5",
+        "source": "烟台市人民政府",
+        "published": "2026-12-26T13:50:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "烟台市人民政府"
+        ],
+        "score": 5.637,
+        "topic": "政策政务",
+        "editorial_reference": false
+      }
+    ],
+    "world": [
+      {
+        "title": "第一阶段节日停火结束，俄称对乌实施集群打击",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBIRW5oTlR6NzNtdEdIWnBJcGwtenFVQTBnWXEyUzJLbDJ2Y2tnRHJDZndCcV9MTkNWcjM0dWxHMVZfSGhxa0dmWE82aTlkY2xNenVhdUI4RlJHaVlRbHdWZHJBX25UQlFFRXhuanp6UEpQUQ?oc=5",
+        "source": "京报网",
+        "published": "2026-12-26T05:20:00+00:00",
+        "source_count": 5,
+        "sources": [
+          "中國評論新聞",
+          "京报网",
+          "凤凰网",
+          "搜狐网",
+          "新京报"
+        ],
+        "score": 10.429,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "俄乌战争以来首次 俄巡航导弹疑似入侵芬兰领空遭击落",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wTC1KWDZqZ2VyWUZuWklNUVR4RkpoS3VMVGVQSWIyczZQd3ZuLVQtY0liU29NaGVVXzRMWTc4eUFNWURVd3gtU0R0aVRJcnItTTF6R0wtU1lYVFY4aWNLbkQyUE54NzMzRFkwZw?oc=5",
+        "source": "早晨报",
+        "published": "2026-12-26T23:35:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "早晨报",
+          "联合早报"
+        ],
+        "score": 7.489,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "俄外长拉夫罗夫：西方用制裁、关税“惩罚”强劲竞争者，阻挡多极化",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yX3F2M2dBUUdST2k0QUQzTGF1aW94VUlnVjhOdU90MDFaX3p2VGRZWDlVU29tdllGaW1IQzMwLWhpcFhVVDJLT1ZjWnJlNDBsemVpNmdhMFhEOERZbm5QeFoxTUJubndVa0tKZEd4Sjk?oc=5",
+        "source": "新浪新闻_手机新浪网",
+        "published": "2026-12-26T04:13:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻_手机新浪网"
+        ],
+        "score": 6.927,
+        "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "叙利亚外交部谴责也门胡塞武装对沙特阿拉伯的袭击。",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jM2tNZHRscjhQTnlIZ21FbFdVejhfS2J0MHZ5SFJvcUtwOE9tTWxRdGhxUFVmVU1qaHBNQ3pBZnNfWVBvYzJSdEZocw?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-26T23:23:14+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 7.306,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "御瓷远行 连通亚洲 解码永宣宫廷瓷器的外交故事",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52RzV2bnN1YU13NDVRWGt2c1VlZ0d3Nl9vNGhmXzlFUGNNWi04ZkhmaDhBTlB6T1NEeFIyNExDUTRTR1JHTkkxMU4yZWhsUnFHeXFGRDd3?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-26T12:48:54+00:00",
+        "source_count": 2,
+        "sources": [
+          "上观",
+          "海外媒体"
+        ],
+        "score": 6.502,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "外交部：敦促美方不得推动芯片法案落地实施",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE95NGQtSDR3RWEwVDVQUDgybXp1ZWtZMWotdTdkYTgzUUU1ZU90Vk9KSTgzbmtGVTNzdXlNUHJSZVlnMExmN1hRVklLRzBjbDIxZDJFOTdmZjBtT2FHVE90ajU3VkNqYk5Kbll5T0h5WElUUQ?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-26T10:07:01+00:00",
+        "source_count": 2,
+        "sources": [
+          "CCTV节目官网",
+          "新浪新闻"
+        ],
+        "score": 6.463,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "吉利手速太快！加拿大关税松绑，银河E5抢先送达",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU29EUW5ZQk8xRWpyZDZZcHZXandqNGxQa3BsZmlaU25WVWladzlfdm04Y2RJTlA4MjUwTHVaejdIX1ZjeGZHYUtZNHJScndibjdtdF9zRXFtSVRZWFU4UnVsXzNPWG9KX0JLNlA5V183NWNyMWdWeko1a1E2VXV6MDh5Q3E1MkFCSDlhYg?oc=5",
+        "source": "搜狐网",
+        "published": "2026-12-26T09:16:30+00:00",
+        "source_count": 2,
+        "sources": [
+          "搜狐网",
+          "汽车之家"
+        ],
+        "score": 6.351,
+        "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "俄乌48小时停火结束 基辅遭导弹袭击",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNelZDVlVJb1YxNC1hZF8xTEE4QWFheFl5UnVTNzEtck9RY1ctd0szQkJqb1phSDM5Q2JMaUE1WFhINTFtSUU2UDN4ZXNaS0syaWFmdThvVHZzekRzLW1mbThsU2JVYlZGamRFRFlROFBTdjA4US01QlRQSjh0ZkYtcTFONFU3Z2tS?oc=5",
+        "source": "搜狐网",
+        "published": "2026-12-26T09:43:27+00:00",
+        "source_count": 2,
+        "sources": [
+          "CCTV节目官网",
+          "搜狐网"
+        ],
+        "score": 7.277,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "黄金周评：金价逼近一个月低位！美联储“鹰爪”压顶、美债收益率破5%，2027年大反弹还有戏吗？",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQWVCeG5mNWd5allZbnE1eGllVTZ6TXZkeGZMajB4MFVRR1d3elJHT096ZmJ0azM1b3A2THRHR2ZBVkRDcWZRMGZZb2FWbzFYdU1LMV9CN0t5Nm41T1UwUldENktleFZLdlRFVWRxc1ItTDBRVE5zLVlDOGE1YzA4RGs0V01GVnRx?oc=5",
+        "source": "搜狐网",
+        "published": "2026-12-26T03:21:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "搜狐网",
+          "汇通财经"
+        ],
+        "score": 6.264,
+        "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "第31届联合国气候变化大会在土耳其举行",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZDNFOGFNaHB1elF5UFFxSl9rQVNPUlBUSzVhOWp2cWJyQnJaYXp0QnBSOHBSbi1kNFQ4MXptb0JHX0ZHMGxWblFDMXA3cHZwal95MmFPVk01bmV4VnFXVmhEUnFvS0ZpdVVaWEJ4WER3RnNqUlljbFhZdzJwdzQ5UUdOcXZ1aXJ4?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-26T08:00:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 6.132,
+        "topic": "国际政治",
+        "editorial_reference": false
+      }
+    ],
+    "ent": [
+      {
+        "title": "2026贺岁档总票房破16亿",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3NWtmUEJSRC1URnNfZ1M4MmZNWTQtSlQ1SDZMSDBIdmh2a2doVnlydVFvTVdycmctaUZLdGJNRG9pc2EzdGpyOXF2N0FTc0Zld3dUNDI4dFJXQUtNNWhNQg?oc=5",
+        "source": "东方财富",
+        "published": "2026-12-26T22:43:12+00:00",
+        "source_count": 8,
+        "sources": [
+          "东方财富",
+          "搜狐网",
+          "新浪财经",
+          "海外媒体",
+          "腾讯新闻",
+          "证券之星"
+        ],
+        "score": 11.017,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "《哈利波特》电视剧首播：比电影更忠于原著，却少了魔力？",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrd0pZMzlwTlVEQnAyZDhkc2hqWHRfVHJvWFlrVlF0Yl9OSWdPMGpmQWstX04zajVYdmk5endlSGVNb1Yzd19fY2VuNW1kQXpabmZlcVFHVWRDS3MyUkQzWDlaNGhyNEHSAWxBVV95cUxNNGVHdGpTSVJPWjFla3NEbW03aDFBcXhsZW9zZF90My1vSFZPNGlFbXBDcTlfUVZHVm05S01rbjQ3THJ1ck1NTnhRVWFqZ1dydlM2VG1aRnlqM0pFZm9xUlotVGtzU2VNRnFEakk?oc=5",
+        "source": "英国广播公司",
+        "published": "2026-12-26T06:34:11+00:00",
+        "source_count": 1,
+        "sources": [
+          "英国广播公司"
+        ],
+        "score": 5.961,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "八位低调结婚的女明星 不官宣不办婚礼，悄悄领证收获幸福。 ​",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DNGRmNEM4RWdYRDRTN0EzQ1JTSWcyaDVVN1M0ODJKVkMwblYySGpsY1g5ZTd4RE5CcU52MXFnNmtVa2FVV3BTb2xVQ3JGNFRZbXp1UFVQOWFadlU3NGdSaG9vSm9qOHNKZ1lrQm40a25LZkU?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-26T20:46:15+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 5.918,
+        "topic": "明星动态",
+        "editorial_reference": false
+      },
+      {
+        "title": "韩国新年演唱会市场升温 国内外人气歌手接连登台",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CdER5ZG44ekhRSWtNcDIyYVB2a0lQVTlfYlVqaHJEZ2Q3ZE4tdmJLTmptQ2hOSVQ3MXhWQ1VDUmJxVkMxY3VfeXBHMmxJaWxXRFM2VWJtYWE0clE?oc=5",
+        "source": "亚洲日报",
+        "published": "2026-12-27T00:55:56+00:00",
+        "source_count": 1,
+        "sources": [
+          "亚洲日报"
+        ],
+        "score": 5.899,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "汪苏泷演唱会陪粉丝点歌胡闹两分钟",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wZll5eUlSck9LRlVwcVBPZXBXd1pFU00wc0VOcHdWYWZrcWNtYU5YZnBHRDd1RkdlVmQ0OFgwSkV5aHlielVadE9OZlJONVdIQkhPdDRxcEhwVkxIYzZkRUlqSEpTNXpiSUQtU1JEdXFkdw?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-27T00:26:41+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 5.892,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "演员林永健带队硬砸10000个核桃！REDMI Note 18系列完好无损",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbFRMVG9QQzlaSjcxcmZib3ZuQnE4UjltNGZ0dlFSOVYzTGNjaVhJZTl3VjVjdjhiaFpiU0xCcUdxOUVkM3hkQ29TNzdhUFF0YzJza1BRWFczSmN6VkItbDhrb2M3SVpLYmRGZUFsTWVfNFJwV21KRUJmdkNVTUIwcWxFZllQZG9P?oc=5",
+        "source": "搜狐网",
+        "published": "2026-12-26T12:47:17+00:00",
+        "source_count": 2,
+        "sources": [
+          "搜狐网",
+          "驱动之家"
+        ],
+        "score": 5.802,
+        "topic": "明星动态",
+        "editorial_reference": false
+      },
+      {
+        "title": "王鹤棣回应《咸鱼飞升》变数，综艺节目中，王鹤棣透露，距离这部戏杀青，差不多整整一年",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sNVlWeEtzM0N1c2pGc0gzREM0dWVmN0xTNGlNYXJBR2RlZUtjb3NVcE5UdS1ieS1UdTBIbVlhZTRpZ2p4OG4yUnltRGNMczljQkY2NjVGQmUxa1NId051VC0wUWlYMGhaNFg4?oc=5",
+        "source": "搜狐网",
+        "published": "2026-12-26T11:14:02+00:00",
+        "source_count": 1,
+        "sources": [
+          "搜狐网"
+        ],
+        "score": 5.749,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "#王俊凯[超话]##王俊凯主演电影票房破60亿# 据猫眼专业版数据，@TFBOYS-王俊凯主演电影《王俊凯“当·潮汐漫溢”演唱会》《神探之痕迹》正在热映，助王俊凯主演电影票房突破60亿！ #王俊凯主演票房破60亿# ​",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KdWtOSmc2VWRld29JXzl4MTNuMWpCakZwSlV6T0FfdFB3YzNGSUFJS2RhSENXeEczOGU0T0Roa05tdi1tYnVnY1FUUVFmX3hmNFdLbmpjMmFyUlh1ZExWMGI0TQ?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-26T16:07:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 5.82,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "[流言板]新喜剧综艺《一年一度笑声大会》被选手控诉节目组恶意剪辑",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxemlxeE9WZTVtRU9XQXlOc2hOQ3ZmQ1V6RXh2NjN2NGJ4Mjh1cEVFQk9HRS1uLVpyYXh2Y1ZhUzEyX0pvQWZWY21wak1wdw?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-26T17:25:03+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 4.839,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "梁咏琪51岁现身刘德华红馆演唱会，身材颜值在线，香港明星保养状态引人注意",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CWFFzM1NnbGluQmg1bmVDSGtWVUlpNlVOTnRaMUd0NkpVTHMzY0hQbTZ2WGlZelFGOFZlQzJBeUU0ZDB6SUF1SHVQYWZoTmczc0NYeVBoeFdndU50Sktsd2t2d1BmSHFTNzc3VFllaFJzOE0?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-26T18:34:03+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 5.806,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      }
+    ]
+  }
+}
