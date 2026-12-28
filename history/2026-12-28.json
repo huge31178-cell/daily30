@@ -1,0 +1,475 @@
+{
+  "version": 3,
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T08:07:45.239011+00:00",
+  "generated_at_beijing": "2026-12-28 16:07",
+  "window_start": "2026-12-27 09:00",
+  "window_end": "2026-12-28 09:00",
+  "method": "精选日报重要性参考 + 新闻媒体独立报道 + 政策民生和重大事件优先 + 同题去重与领域均衡",
+  "warning": "个人新闻索引；相关媒体多并不代表事实已独立核实。精选日报只作排名参考，不会直接复制其全部新闻。",
+  "reference": {
+    "available": true,
+    "source": "每天60秒读懂世界",
+    "date": "2026-12-28",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzkyNDE4NDQ0Nw==&mid=2247499205&idx=1&sn=4efce6d0b592f981bc49134b52cf082f&chksm=c09fda780bc22652c4c5cac6883ab9786d68a3a6a3a21405490e9d57813a784a33fd88b03828#rd",
+    "matching_articles": 2
+  },
+  "stats": {
+    "cn": {
+      "candidate_count": 154,
+      "feeds_available": 10,
+      "feed_count": 10,
+      "publishers_seen": 63,
+      "events_found": 137,
+      "selected_count": 10
+    },
+    "world": {
+      "candidate_count": 217,
+      "feeds_available": 10,
+      "feed_count": 10,
+      "publishers_seen": 81,
+      "events_found": 137,
+      "selected_count": 10
+    },
+    "ent": {
+      "candidate_count": 146,
+      "feeds_available": 7,
+      "feed_count": 7,
+      "publishers_seen": 25,
+      "events_found": 108,
+      "selected_count": 10
+    }
+  },
+  "source_errors": [],
+  "sections": {
+    "cn": [
+      {
+        "title": "倒计时4天！大庆居民医保集中缴费12月31日截止，无延长期！错过影响看病报销",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBBZ0FsWnpUUGo3REdUMkZEMU8xb1oyRk1uQWlUMlpabUsxRVktSXVTMTlKR3N1Nnp3N09WT0RqajJjbkhndFkxTENhc08?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-27T06:18:37+00:00",
+        "source_count": 3,
+        "sources": [
+          "凤凰网",
+          "凤凰网黑龙江",
+          "海外媒体"
+        ],
+        "score": 8.627,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "央行：要继续实施适度宽松的货币政策；前11月规上工业企业利润同比增长14.8%丨盘前情报",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZGtuRi10cDFHRUtja3EzSFhEQXJMdFZpekJPNUdUaWdYSU1GM2FIeGVXempmZVA5MkUtN3dZVkR3MVFpTTAtc3JNa0xKZ2F1WkpmVnlKWHlxNW1FcWxEeTZHVFRtaXN1dGVOWGVGblN5ZVlQR1RTUEthNGxNSnNKaVJMaWltMmhidlBISg?oc=5",
+        "source": "21财经",
+        "published": "2026-12-28T00:13:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "21财经"
+        ],
+        "score": 8.247,
+        "topic": "政策政务",
+        "editorial_reference": true
+      },
+      {
+        "title": "社保费返还25%！直接打到个人账户！长沙扩围社保补贴12月31日截止申请",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE92Y3luS19Qc3Y3WFRTaWNYeHZfdG5faklsczFzTjRIaGV6ZVZ4MEhZRy0ySVZHdnR5aFpCWUFOelFfN0hyZEt1ZDFNY3A?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-27T04:00:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "凤凰网",
+          "海外媒体"
+        ],
+        "score": 7.076,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "中国11月工业企业利润增速放缓至4.9%",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOUEFVQm1vWnNDYVNBRmRocTlwSHFFbV9wcVVMUEhKOWVpQmQzajZ6WExzZVloN2V3OF96UmNqLVlUTXZYRlhDZXRGQ1o2ZzYweUlWQjBKajJKSGR6MlE1M001TkNXU1ZNdmZJT2JwMTdNcWN3LXF2YzI1NHZrNUdBa2RFQnh6WVQwVUtYTDNGMmZhRTd6dmduekM2bFdwRDZQSVpTVzVxR1pmYXF6Z3luQnVUS1BNMFU5emJaV1QwQmJyWHVzMlcwQmRpcktBMllkSmdXeUU0dkwxTHZleldqYzdqbm43OHlOdUhXSTJMZXZzOHpLc3VwU051azc?oc=5",
+        "source": "华尔街日报中文网",
+        "published": "2026-12-27T23:28:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "华尔街日报中文网",
+          "海外媒体"
+        ],
+        "score": 6.778,
+        "topic": "其他要闻",
+        "editorial_reference": true
+      },
+      {
+        "title": "平潭进出口税收政策优化 推动产业提质升级",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3NzhLNnRrZkdQNnBQalh3bmU2aDlVSnJZTm1UZXVMMndCdHQ2alVpRDIxUlNYcmg5bHJpRGY5WnVZdm02UDJ3ckkzZHJZYnpYbzBjZEVsZUlHU1dqYjhqaFhGVlpmYnV4UWh6Ny0tMjlnZw?oc=5",
+        "source": "中新网福建",
+        "published": "2026-12-27T14:19:22+00:00",
+        "source_count": 1,
+        "sources": [
+          "中新网福建"
+        ],
+        "score": 6.474,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "名创优品的一张社保单，被翻了出来",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYXloSE5Ua0lHakZKWXFfVjZ0SXhuYmd0X3hGbnhJZFdEVlFOSW1CSk1Ya0w1UXNaM1FLRHFrXzh4YkQ0ejZfbnFvQTlkSnhWcTZPZmpTSzk0dXNfM1AybkZjOVAzWDVxRXB3R2gyam1GWUVDemN5SVRvUW1EZ3laTFpHVGdwYzcw?oc=5",
+        "source": "搜狐网",
+        "published": "2026-12-27T02:03:04+00:00",
+        "source_count": 2,
+        "sources": [
+          "搜狐网",
+          "证券之星"
+        ],
+        "score": 6.915,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "2026第九届江苏人工智能大会暨盐城人工智能场景发布会开幕",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yeDVUemJYanU4UnRDSmQ1OWRCSG1iM0lVUzBTbGZPMmo5dzVUYmtvRUstdEZDNXp1N29WTDE2ZWoxNDYyWkhmekMwQUJ2Y3lxQ1hadzRrMkZ4c0k?oc=5",
+        "source": "上观",
+        "published": "2026-12-27T12:02:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "上观",
+          "新华网江苏频道"
+        ],
+        "score": 5.811,
+        "topic": "科技产业",
+        "editorial_reference": false
+      },
+      {
+        "title": "中国最高法发布案例解决涉商标案件审判争议",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755532.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-27T05:16:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "score": 5.752,
+        "topic": "社会热点",
+        "editorial_reference": false
+      },
+      {
+        "title": "会宁县工作人员统计救灾物品_图片新闻",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VOTI1Y2tFZ2F1Vi1fZTBranYweVJTdm1rTzg1X1E2WmNpc1VXYml2aFpxRklRUXF5bVIyNlBrREhoYzRoS1lxMFhGSWhqSGpCejdIbjlOWHFTdFBobjZFT0FZSnlUZVVTMGgySkVGNVFQUQ?oc=5",
+        "source": "甘肃省人民政府",
+        "published": "2026-12-27T23:24:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "甘肃省人民政府"
+        ],
+        "score": 5.577,
+        "topic": "其他要闻",
+        "editorial_reference": false
+      },
+      {
+        "title": "美国芯片出口限制下 中国AI企业加快采用华为芯片",
+        "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQb0dyelVzR1pQV1pNVjl5YkZub21PdFRfUHFBbjJmTktqcGt5aVNXQW9zcmNYY0kwQzl6UjRBNHhXVTlXdVp6QjliSHEtT2stamNXbk56WVhIamo4a29VT18zZ2h2a2g4YXhUaGh4eWd5eHdzYXF6MHB5UG0wR1JKZzFlUnJ3Uzg5dVB6STZISW9WNEc5RlRBV2xhVzE5X3dET0JZVlRoUGk4dHZtMWgwbmpsSy11S3Rxb3pvNUM1VEdKSVQteHNNdTVXelM5OU1oOHFNT0FWR3ljV0ZQdjA2bVhISk5tR3dZSGVQTXNkaFlyZXJvcTdVbklxWGlCU21vM0lOTHlaUEgyOGQxUUNwREtndmVyZ0tmRHNGdmdSalJSU2pKSEY2QzNUZExidVVXcmk1Rk9JaVpvS1QzNWVOSlZET1o1NW1WZ3ljMGwzR1UwaWpuMEhGOEhjNUtEdms?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-27T21:26:27+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 5.558,
+        "topic": "科技产业",
+        "editorial_reference": false
+      }
+    ],
+    "world": [
+      {
+        "title": "古巴国家主席：不希望但也不惧怕发生战争",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRV9QeTVHbmstd2ZrdkQxWXBwMGc0Uk5jMGY1MGtXRXZoZ2dFZXpTOXctME9EV01MX29sLW1LTldIYUw2NEpPMkJpU3ZaQU5EVkxIdy1HeHIzakc0ODBvaEpNRHE2WkpSaVY5UURaRURuUlZoVEswTlJrNVdiU3NVdEVPQWdMZGdx?oc=5",
+        "source": "搜狐网",
+        "published": "2026-12-27T23:35:36+00:00",
+        "source_count": 7,
+        "sources": [
+          "上观",
+          "中国新闻网",
+          "中國評論新聞",
+          "凤凰网",
+          "搜狐网",
+          "新华网"
+        ],
+        "score": 10.632,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "​习近平2026外交足迹",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xczY1eFB2cmxRZTgwa1cxdG1UTmtQNzFQbGFfSmxVRFFVUTNraVhxTm5pbXBGZklPOTRPX3h4cXVhS1VsNjZzS1NZdUhIVmdHbmxYakJpd3RlaXRzX2U0dXhOSFE2RUh1MExrNWt2emZPNDdvaF8zbTZOUUk?oc=5",
+        "source": "中青在线",
+        "published": "2026-12-27T03:10:00+00:00",
+        "source_count": 12,
+        "sources": [
+          "东营日报",
+          "中国台湾网",
+          "中国新闻网",
+          "中国网新闻中心",
+          "中青在线",
+          "光明网"
+        ],
+        "score": 9.705,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "古巴国家主席：古巴不寻求战争，也不惧怕战争",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDemtfbkFtOGdEQ1FpVExYUGJxc3hqM0NGbFJUbElyeG1SNVFQOG1KTVY0eWlESjdmV3pPX0VJTzVQdkRwOWlweWtDUEhUeE01SW55VURzTi16TzlhNUVqV3RXUkFFRk10?oc=5",
+        "source": "中国新闻网",
+        "published": "2026-12-27T23:25:46+00:00",
+        "source_count": 3,
+        "sources": [
+          "中国新闻网",
+          "凤凰网",
+          "新浪新闻"
+        ],
+        "score": 9.417,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "古巴称不寻求战争但亦不惧怕战争",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTlY3ZC1hVlJCQVU5Z2c3ZHJMdFB6MTAwSmZkaTFUeDMwdzY4SGJRNmJFOHhrd2VXRmhnODZEbm1uTzR6U2ZOOVYyNWpmd2xTdktDQmEtQ0lCT3hXeDBJcFUzRGNJbEpkaEo1ZDFfUG9GOHBFZDh0ME5OVTh3a3UwXzNrLXZ1aFRXdmM5TzZiTnpsYnA4YllFVmlJTU9VWDA?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-27T22:55:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "大河财立方",
+          "海外媒体"
+        ],
+        "score": 7.602,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "黄金交易提醒：金价连跌三周难破局？美联储加息阴云笼罩，机构却喊出4600美元目标！",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05dENEZ0FpMGhUNXVXa3NyZ3NNUTg5d0JLMVo4VVBwVFdGb1VsZXBjWjVjc2YyQ3dsU09YTGI1TTBJTDl3ZXBBWEVOM0w5amJCLTZNSHRMRUdTNDA?oc=5",
+        "source": "汇通财经",
+        "published": "2026-12-27T23:46:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "汇通财经",
+          "黄金网"
+        ],
+        "score": 6.578,
+        "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "华尔街迎来全年收官周：美联储12月纪要成最大看点？",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSmtyUy05N1M5eDgzQl9Xb2lfTEszczVveUhfbVlubFJNQVFoZlN3MlliQS1wRGRaMTF2X0RYOWl0R2cwN3FTd09aV3NrdFk2b05CUC1KT2FzaHp4N1dMNzNRNmJoY1dZU3NBREljRkthelRxMklrT2RQSFRBYmdvT09VMGNrSkNmVTJjQlZLRnFWaDBQ?oc=5",
+        "source": "富途牛牛",
+        "published": "2026-12-28T00:47:25+00:00",
+        "source_count": 2,
+        "sources": [
+          "富途牛牛",
+          "财联社"
+        ],
+        "score": 6.577,
+        "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "越南政府总理黎明兴：发挥元首外交的战略引领作用",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LUmdyeWF6WXAtRlY3V2YwQWdxNC1XVUcyRkhwSV9SZVI3QjNNSzFNMmd4cWQ0T2gteXV2NmtWU2dkekdLc1h2c1R2U0lTZlBJRkE?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-27T10:18:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 6.466,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "新华述评｜为世界经济谋增长，中国方案如何作答",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Ec3habHlRNXZNakh3N3ktQW1saEZZYzBqeE5DQ2p5MHZ3R1puTFhvWFE3cC14VlJXTmJYY09hSG5HWGl0THdTY0pMQm5DR1lBVE9fYTZXcGJ4OExiNnJxRy1VUUdWeHBnZXF5anNXWEZWLVBjWlNFQThsNUE?oc=5",
+        "source": "中青在线",
+        "published": "2026-12-27T03:10:00+00:00",
+        "source_count": 3,
+        "sources": [
+          "中国新闻网",
+          "中青在线",
+          "海外媒体"
+        ],
+        "score": 6.262,
+        "topic": "其他要闻",
+        "editorial_reference": false
+      },
+      {
+        "title": "美前防长称对古巴动武或成全面战争",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SRkhmNExTZ2lXTFVLR0VsbS1KQWRPMDdwU0tZMWR1Uy05MFNEdE85c0M1YUFHa0piT1hMUnE2QWROZXd1OElwdnVYcWlRRXRrbGp2OHFqOEM5bTVLVVFoMGpFc0NXRW9XcjBMVGxuLVU?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-28T00:44:50+00:00",
+        "source_count": 2,
+        "sources": [
+          "京报网",
+          "新浪新闻"
+        ],
+        "score": 7.516,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "国泰海通宏观首席分析师于博：美联储加息或止于明年3月 ，人民币汇率有望“稳中有升”",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qTFdveGpOaXgtdExtZHBVNlp0elFZX3lRX0lPbVE3aXY4dXgzdnhRbHEydnlsQVlqNVhqcGV3TERSRHZKVkpKcVlNbHhITEJET1FtTlBIa25pWVctNWNwVWVZVmEyZw?oc=5",
+        "source": "每日经济新闻",
+        "published": "2026-12-27T16:19:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "凤凰网",
+          "每日经济新闻"
+        ],
+        "score": 6.453,
+        "topic": "国际经济",
+        "editorial_reference": false
+      }
+    ],
+    "ent": [
+      {
+        "title": "电影《复仇者联盟5》内地票房破10亿",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX09QUW00UzBrbkViUmRPdXdwS3FNaDdkUjVsXzA3RmRfNHpSdkZ1ZXRKMGctdmF2SXp3VmZGUnlBazRlX2tJYUs4b2FCd2RJX2lVSEQxMzhFRUpaRE9nMGhqVWFHVWFQb3F3b0FGWGZ4Vm9McENCcHFuSk9wTGdlRWtBRDBkaGQzWFU4?oc=5",
+        "source": "新浪财经",
+        "published": "2026-12-27T13:59:50+00:00",
+        "source_count": 4,
+        "sources": [
+          "东方财富",
+          "新浪新闻",
+          "新浪财经",
+          "海外媒体"
+        ],
+        "score": 9.085,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "喀麦隆演唱会发生人踩人至少21死",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcHlsdEczaGNyaXJqLUwzUG9ycWdmQVIzR3lsaWY0LVk2MjJyeV94bF8xRXAyYW1YMVpyeWliOFpocTJIUk5jM2p3bURadUptRldzbWRaTVFrTEtqdnNBU1lvTS1oN28zdkw5YUJCQmkxRWxiTEQzNzBUWW83N0RyY0p5dDZSTVQ4anlrNEstRVNKcWJQYlV1WXd0Vnp5ZHc?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-27T16:01:30+00:00",
+        "source_count": 3,
+        "sources": [
+          "海外媒体",
+          "联合早报"
+        ],
+        "score": 8.172,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "成都灯会打铁花演员全身着火跳湖，官方通报",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1TakhYRFFhWjVrZ1AtZGowZ2lZN1FDS1dxdHdsWnZjV25FZi1LUzVjcG5EdTh6SzJSQ2k5bjZpaXlxRXVaZHFQMw?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-27T11:30:20+00:00",
+        "source_count": 3,
+        "sources": [
+          "凤凰网",
+          "搜狐网",
+          "海外媒体"
+        ],
+        "score": 7.471,
+        "topic": "明星动态",
+        "editorial_reference": false
+      },
+      {
+        "title": "“打铁花演员表演时着火跳湖”，当地通报：演员对蓑衣进行湿化处理，并在服装内部增设隔热防护层，现场未发生受伤情况",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yMUQzaG5kZ2VuMjktT1RCLXF4ZmFxMTU5QjRib1ZXTldmQzVBWHJMNDBnaHNlUjRZLXhwT2M1TThqTFVSV3JjRTVMQXRRTzJRR21yYW91SDZmWTkxN1k5Zw?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-27T14:16:42+00:00",
+        "source_count": 2,
+        "sources": [
+          "凤凰网",
+          "海外媒体"
+        ],
+        "score": 6.024,
+        "topic": "明星动态",
+        "editorial_reference": false
+      },
+      {
+        "title": "新年音乐会、演唱会来袭，广州文旅两项预订指标位居榜首",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUzhSY3Z5d2FsYVRtV0FNeDMtVDVnVmcyS011c0Q4U0s4SEhPaUZUT3NUMHkwam9TOEh2VlVWelR5UWxzckNxbV9QbzdMZDYwT2R5dVdyY2tXRFpqRnI0QmlNSDJkM0RrMnlENk15WjhEbWNUOWpYQlV1SnlDMENZM2FpLVA4UW4yTDY2cw?oc=5",
+        "source": "21财经",
+        "published": "2026-12-27T11:58:32+00:00",
+        "source_count": 1,
+        "sources": [
+          "21财经"
+        ],
+        "score": 5.95,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "电视剧《繁花》开播三周年，胡歌转发怀念游本昌“爷叔，想侬了......”#游本昌 #胡歌 #繁花",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTFhrQW02VTF0amo2VFlWVTFrcUltRk54S2lTanZTVVhPdTlKSTdFTTFLREl3STI4WTdYcG5iV0lpcTY3R1dDYVJOX3hPY0JtdER4TFJwM3lSc1ZSSFlxUkJHNnN1Vk41dnM0dm1POW9iUGthaEVXVXhwOG1WVEllMWk3MVVXbDNjX0pjRA?oc=5",
+        "source": "搜狐网",
+        "published": "2026-12-27T21:06:41+00:00",
+        "source_count": 1,
+        "sources": [
+          "搜狐网"
+        ],
+        "score": 5.893,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "真情侣就是好嗑！综艺《请原地结婚》官宣即爆，郑合惠子首次回应恋情被曝光#郑合惠子",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWFRXeVVKQ3gtcmNEZXpvYTUxSS1kcGd5OFh0SVZWblNvV01qLWJyYjhpaF9QeUU4a19tNnIwLVlGY0syby1SSjl6d2ZnTXpLNkhaLVhsOHJwY0FSQUhhRTZsUUFzOUlhNVp0TFlERUdZdExhb19ZWHV6WERuZUtCMFZWRXRLQWFkRjJCYg?oc=5",
+        "source": "搜狐网",
+        "published": "2026-12-27T21:06:39+00:00",
+        "source_count": 1,
+        "sources": [
+          "搜狐网"
+        ],
+        "score": 5.893,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "进口片领跑贺岁档 演唱会电影开辟院线新增量",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94LWlZTEx6bldFOVl1SmdhVjlnaWx1MGYtcTNIU2hWLTdqVnZ5RWJ2S3FjQTljUmNXdUUzT0VjTWl1cHJNWkVxN1JSaURmSGUyMzgzVzcxY0J6VXpaQ2FFOXpDVWlyZk9ZV0JSdUFscF9FU1RPOUhfUE5HRQ?oc=5",
+        "source": "证券日报",
+        "published": "2026-12-27T16:59:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "证券日报"
+        ],
+        "score": 5.833,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "成都灯会演员表演打铁花时起火、跳入湖中，官方通报",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KUlFJTGtCeEJJbWw3aWJXTGRuVjFnUDdsTlprS0JuaS1ONVJ2RUp6a0ZvTDRVdkRVSnZ4VFlIVkNoa3A3LXVnQ3FteURLUkRTZWZFMExzaG5WUQ?oc=5",
+        "source": "上观",
+        "published": "2026-12-27T12:20:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "上观",
+          "海外媒体"
+        ],
+        "score": 6.015,
+        "topic": "明星动态",
+        "editorial_reference": false
+      },
+      {
+        "title": "汪苏泷演唱会喊粉丝吃一年尖椒炒肉",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmSUpkZkRKV19LVW5IMDZMWkNIU3JYVlZQdDljWUdIWXJ3a0xac3RTWllSSi1PYUJteDB5RUxqNjE5aHpnMkJpSGROV00zSTc5R1FDMWlobkk4WTZ0eDRxTGxiVWV0b0RiQVZSWGFQbkRUQQ?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-27T23:58:49+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 5.905,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      }
+    ]
+  }
+}
