@@ -1,0 +1,470 @@
+{
+  "version": 3,
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T07:57:32.076556+00:00",
+  "generated_at_beijing": "2026-12-31 15:57",
+  "window_start": "2026-12-30 09:00",
+  "window_end": "2026-12-31 09:00",
+  "method": "精选日报重要性参考 + 新闻媒体独立报道 + 政策民生和重大事件优先 + 同题去重与领域均衡",
+  "warning": "个人新闻索引；相关媒体多并不代表事实已独立核实。精选日报只作排名参考，不会直接复制其全部新闻。",
+  "reference": {
+    "available": true,
+    "source": "每天60秒读懂世界",
+    "date": "2026-12-31",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzkyNDE4NDQ0Nw==&mid=2247499217&idx=1&sn=4908a9648a2b9c0837380c7e32769b87",
+    "matching_articles": 2
+  },
+  "stats": {
+    "cn": {
+      "candidate_count": 164,
+      "feeds_available": 10,
+      "feed_count": 10,
+      "publishers_seen": 62,
+      "events_found": 149,
+      "selected_count": 10
+    },
+    "world": {
+      "candidate_count": 236,
+      "feeds_available": 10,
+      "feed_count": 10,
+      "publishers_seen": 69,
+      "events_found": 154,
+      "selected_count": 10
+    },
+    "ent": {
+      "candidate_count": 133,
+      "feeds_available": 7,
+      "feed_count": 7,
+      "publishers_seen": 27,
+      "events_found": 100,
+      "selected_count": 10
+    }
+  },
+  "source_errors": [],
+  "sections": {
+    "cn": [
+      {
+        "title": "住房公积金惠民红利不断释放",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTaEVCOThkNURFc1A5S2VIaTd0cmRIeHJDYktxTzQyWmU1N1FKanZXbG5mRE41cEtjWGIybXJ6cjZ4cjZpODB3ZnRxX0xLSnpUelFSNWlRZVcxQkhHZE5ROE1xSTJrdFdBSVJLUW5pVGxYT3FNbmRMWA?oc=5",
+        "source": "央视网",
+        "published": "2026-12-30T12:08:09+00:00",
+        "source_count": 4,
+        "sources": [
+          "CCTV节目官网",
+          "中国农网",
+          "央视网",
+          "搜狐网"
+        ],
+        "score": 10.22,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "2027年1月新规来了，事关医保、税费、落户、企业年金等",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02eERrSzVLVUlQcEw4UUVod3h5ekZ1VlZSVHFhTzY2cVhJaFhpRndjY05vUmVFdHhoSmVVYmpkTDdFQ3EzeHN6UV9ZcUFzWlFZSFZPNEJ6bGUyUFRBLTJkZnhNWXp4YTQ?oc=5",
+        "source": "中新经纬",
+        "published": "2026-12-30T16:04:21+00:00",
+        "source_count": 1,
+        "sources": [
+          "中新经纬"
+        ],
+        "score": 7.98,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "三部门向全国人大常委会报告卫生健康资金、公立医院改革与医保工作",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BendmSnExS3djaGRMZ1J0OVBzXzNoSFozeHlNRXdhcklqaDRVYlRac24ybG9KNFlCQXVUa0s2R2RDNWl0cGE4WFRGZ2tkT2s0RFp4cg?oc=5",
+        "source": "虎嗅网",
+        "published": "2026-12-30T11:25:10+00:00",
+        "source_count": 1,
+        "sources": [
+          "虎嗅网"
+        ],
+        "score": 7.852,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "川藏医保影像云上线 覆盖两地8500多万参保群众",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9fN2VuR2xKeXFJX0xlbDE2MGNqXzVDdU1oVGE5N2FQRjBjOFE4OTdBQnowU193bDdqMzdwbnNUQ3pnSjR1WEE0TTNnWDBVUQ?oc=5",
+        "source": "观点网",
+        "published": "2026-12-30T12:25:50+00:00",
+        "source_count": 2,
+        "sources": [
+          "经济观察网",
+          "观点网"
+        ],
+        "score": 7.067,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "国家医保局出台新规 规范首发新药自主定价",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4S19FWmdMM05pSW9iNFNCNlQwMkkyTXhvbnRLQ0hBNWdaQm9UOHpkc2lscjB4M3dPNEZWZEFDcUVpcGVQOVdScHV2THpKYzJDc1ExdWlxNE01dHlfMnV3VmpJWVd0aVZCTGpNcHRXX3BLZw?oc=5",
+        "source": "西藏自治区科学技术厅",
+        "published": "2026-12-30T04:38:55+00:00",
+        "source_count": 1,
+        "sources": [
+          "西藏自治区科学技术厅"
+        ],
+        "score": 7.753,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "十四届全国人大常委会举行第七十八次委员长会议 赵乐际主持",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxWndfMGtkUl95cVdkejhkdTRsbWVSejJXa2pSYlpjWXNrX0otSlRuN2xUMFo0ZkpGOUNHODRvT0dqVzhTenBwam56Q2k4WEs3c3l1Y1JwbW13QVA0Zmc4bld0M0NKQjduMnZlNVdwTTRTYU5Rc0dnWXJDakNCVXc?oc=5",
+        "source": "新华网",
+        "published": "2026-12-30T12:04:56+00:00",
+        "source_count": 2,
+        "sources": [
+          "中国新闻网",
+          "新华网"
+        ],
+        "score": 7.533,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "甘肃省住房和城乡建设厅原党组成员、副厅长蔡林峥被查",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SaHMzVTVjSHhVYm9jOUwwTXZabXFieV92MWlaV0tSTWxYMU9xNGVXSUFQQ0drZ3pSc3dscEpTWUp2MTJVTU9wNjJ5MWh1dnlfMkI1eFZTLUVsa2VPcGhQVTZCTElvTTBU?oc=5",
+        "source": "中国新闻网",
+        "published": "2026-12-30T13:18:11+00:00",
+        "source_count": 3,
+        "sources": [
+          "中国新闻网",
+          "新京报",
+          "新华网-甘肃"
+        ],
+        "score": 6.579,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "一文看懂：美国芯片出口管制法元旦生效后将如何影响中国和全球",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZWdKZWQtZEFkay1DTUhTaG9pTEo0Q2JDYnRRbUQ5c3h6aEJRWUdZLXNCTkxDWl9TX28xdkFUQnEzdjdNQmpRWlhqRm84eEVIWVB6b1RWODhyc2NNVmlDR0ZRRlhhRjd2N2NiemtoT1VuTjhZdklBWGR2MmxYYnZNX21la0JFWFo4UHZ3UzYtemg0RGNaSXQ0WDNRMnlPdjl5NFA2d3dheV9uZGlKUnZRZFZ6SHk5ZldBZUZnWms4RHJKMklrWTRIRWQzZ9IBzgFBVV95cUxPblFXQkVOdnRzTC15ZDlCTlk2VWt5UE56Si02MHM5LUFJc3Fpc1hRRVJ1SkpRRVA2bmd5cUFfRmFjNVM2aGJmVl9IZG4tWHhVaHpwZVVaU19pdE42NkpBWWhQN1hMOC1sNmc2X3FxQk5Pam1lQWtKVVVkaldsRm5sNW9MTGdldTFiMDVhR0JaLUpGbFduX01JRjZvcGtIdkZGbFZhTEFDN2NGZE55M01FcHhnSEp1R05USHNzWmRpWS1sSmJkUmtyckhwdFNvUQ?oc=5",
+        "source": "美国之音",
+        "published": "2026-12-30T17:43:50+00:00",
+        "source_count": 1,
+        "sources": [
+          "美国之音"
+        ],
+        "score": 5.244,
+        "topic": "科技产业",
+        "editorial_reference": false
+      },
+      {
+        "title": "国有六大行积极落实个人消费贷款财政贴息政策",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jbl9RM05pc0VRc2RpbWpKRVBDRV9tOVAwTVJmS2duY0ZDMXhkdlBFQ1VTS3hHM0UtOVpVZkhwaTktSmpqX1NNNGtjTFdpQmFsM1NVSWZiQk5jWmc3ak1rM2pHMjF6cFJWd1Q0?oc=5",
+        "source": "证券日报",
+        "published": "2026-12-30T17:15:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "证券日报"
+        ],
+        "score": 7.197,
+        "topic": "政策政务",
+        "editorial_reference": true
+      },
+      {
+        "title": "玉渊谭天丨美国卡住算力，就能锁定AI的胜负吗？",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wZ1ZWZ25OY1Q5UmlDR0dodEVUR1hEZjk5NENjV0JjYVNMOHM1Tlh2aXdLOUx3N05JWWQyMTFuQzN2R0JCUDRMXy01Q1pJclh2UzBsQVprN2pwTjJuOVRVdF9SY2ZTTmNSMExjVmVBR2dRYlhfeW5NY2VCcE5xR1E?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-30T13:57:18+00:00",
+        "source_count": 2,
+        "sources": [
+          "新浪新闻",
+          "海外媒体"
+        ],
+        "score": 4.739,
+        "topic": "其他要闻",
+        "editorial_reference": false
+      }
+    ],
+    "world": [
+      {
+        "title": "俄宣布新年期间特别军事行动全线临时停火",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBRQnJTblFsZ3FHSnRENWUtWWE2aXNsMV9QRVAtX19PX0dNMmkzU2lBN24tb2s5a3JUS1k5bnpYbFdkYThkbmhYTzAwX18?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-30T23:33:32+00:00",
+        "source_count": 4,
+        "sources": [
+          "中国新闻网",
+          "凤凰网",
+          "央视网",
+          "新京报"
+        ],
+        "score": 10.752,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "美总统特朗普称其与俄总统普京进行通话 讨论俄乌战事",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01d1lxU1lhaEpkQmgycVdxWU12ZHlya09fTGlVLVJqOFF4LXlBRi1IUVJBbEJyWHpKeXJoVEwxc1ZVY3FBUlkyM0R5SDQ2N29WNjk2cmdJS3Q0LXVMakdDRVZUOG1CR1Bu?oc=5",
+        "source": "央广网",
+        "published": "2026-12-30T16:34:35+00:00",
+        "source_count": 5,
+        "sources": [
+          "中国新闻网",
+          "京报网",
+          "北京日报",
+          "央广网",
+          "新蓝网"
+        ],
+        "score": 10.527,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "古特雷斯，告别联合国总部",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNai1hMXFOQm9IR2t4N0R6ZTVfZ01WV29JQ3VLSU1sYjNXNHNJN2lZYTNZNFJKdFRUeERXVEJVeGZPd1ZFZXM4VGFlM2N3RWtvcXlaQzRMVktZTmF3T2FqNHU4MDFrZnVSSHN3djBBR1l3NTdKN3dHcHVsZmlJRmt1ZDRzQmVmWk0yNXgwMA?oc=5",
+        "source": "搜狐网",
+        "published": "2026-12-31T00:16:36+00:00",
+        "source_count": 5,
+        "sources": [
+          "京报网",
+          "凤凰网",
+          "北京日报",
+          "搜狐网",
+          "海外媒体"
+        ],
+        "score": 9.819,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "古巴常驻联合国代表否认古方与美国存在任何谈判",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vSzdMZDVRaEZDRl9lY0dOYUc5dFZlWFdULWRPdHU3WVB3emNiRnppZXNJaEs5Skhab1hrNVRpRnhzMXBray1uVHFtV3ptR2t1V3FDSGRfRHpQQk1wUU1FaE82MmlEekd4V241bjNtS08?oc=5",
+        "source": "新浪新闻_手机新浪网",
+        "published": "2026-12-30T23:11:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "新浪新闻_手机新浪网",
+          "海外媒体"
+        ],
+        "score": 8.954,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "俄乌双方再次交换被俘人员",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oeENMVF90T0Z1RUFJR3UyM01JenY2aG9qQnZaZU16NGp6TlpUU0ZWU0k4Z3ZFc2dleWhobkVhelZteFdrYVpBbUQ5MFFVRHdwOXZ1cWdUcXJqNktuWS1JazJn?oc=5",
+        "source": "光明网",
+        "published": "2026-12-31T00:32:15+00:00",
+        "source_count": 3,
+        "sources": [
+          "光明网",
+          "新华网",
+          "新华网客户端"
+        ],
+        "score": 9.363,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "美联储会议纪要：几乎所有官员预计未来将继续加息",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757626.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-30T22:44:00+00:00",
+        "source_count": 3,
+        "sources": [
+          "中国新闻网",
+          "中金在线",
+          "新浪财经"
+        ],
+        "score": 8.464,
+        "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "战争、粮食与天灾，2026年十大人道主义危机",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT21VekNCaGw2SUV6azgxaFBNMXZaS1FJU3FCb1hRMXJKcExPVHMyR0dwcm5hTzZyRTl3WkczMEtzalFJRFMtRG8zVmtYTU9sWlc0MGczY0VOTDg0X1A2MUlVN1RPejZfYVEyYTNkODlDUE9MYnhXMVhEUnYwb1pRcEdFN2NNdUJ5?oc=5",
+        "source": "搜狐网",
+        "published": "2026-12-31T00:53:01+00:00",
+        "source_count": 2,
+        "sources": [
+          "搜狐网",
+          "海外媒体"
+        ],
+        "score": 8.848,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "俄美元首通话讨论乌克兰问题谈判及古巴局势",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757636.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-31T00:55:34+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "score": 7.068,
+        "topic": "其他要闻",
+        "editorial_reference": true
+      },
+      {
+        "title": "联合国秘书长难产：英国否决努赛贝，布莱尔被曝游说首相改变立场",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xbVoyTEs5NFlCYWRYQjdoR0FjbHdfZlVOZEp5MVFUb1RhNHl0cldSeFRsalpMUUJ5OE8xQUVjRk12YVo4ZzA5ZkY5SVducmRIMkE?oc=5",
+        "source": "凤凰网",
+        "published": "2026-12-31T00:17:37+00:00",
+        "source_count": 1,
+        "sources": [
+          "凤凰网"
+        ],
+        "score": 7.53,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "美联储会议纪要：所有与会者均支持在12月会议上提高利率",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WSUVJQ09ZQlRxanRCSnlSMGhkY0NDeFRVdDh5cElwRUNNamhzYlZyTzVkY0FkWkt5S045ZHpSMnRVOWIyTDZPQmtMSGVieTd2V3NTeFozSDM3ZnVmSDNKdTBjZHpfUQ?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-30T23:58:11+00:00",
+        "source_count": 2,
+        "sources": [
+          "东方财富",
+          "海外媒体"
+        ],
+        "score": 6.565,
+        "topic": "国际经济",
+        "editorial_reference": false
+      }
+    ],
+    "ent": [
+      {
+        "title": "297万到2489万！这就是明星艺人偷逃税的代价",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWUYtdGZBRDB5TXI2X09XWXZzTjg0aG5VZ3k2b3dNZzZyekcyRGRDQTdOVnlsNWhXZEM1TzVYdDA1Sk5BYWV5TVptQ3dhQUNrZFFrQWkzZ2w3OW5SOGUxRnQ3YURrMEd2RnBNOFNxZzdKWlNjRkc0bndZTmd0NlRWOW5GTWlsVWVo?oc=5",
+        "source": "搜狐网",
+        "published": "2026-12-30T22:15:00+00:00",
+        "source_count": 3,
+        "sources": [
+          "中华网",
+          "京报网",
+          "搜狐网"
+        ],
+        "score": 7.901,
+        "topic": "明星动态",
+        "editorial_reference": false
+      },
+      {
+        "title": "跨年档10部新片扎堆预售票房破亿 《五月天演唱会大电影》夺第一",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeVFxV2ZkaVhsdDlMTEpvZDN0RXRvYzhjQmNnQTFORXB5ek5HQlBZeXRKTDJ1QkZqTmFPLUdfM2h0bmZhVlpjak5wZmhCQ0RtYmZvUktRWElJTEJrclVCNFJhM1FTWFRSQlFVMU9GT3NRMDRrS2h2VF85ZU02YjZKNEhVSDViM3lR?oc=5",
+        "source": "搜狐网",
+        "published": "2026-12-30T23:50:38+00:00",
+        "source_count": 1,
+        "sources": [
+          "搜狐网"
+        ],
+        "score": 5.933,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "沈腾电影票房排行榜",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXVUJWS0tDa2lpeEpORTMxNlEtOTQ0X1NRZUtkM1hmNUpMMnJTT2ZueEZVaklCaWNlVHp4czFRQlR4R3ljTUtUb3JUTzBCdVJmSUdJTkViMXRnVDIzNUdkUG8zTzlLbHltWmx4RUxRQmdpREk?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-30T23:20:04+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 5.926,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "肖战3422万粉封粉丝王，范丞丞综艺王，成毅角色王",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wZ2ZBcDhrSHA2UURBbWlvNTk0V2RaOXd0VFU5YXU4R0J2NjBQRDRCdlluZ1owM2VLYVN6OEdybVlBcjAweDZseWxUSEd4bkV2VEtCcUhHY09uWTB4VVdXQmNyVmtGQXlHREd6UHJrWGNEWVk?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-30T23:00:20+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 5.921,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "应采儿陈小春公开恋情后双双做客台湾综艺",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZUnNBdGZ4emNIY2FXNWNHMVFWeGZPamJCZ0MwRlo0Ung0QjdiY09zdEFiaU9EMjNrRUp0MTVnRU5PSWtOQVBlamcyQlBTVlp0X0VBckdNT05PQ2RYSjNra0V4MXVqaUFZTnZHVlEtOGpTdWs?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-30T21:43:10+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 5.902,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "今晚衢州见！浙江卫视跨年演唱会邀你一起迎接更好的2027",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rSU9ldHlpVVhqUUtydE5Hamx5d0szUFFkOC1EdzVmTWdIaEN4MkRYeXVZR09jSkhjWjByN2N4UXZlek9jRUhXN3ZLZmJic1U?oc=5",
+        "source": "新蓝网",
+        "published": "2026-12-30T22:40:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "新蓝网"
+        ],
+        "score": 5.136,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "大型演唱会来了，有优惠丨《90早新闻》来了",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sX0dpdzVicmowOU5HcVVjSGtzbzZjcFA3ZVkzWHBlUV9hVFB2SEt6Y2tScktDWnZXdWJVV2dZbFlLT0NkYmhxTlRqUjFTYW1WVnMxM3JGUzg4SjFvNGZJOUpXOG9BWHI0aWFoVFVabkRURXdWWTMzc3pUWQ?oc=5",
+        "source": "浙江新闻",
+        "published": "2026-12-31T00:10:10+00:00",
+        "source_count": 1,
+        "sources": [
+          "浙江新闻"
+        ],
+        "score": 5.128,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "现象｜《五月天5525大电影》票房断层领跑，演唱会电影首次“称霸”跨年档",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSmRIUHN3cVdldVRSNkNpWjEyZENvX1VZaE9MYlpnVVlNZm5TTkhpVnR5Sno4UXBYRlpSTUNzbDRGenVkT1NyTWpHRWd3dmJ0UWg0VXBJOHBOaHlZMjUwXzV0bnM5OE5oS0psc1NPd3Vtakc5UmZDTVh2YWFHMnJGRWd3MW56QklacXNWeg?oc=5",
+        "source": "搜狐网",
+        "published": "2026-12-30T12:19:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "搜狐网"
+        ],
+        "score": 5.765,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "不娇气的女明星拍综艺，看的太让人自愈了！ 李宇春 倪妮 高叶",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05Z1lpSTF4VWdISFJVMUJjcHIzSlhQdjlmOTg1SWpVVVVfUVN4WTdDTU8wakFpb0Z6VzA2ckRmSjlZeERpWUpycjZ2VVFCSktWcWRlM2htQkhZQkhxR2JGNGs0NlEwOW8xczA5OUhJWDM4emM?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-30T16:36:22+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 5.858,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "明星电力（600101）12月30日主力资金净买入813.74万元_主力研究",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KTDhMZXJNUUhZamdwWlViaDF5RkJhTmZaSUFJaWRJYkNZQjE0RlZEWHo1eDZSNDU0R21uSmJ0QUFiQmlwdVVkc0dBTmVkQmJDcjFTZ2pSOVhQZDk2aVF6ejNR?oc=5",
+        "source": "证券之星",
+        "published": "2026-12-31T00:20:15+00:00",
+        "source_count": 1,
+        "sources": [
+          "证券之星"
+        ],
+        "score": 4.59,
+        "topic": "明星动态",
+        "editorial_reference": false
+      }
+    ]
+  }
+}
