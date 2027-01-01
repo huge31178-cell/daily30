@@ -1,0 +1,463 @@
+{
+  "version": 3,
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T08:21:00.004263+00:00",
+  "generated_at_beijing": "2027-01-01 16:21",
+  "window_start": "2026-12-31 09:00",
+  "window_end": "2027-01-01 09:00",
+  "method": "精选日报重要性参考 + 新闻媒体独立报道 + 政策民生和重大事件优先 + 同题去重与领域均衡",
+  "warning": "个人新闻索引；相关媒体多并不代表事实已独立核实。精选日报只作排名参考，不会直接复制其全部新闻。",
+  "reference": {
+    "available": true,
+    "source": "每天60秒读懂世界",
+    "date": "2027-01-01",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzkyNDE4NDQ0Nw==&mid=2247499221&idx=1&sn=8e77d73820442a05b72eafa73a67b3ae&chksm=c06d527940d62745825dc016f2f402174858985500e3cfddedd277220481a4d217396a51747d#rd",
+    "matching_articles": 3
+  },
+  "stats": {
+    "cn": {
+      "candidate_count": 259,
+      "feeds_available": 10,
+      "feed_count": 10,
+      "publishers_seen": 112,
+      "events_found": 224,
+      "selected_count": 10
+    },
+    "world": {
+      "candidate_count": 220,
+      "feeds_available": 9,
+      "feed_count": 10,
+      "publishers_seen": 67,
+      "events_found": 153,
+      "selected_count": 10
+    },
+    "ent": {
+      "candidate_count": 136,
+      "feeds_available": 7,
+      "feed_count": 7,
+      "publishers_seen": 34,
+      "events_found": 95,
+      "selected_count": 10
+    }
+  },
+  "source_errors": [
+    "聚合·国际政治"
+  ],
+  "sections": {
+    "cn": [
+      {
+        "title": "深圳公积金新规：装修最高提取25万元，交物业费每月最高提取550元",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oZXhnZDg2NkZyVFphX3ZyckQyU205VW5BaTQ5RlZqWkdUcThxT2d1MWZOWmM0MmNYZ1VfVEhZQmxpUmMtcEN2TXJrSVdGcXZEaXBuUE1BdXhwbW95V0R2V0phUQ?oc=5",
+        "source": "东方财富",
+        "published": "2026-12-31T14:47:17+00:00",
+        "source_count": 1,
+        "sources": [
+          "东方财富"
+        ],
+        "score": 9.551,
+        "topic": "政策政务",
+        "editorial_reference": true
+      },
+      {
+        "title": "医保钱包2.0共济近38亿元 代缴居民医保费超267万人",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757825.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-31T04:09:21+00:00",
+        "source_count": 3,
+        "sources": [
+          "中国新闻网",
+          "大河财立方",
+          "证券时报"
+        ],
+        "score": 8.756,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "社保基金投资新规泄露中共两个计划",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0VmY3ZlQzeWpNblUwcUVmQjJfMENZdEMydlVmajMwSUFDTnA2YzFHUng2dF9ldGV0bnQzSS0tR1ZILUI4djdTQWZEcW16TmgtSzBOS05RUjU2SnRMSThuN3NxaUhLQQ?oc=5",
+        "source": "焦点新闻",
+        "published": "2026-12-31T23:03:39+00:00",
+        "source_count": 1,
+        "sources": [
+          "焦点新闻"
+        ],
+        "score": 8.022,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "事关医保、儿童手表、汽车，一批国家标准今起实施",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxLWY1UFZKMEV2NG9PNVFBaVJadUpidENrUy1keUFXWTJneWZfMWVLWGU0YXFFRXlDNVdNaGJCbDlBdzVTQlVSREI2UWMzVVk?oc=5",
+        "source": "新蓝网",
+        "published": "2026-12-31T23:07:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "新蓝网"
+        ],
+        "score": 7.833,
+        "topic": "经济民生",
+        "editorial_reference": true
+      },
+      {
+        "title": "2026年12月31日外交部发言人毛宁主持例行记者会_中华人民共和国外交部",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3TDJkZ1BfV3M2MV9Nd18zR1pmU3Y5RnJsczM3dEZKY3ZNc2J0SEp2VENSV09oYVh1Z2M1cV9qY1hqSzdnSDZ3UXVvMTcyVXdkcU5xYmpPcGhPXzMzbHlCVWpic0xubWptRDJoMTFWcHJIVFdGYmc?oc=5",
+        "source": "中华人民共和国外交部",
+        "published": "2026-12-31T09:50:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "中华人民共和国外交部",
+          "中华人民共和国驻美利坚合众国大使馆"
+        ],
+        "score": 7.6,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "再见2026 你好2027 盘点2026中国人工智能发展的新答案",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tc3c3QW95M09KY1VqbnpXMkJaLXRzU1JfeHZLSlBXU0Rfak12LXRTbDJ2aUt1TFZHMHowdHJHcEhpT01UOTk3dVNrYkduS2QtZ3FULW9GZXV3LWRWS3V3Sm5CM3BHV2VabXh4a19vb3lCWWZXY2tycA?oc=5",
+        "source": "央视网",
+        "published": "2026-12-31T20:46:39+00:00",
+        "source_count": 2,
+        "sources": [
+          "CCTV节目官网",
+          "央视网"
+        ],
+        "score": 6.148,
+        "topic": "科技产业",
+        "editorial_reference": false
+      },
+      {
+        "title": "国务院批准推广自贸试验区第八批改革试点经验",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757809.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-31T05:40:28+00:00",
+        "source_count": 2,
+        "sources": [
+          "中国新闻网",
+          "粤港澳大湾区门户网"
+        ],
+        "score": 7.553,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "市十六届人大常委会第三十六次会议继续举行，朱忠明通报本市经济社会发展情况",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uZ3hlc3p0LUQ1STlLcFBlVk5IdW5QU2F2V3djTVYyaVp6M1R0ZWt3aDZ6dThuVFJVck1QQkcyUTdLTXQ3eVJBZmRXWG8xNkJQRlhJTFRERXJCUQ?oc=5",
+        "source": "上观",
+        "published": "2026-12-31T14:27:00+00:00",
+        "source_count": 3,
+        "sources": [
+          "上观",
+          "天津日报",
+          "济南市人民政府"
+        ],
+        "score": 6.698,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "1月11日起施行，深圳公积金新增装修提取、单列物业费提取",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcGR1Mnd1N3M1NF9aTlZzUnJOTU4xN1pGdkxzTmZjNk5rSDhYekRJa19BOTcxMzRaZWwyWDZVMTNtN3VnUzhILTBRQm9oSmd0bmdFbnB1M3Njdy0tSmpLMlQtQVhiZEdQV0RndmpNakVJOVlXYmZBWnpCWVZqblZCS1QtUXNvaldqR19oMA?oc=5",
+        "source": "21财经",
+        "published": "2026-12-31T15:33:37+00:00",
+        "source_count": 1,
+        "sources": [
+          "21财经"
+        ],
+        "score": 5.846,
+        "topic": "其他要闻",
+        "editorial_reference": true
+      },
+      {
+        "title": "国家主席习近平发表二〇二七年新年贺词",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xUnFnZDRXWFc2eWhtanBmcFFhb3NneHJhYUl0cjJ2dmZDcnBNZTFGTWpuUlhEdEE5LXhXSEQ0R2p6WFNNX09TZkJSV0lBYjFrVjNXa3FwVHVpR2hrSHlhd0hUSHVBTjZMRVVV?oc=5",
+        "source": "中华人民共和国外交部",
+        "published": "2026-12-31T11:17:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "中华人民共和国外交部"
+        ],
+        "score": 5.79,
+        "topic": "其他要闻",
+        "editorial_reference": false
+      }
+    ],
+    "world": [
+      {
+        "title": "特朗普将加拿大汽车关税上调至35%",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9NZXE3MWNoU29vckZDX0pwNE1YMzUwV2NsdXFpWUZPZmV3bmtwVXY1YUd1UUFJRDNXOHkyNGJCVEFmeExFeDRndFZXOGQ?oc=5",
+        "source": "凤凰网",
+        "published": "2027-01-01T00:21:33+00:00",
+        "source_count": 5,
+        "sources": [
+          "东方财富",
+          "凤凰网",
+          "海外媒体",
+          "联合早报"
+        ],
+        "score": 12.151,
+        "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "国务院关税税则委员会：调整对原产于加拿大部分进口商品加征关税措施",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Zc1ExY2RMdW9xNV9mcm1iOVQzRjBhekRDYTZ0RXdfdW1yclZMMG9sUF95Q0RkUFpOS1VQT3RSZ1hRdEtCa1JIa2hwZmV0WUJuWVE?oc=5",
+        "source": "大河财立方",
+        "published": "2026-12-31T03:02:47+00:00",
+        "source_count": 3,
+        "sources": [
+          "东方财富",
+          "大河财立方",
+          "海外媒体"
+        ],
+        "score": 7.914,
+        "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "联合国人权高专敦促俄乌双方全面遵守新年停火协议",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpSmFLMFRoTTB6Y05acWpsTlNwNG9kOEtuOG1QUk1CMVM3SENaemc2eHd4YV9KZHMzdzRHY3ZVQUQtR2Z3UHlBbTVoVGJoMHVnT1hia20wWQ?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-31T16:51:34+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 7.681,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "俄乌双方再次交换被俘人员",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10RDdoSGRNMEoxak9xVzBrbnhHTDVSQS04a1M2MmFPQ1ozbERJX3Rkamcwd2hsT0NQSTFCY0lxVmxaRWI0N2NEcjk4R1ZaZzR0cEgyWDJQVmdNekQtUGRrQnh1VzFqS2lMWXFj?oc=5",
+        "source": "中国青年网",
+        "published": "2026-12-31T21:56:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "CCTV节目官网",
+          "中国青年网"
+        ],
+        "score": 7.545,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "法国报纸摘要 - 2027年，乌克兰、伊朗、古巴……战争乌云挥之不去，那么中国会否入侵台湾？",
+        "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxPUmpWaVRkRVYyMnRVX1hZTHNQMUhfSVk2SUo3RnVsMERrdGRZVmd3LWhxU3NZUUN5aThMTkxkNER4TnVZSl9FUkl1RXVaX3VLWkVKd2xyRXNlM0dOODlHVE54blR0SGlrSHpoOVpPWGxjMUc1aVB5OWxxODBiOFp4YWx0a0xDYjBreGpzRG1wWDY1Wm5yQ1A0WEtraDFkRjBRdlhjMEwxek8wWVN3R0RvdDYxQS1vM1dKaWJ4di1Pb09vMU4tTmdlcC1mQXRxM2FVcEszdmNOX0NqSV9ZaHpkYXlLLW9vNWo5cjJjSlFSeWpYWVRvc2tVVUNueXlldXRiQTdMQm40eUYzajF2NE9IZ3RuYTh1bFZ4blVKNjhpa2FKRFNNRzVvRjJHb3NWdEVoNTkzRzQ3V1hSQmpoMTJrY3JCamFiUmMtWW1QM3NuWDQzZ2pHNU1RTlQzMGZBVjA0Yncza05ISHliNEdfTXB6QVVxSEFVUk13dGZGMGxvZ1JMMklqcnphN1dBbDNucGpJRy1rM2dMNkhiY2ZvY3d2T0ZXdHNGMm1UTXJsaDVNdDYxMWVqc0xwM0cyYWdhYnk2VE5MSUIxUU14TDFldk1MVTluNXZEaGZIM0FGRGE3YWRHelR6dUpBcHl1THhsN1ZGdm1mTE10RUtiRnZKTjVWUjZyZnJpTUM2ZTFCS3dWWThzREwweFpWMllR?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-31T11:17:48+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 7.44,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "加拿大总理回应美加征汽车关税：毫无正当理由",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOHctRXl5RVpnRkdKRWJBMHVELTdVNWprOVkxTExZVFlsNmxoOERhdWVCV01vYXNpU0JYcHJQeVRCMGhucS1MTWx4MklXMGJ1UWhMSnFFVVdlc3FfQUNVcG9KaEZyeGtqZDlTa3RpT2VQNVhkbENoZ1FfaWJJLXJJM29vNVFvbE9oWGlLV09CbkVUR0RnWV9WelRMU1UxS25PdWx4TEdDWEFsSktTY2c?oc=5",
+        "source": "北京日报",
+        "published": "2026-12-31T23:58:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "北京日报",
+          "海外媒体"
+        ],
+        "score": 6.815,
+        "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "特朗普新年致辞大晒成绩单：抓捕马杜罗，48分钟打赢委内瑞拉战争，掌控650亿桶石油 让伊朗永远无法拥有核武器 举办最成功的世界杯……",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORmdpSzd2ZHRaQmI3bWNOLTVDUlRDdkhjNzJaVkYtNWNhaTJJUWUxOWNUcW43amE3am5VMjVpVlhyYUIwNFdKaVJEbWtLZk9KSW9xcTE0Rm5jbk1pUUpFVnhQOG5iSTUwRDBFT1VrY3lKNzNOMXd1UWsweThWRl84TlRrVQ?oc=5",
+        "source": "新浪新闻_手机新浪网",
+        "published": "2026-12-31T18:36:01+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻_手机新浪网"
+        ],
+        "score": 7.407,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "2026年的关键词：战争、气候灾害与AI，全球在不确定性中迎接2027年",
+        "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNOG5JNTMxOHFrZl83aTJMTm9DNnpfNWtvVVllaWdXZnhCNk1XdGpaSE8zQ0hlQWNHM2lTeHl1Vzh4MllINjJVRVdzT2c5SVdqeHU5VEFvdkQ4YUtBeWNhdjVrbTRrSGxvWk1RRGJLWVNtZU05M0N6NUVCSzFVN3FzYmlHZ2VrSHZ2SlFiSTJUSDVzY2RYOThxZGpacTlmU0VFOGJDRGVGTUpJdUhRVHd0eW5lZjZwTGpjbGxvRDRFM3RwQXlSTnY3c0R3c0FwZFRIdE13ZlRBb1JEbjRpY3NxWWtiazJrbGFBYmt2dV9mcXMzLVhtaUl1R01YMVoyUU9WbkRYOHBhaER2TU55NEJ3WFQ0cUtKXzVQd2Zxa1haWDdxVXFxb1NJa0tUZUdlVl9GMUhmdzVja0RTUGdlVDhtUmZDTzg0YlJOOW1qSUtuNXRRM0xGQXk2Ml9NX1JxbkJMQVFQY1VBdGZDWUxsYVRIRUZpR2J0ZllmZWJQTkZjN3JseHItc3NyOFNRQlVBa1U?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-31T19:17:27+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 7.277,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "美国宣布对进口精炼铜加征关税",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONS16M185VE5JS3c3dmNQX0VzbUQ0ZDRNdnREVUZIV0FiaW92OTVIcDhYN1FPSzRHbk91Y2NreWFFaVhSU2JNdHVIbHhoTHItR3liTENuaTNFSW5xVjhIU0hzOWZvMFF3Rm1pVG1HeW4tYzFGM0pteFlqdW5FWGliSHllczhnZkRxYmc?oc=5",
+        "source": "旅日侨网",
+        "published": "2026-12-31T16:33:45+00:00",
+        "source_count": 2,
+        "sources": [
+          "中国金融信息网",
+          "旅日侨网"
+        ],
+        "score": 6.457,
+        "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "第40届非盟峰会定档2027年1月末在亚的斯亚贝巴举行",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757954.shtml",
+        "source": "中国新闻网",
+        "published": "2026-12-31T07:37:22+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "score": 4.957,
+        "topic": "国际政治",
+        "editorial_reference": false
+      }
+    ],
+    "ent": [
+      {
+        "title": "“邓超疯了”冲上热搜，跨年演唱会上“直升机出场”，开唱“中国人能飞”“I can fly”点燃全场",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SUWgwamlyalFmQ2ItRF9OVzcySG5vdG1zX0tHc3dPbDRqbEdLS05MSHRYU1ZJZE5JNHI5dnRZdHlxalYweWsyMTV3RV9wUFR1a01ibmhJV0NwRXFCUWZUSw?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-31T15:10:12+00:00",
+        "source_count": 2,
+        "sources": [
+          "新浪财经",
+          "海外媒体"
+        ],
+        "score": 6.407,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "2026年贺岁档电影票房超19亿元",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUHNMTTVCbHRJUWl3R3lPdm1HdkNWVmNxUGFzeTR2RS16Rl8xOEhXb2w1VHVqY2x6OGlFVFZtYS1kWnR2M2VaUE5RLXJuWVdtSm12WkFJT2tVUjRCSl9ySmVXUVdzdDNYendRNFV4MkNaU2t0MTQxbzcwUWNsaWlSY21KVGJmTTdsV3FR?oc=5",
+        "source": "新浪财经",
+        "published": "2027-01-01T00:17:19+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪财经"
+        ],
+        "score": 6.05,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "2026年中国电影票房同比下滑34% 与欧美日韩表现分化",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81R3NzbEpCZjA1VXRsdTl1dGtfLWdYeGRTWEtIaG1WTmFTQjJZN0hoWEFUdnFvblEtcjdqMXZJMnlkVzIyMmJhSjllX1dMRHo3LXE1ZXQ1RnBaa2Q2dnMwS1dBVkJYLUU?oc=5",
+        "source": "海外媒体",
+        "published": "2026-12-31T12:15:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 5.884,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "明星失业跨行大乱斗！抢综艺资源、开演唱会、直播创业…哪里惨",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ROGk4bjFOaFdONXJ1aWtsNTM1QVVyVUs4YWlSS1RTaXZjamtqWTZJUDc3aTNWVmdWbUVpRDFmdmpTYWM2dHRQaC1BZWpfVzM1VDl0Tjl5RmJ2RlgwZ2NmcjViekVTUFlNQmZOMUo3ZmxCa28?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-31T16:17:04+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 5.853,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "演员汤晶媚方发文：孙怡一有热搜，就有账号借机踩一脚我方立“大女主”人设，已截图取证，无意参与拉踩炒作",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1taFJPclJZNzRXRHlGVTBRbmk0Q3hIdmdNaXdvNmd2WlBvVldrcE1mcmNBTU5qeW00enFfdVc1Y2xoRnVJR1JUZFBvWHhoY1ZSV2NYNVFn?oc=5",
+        "source": "腾讯新闻",
+        "published": "2026-12-31T15:57:02+00:00",
+        "source_count": 2,
+        "sources": [
+          "海外媒体",
+          "腾讯新闻"
+        ],
+        "score": 5.848,
+        "topic": "明星动态",
+        "editorial_reference": false
+      },
+      {
+        "title": "新闻360互动丨今晚的跨年演唱会你最期待哪位歌手？",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE91cjBiUFVTa08yR3ZJVTBUSzZlWjg3LW1QWlhtQ2RBYjRHZFZDSktxTTdfeXVSMThuN2NTUEtYTTNTbVc4RjlhM2UzVERRWEZBNE4yTV9mSDJZelNseS12M3lPWWQzcmx6RER0enRQZkM1UQ?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-31T20:34:35+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 5.835,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "新年天象剧场开演：启明星、流星雨与超级月亮轮番登场丨1月追星日历",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoR1JaRTAydHl5M0VRY1VXM3F1TFJHcndaQi1HVk9GUTgtbFZic0Z5Y2NlSHNkend3X1FEMmJnZVpiWG1kdG9kQXpqTlNrT1VNX2RBdW5qUmp5Sm1vSl8tZ0JpQQ?oc=5",
+        "source": "四川新闻",
+        "published": "2026-12-31T08:04:52+00:00",
+        "source_count": 2,
+        "sources": [
+          "四川新闻",
+          "川观新闻"
+        ],
+        "score": 5.733,
+        "topic": "明星动态",
+        "editorial_reference": false
+      },
+      {
+        "title": "电影《无名之辈：意义非凡》票房破4000万",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM1JfSTBWZmdFVmt3WFU5N1JsSDJTMUZiQ2VULXNZc1RRVzNRRl8yZFdnZVZVMnJoamZYQkpuWExydFltdEZIN2dBUkk3RFNITW1fWGNnS2FNcjNRemdWSFYzTlFsazZkV2dFWURXT25ZR3ZtazZxN2pVS3gyY1RKSF9VRjJnYzlBSzZJ?oc=5",
+        "source": "新浪财经",
+        "published": "2026-12-31T12:15:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "新浪财经",
+          "海外媒体"
+        ],
+        "score": 5.764,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "胡歌真的是独一无二的存在 电视剧 娱乐评论大赏",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5COWM3N1FlQ3JrMnlhY1dES2hMUFVEaVVIZEh4SG9rRlpSeVA5T0FoRDNiOFFyZzBjekpqc09NbUpRTFNQOUV4QUNkNER5Y2RGa3FaSzhHM0hOWUhTaThjV01FRVNvVlpPYldpZjg2RlU3cXM?oc=5",
+        "source": "新浪新闻",
+        "published": "2026-12-31T22:20:55+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 4.911,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "GEM邓紫棋演唱会2026_深圳站",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xbjdhUWFnS3NRanAxUXNwTEgwMUhwSnlDdzZ4Mmw1UkNSZkRld1Z5SUdrOURjTkxxMjJ3ZHBfdkgzNmh5YjJPVzcydWZJcS1GdnZGLUdQWm5UdHlZcUhRRFBDakJiQXVtaVE?oc=5",
+        "source": "微博",
+        "published": "2026-12-31T21:32:10+00:00",
+        "source_count": 1,
+        "sources": [
+          "微博"
+        ],
+        "score": 5.099,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      }
+    ]
+  }
+}
