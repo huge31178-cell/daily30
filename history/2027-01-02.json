@@ -1,0 +1,470 @@
+{
+  "version": 3,
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T07:45:06.737857+00:00",
+  "generated_at_beijing": "2027-01-02 15:45",
+  "window_start": "2027-01-01 09:00",
+  "window_end": "2027-01-02 09:00",
+  "method": "精选日报重要性参考 + 新闻媒体独立报道 + 政策民生和重大事件优先 + 同题去重与领域均衡",
+  "warning": "个人新闻索引；相关媒体多并不代表事实已独立核实。精选日报只作排名参考，不会直接复制其全部新闻。",
+  "reference": {
+    "available": true,
+    "source": "每天60秒读懂世界",
+    "date": "2027-01-02",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzkyNDE4NDQ0Nw==&mid=2247499225&idx=1&sn=07a620178590c3c095a7c47fe3213828",
+    "matching_articles": 1
+  },
+  "stats": {
+    "cn": {
+      "candidate_count": 260,
+      "feeds_available": 10,
+      "feed_count": 10,
+      "publishers_seen": 85,
+      "events_found": 224,
+      "selected_count": 10
+    },
+    "world": {
+      "candidate_count": 195,
+      "feeds_available": 10,
+      "feed_count": 10,
+      "publishers_seen": 60,
+      "events_found": 137,
+      "selected_count": 10
+    },
+    "ent": {
+      "candidate_count": 132,
+      "feeds_available": 7,
+      "feed_count": 7,
+      "publishers_seen": 29,
+      "events_found": 68,
+      "selected_count": 10
+    }
+  },
+  "source_errors": [],
+  "sections": {
+    "cn": [
+      {
+        "title": "一针降价百万！“抗癌针”医保支付新标准落地实施",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBa1Q3elNWMUpsVzYwR2ozeF9hV09MMlBiN1VKczZkRGxEWWQwbmQ0eWMzSmxIZjZrWDh6ZHdnbWtZSFRrdXIwNGNaYWpfckVSdVQ5THYyRFltXzhlQmdUSw?oc=5",
+        "source": "海外媒体",
+        "published": "2027-01-01T03:18:02+00:00",
+        "source_count": 3,
+        "sources": [
+          "新华网",
+          "新华网上海频道",
+          "海外媒体"
+        ],
+        "score": 8.896,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "成都市2027年汽车以旧换新政策来了",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBISFFoTEdZMTNMS2tnYm5NSUF4RS1GamNjUmp6OUVrT0VFUUVJLUtMMm9TU1Q2Q1JzLTB3dV9nakhMREQ3OGh5Q2k5Wi1pUE9ONVU2N0VnaDFDTjZKVlBvcA?oc=5",
+        "source": "海外媒体",
+        "published": "2027-01-01T14:16:57+00:00",
+        "source_count": 2,
+        "sources": [
+          "凤凰网江西",
+          "海外媒体"
+        ],
+        "score": 8.277,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "2027医保新规实施。不再遥不可及，百万“抗癌针”医保支付今起落地，患者治疗负担可降9成左右（记者：郭晋晖 编辑：WX）",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMdGF1NjhBckZvTFYxb1hTRTB6ZERTQmJMeEprY2k3QVRueUplei1Ya01jSXRCbzFpQVh1bTNjZE5QOEp6NEpBRTQ0R3NpZnFyS25kbGo2b084NjJ4dGdBZkhES2NXVGM?oc=5",
+        "source": "搜狐网",
+        "published": "2027-01-01T17:07:15+00:00",
+        "source_count": 1,
+        "sources": [
+          "搜狐网"
+        ],
+        "score": 7.935,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "事关医保、税费、汽车，这些新规1月1日起实施",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XUnBtTjNqYmoxTm1yZkc2VjUxM0UyLUtMV3AycjU1MUVNX0hQVTVwNm1UenNiNXk1d2tuWkdOcDlES3hSTTg0WTlHeXZRemw5YkRkd1NOMzh3MUh3dmZzMw?oc=5",
+        "source": "海外媒体",
+        "published": "2027-01-01T12:04:00+00:00",
+        "source_count": 1,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 7.861,
+        "topic": "政策政务",
+        "editorial_reference": false
+      },
+      {
+        "title": "CAR-T治疗药品首次纳入国家基本医保，北大人民医院完成医保落地后北京首例细胞采集",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEJES0ltODN2bWpnQ3RhUC1Ycm5xV2dhM2pGSFRLaC1kTEF2S1pNVGdYaGlFLTdKMlM3X2pkS3R6RGJFYk1SbGYyV01LN0tMdEd1aXJTMEl1VHFxWFJPbENHMDRVZXJzUHZsZ3ZLSG0zQWRBN3RYNmV5Ukkzem9iSVFPUGVWZ3FyRi10Zm1heFJYS1gxNjhfNUJFZ1RmSXpBd2ZiUmpPRTlaU2g5SWc?oc=5",
+        "source": "北京日报",
+        "published": "2027-01-01T04:56:36+00:00",
+        "source_count": 2,
+        "sources": [
+          "北京日报",
+          "搜狐网"
+        ],
+        "score": 7.063,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "2026年中国百城新房价格累计涨1.69% 二手房价累计跌6.12%",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758628.shtml",
+        "source": "中国新闻网",
+        "published": "2027-01-01T11:07:15+00:00",
+        "source_count": 1,
+        "sources": [
+          "中国新闻网"
+        ],
+        "score": 6.373,
+        "topic": "其他要闻",
+        "editorial_reference": true
+      },
+      {
+        "title": "中国移动拟采购1.1万张阿里平头哥加速卡，自筹资金加码AI服务器",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFUVZnMEJKcHNrcXpIUjIxNlFtRDE0d3NwdHlQY3JiVjlaYkVaN0JxYWhpUmhJS3RtZU9GSExVSFd3Si1oLXFXbFFjbWMzNUZ6cFpGb1R3bkdLUWpHRDFGaU4talNYeXp0a3c?oc=5",
+        "source": "海外媒体",
+        "published": "2027-01-01T12:57:36+00:00",
+        "source_count": 3,
+        "sources": [
+          "凤凰网科技",
+          "海外媒体"
+        ],
+        "score": 6.374,
+        "topic": "其他要闻",
+        "editorial_reference": false
+      },
+      {
+        "title": "中国自主研发新药开出湖北医保首方- 湖北日报新闻客户端",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RSWV4aVk2MmUxLXk2aGxXYjl6TVFLRTB3R2t5YlpPU2hpS1B2Mk9qV19zSUtJcnF4Z1FCUUdBNVVhZ2hyU1ZHclpSVEF0b2ROQmtBODZmZTY?oc=5",
+        "source": "湖北日报传媒集团",
+        "published": "2027-01-01T08:12:16+00:00",
+        "source_count": 1,
+        "sources": [
+          "湖北日报传媒集团"
+        ],
+        "score": 6.455,
+        "topic": "经济民生",
+        "editorial_reference": false
+      },
+      {
+        "title": "美国芯片出口管制法生效，中国半导体产业面临外国设备维护难题",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMFh4MlZfel91Vkh4c19neFMxc2g3MjRfRFdDcjJNZmd4Qk94S2NTUmtkVXNUTGpaZGtOQ2owUVVHVFBZY2E1QlFPcWNaRTZocFpfM0ZTZzFFZkpNQU9TdlhhaFM0THh2bWNKVXo0TWFyVHpKTkF0d1Bxd2RVVXNOYmlud2FGbzUxMGdWQlpTVl9fX1RMbklSS21Pc1JubWRxd19sQUd3Z2cwTDU4LS1Ma05TN0lweVh3QTEyRXoyQnZYNF9jbERoTTRaa1JIQ2lfMmdB0gHWAUFVX3lxTE9NdUE4cEQyTlhERERqT1d6QkdiOFBFVDJ2WnE4OXRaejFUSkVxWnNHTWpEZTh4RXgxTU1obWg5Um5pTnVMOUhiblk5dkZTc0JlemllRUJIZzBicjh5aWZleHliQ0FoWFM2WHJDNGpaMGFBYTE4UV9fVTlJWTZmOXdwNng3RUUyZGlMaXlaWG9NOUpNeGxEVHpucGJfTHRPU0dtTXVicUdxdjh0UVRJTXBwRXZCS2xUWlJqOXlVWUVoRjBBbWV5SGFKRWdVLU1YLWFmSVJUWUE?oc=5",
+        "source": "美国之音",
+        "published": "2027-01-01T21:14:17+00:00",
+        "source_count": 1,
+        "sources": [
+          "美国之音"
+        ],
+        "score": 5.295,
+        "topic": "科技产业",
+        "editorial_reference": false
+      },
+      {
+        "title": "全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决定",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85aGtTdUNtdnpPNmRZS2lrTHlQcTJCaDFibDhER0t1OGRIbGotSW1KSDNMY1pvVHhPOWNnclhzY0tWS2FBcExBLUg1dThXVlA5dzNuQ2ZYejdqc2k1bjYzN2xpYnczXzVURHBnNlplSi13WWNqaFM4RTR2Y01XUjQ?oc=5",
+        "source": "人民日报",
+        "published": "2027-01-02T00:04:27+00:00",
+        "source_count": 1,
+        "sources": [
+          "人民日报"
+        ],
+        "score": 5.956,
+        "topic": "其他要闻",
+        "editorial_reference": false
+      }
+    ],
+    "world": [
+      {
+        "title": "伊朗外长称已准备好应对战争",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5reFNFcFZGSE1pcmtRN2p0bDJ6TnFuZjBtZXRDdlVpcnF0UlVTa0t2bGtuRG9COE1nSTRxOXp0cEhFbXpySG5ORW53TQ?oc=5",
+        "source": "凤凰网",
+        "published": "2027-01-01T07:43:07+00:00",
+        "source_count": 5,
+        "sources": [
+          "上观",
+          "京报网",
+          "凤凰网",
+          "北京日报",
+          "大河财立方"
+        ],
+        "score": 10.398,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "美参议院多数党领袖：将“动用一切宪法手段”结束与伊朗战争",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1aOGxvaFVTU3lqTlJyb2tTVFo0TVFBWDQ3NnprZy1BRXVfRnU5Z2FISzZ0WkJuQjNwTk53dkVwajc0VkJackJBR2xwUjE?oc=5",
+        "source": "凤凰网",
+        "published": "2027-01-02T00:21:30+00:00",
+        "source_count": 1,
+        "sources": [
+          "凤凰网"
+        ],
+        "score": 7.491,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "特朗普总统下令将加拿大汽车关税增至35%，贸易争端升级",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWXNIZDFKQ28yeHFIMlFLSF80Uy10T0NLN0RLWm1XUHExX0RFRGhMd2NObTlNc25ROVVqOXUxTzhzZXppZ3o0ak8tajB5MV9DZXNNeER2a1MwVThWNF9Yc01CWHNPN19RRGhTcHBvMkxRMmVLOWtkMDdEWkxJWW5NMzNQdXBQVFptV0ktbi1KNnBqaDI3VHdXWUZfRllwd0ZrVzY4Z2taRmhEYk1Ibi1iRFJ1YUF4cDF5cUxtVGdYSGlPYTlESXB0cVc1bTNIODRjVUdwbdIB1wFBVV95cUxNbS1Ja2ZKbDRUMWhYNUpkNkM3MjNUd1BOa2lFSlJZQWxwSXR4ZWVkd1MzT3o5UHpuVWdNTDYtZ2NFY0lQaWdfNTcxelJMLWtTMnVJTFdKeEZ5YzFvOUhwODFMeXJrR29JWXdGY0tublNnU05KdFI4UzUxNG4xV2E3cGVhb0taeThCUkFheGxrZHBzZXBwQWRMWkVJcDF2TkZsenVWU1d1N0x3WWVBaHVFOEJwNDlHNF82UFlMUzZFN3hjcTlVQ21WVjY1WTZZLVlzRmdMM3ktQQ?oc=5",
+        "source": "美国之音",
+        "published": "2027-01-01T21:45:24+00:00",
+        "source_count": 1,
+        "sources": [
+          "美国之音"
+        ],
+        "score": 7.483,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "俄烏互換700戰俘 新年停火互控違規",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XQWw2XzJtM1V6c1ZiQjNSMzYwSnpiUXRiR1NyZzR3SFlYOEh0U2RuSFFxc0NmRDk2THJ5Q1JTamJWR2ZkbG92RjVyMWk4c1pxVnVTT1dKcVlZNmhGNkdF0gFkQVVfeXFMTnZMbUd2TFB3Wi1obFhGVkROZnpxYXBxRERxR0VpdExtVHZEYmF4R2pSTmExZmIzY2NpY09pSmxiTl9pWDJDdVdBUEtFYV92ams1MFhiV0NDYkJWQ1NITWNxaWtaMg?oc=5",
+        "source": "大紀元",
+        "published": "2027-01-01T14:17:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "大紀元",
+          "新唐人電視台"
+        ],
+        "score": 7.488,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "大国外交最前线丨2026年终特别节目·何为大国 大国何为",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQZTZwYWhxYk1YdDVrVDhsTTRsZksxXzFDV2Y3OWk2b3NGY01MclRDLWhBLWpDY1pfTXU2aEVZczBQZ1ZYMjhHRkl5WTJZcGlUZ1hxMTJlcDZrUllHcFM2dTNhdmlnclhwYWUtd3I5UDBXZnEwV002dw?oc=5",
+        "source": "央视网",
+        "published": "2027-01-01T11:24:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "央视网",
+          "搜狐网"
+        ],
+        "score": 6.512,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "美国宣布对加拿大乘用车加征关税，加官员发声",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcXRlNXQ2Q0xQQkViZ1Y3R01qcGN3M0hYcHBFTmFqVGhGTXh2YmpPZ0JLRG8xeFRPOFp0YWtKbkVKT0VBSmMwVVk2UmxId0lLU2JnUnNhNDkxblRaN3NaMFlIbmNzQ3FaTE1fcTZRY0oyY1VQQlFRdmFaS0J1STIxNlJVWGlkMTVKYnF3?oc=5",
+        "source": "搜狐网",
+        "published": "2027-01-01T13:04:02+00:00",
+        "source_count": 2,
+        "sources": [
+          "中國評論新聞",
+          "搜狐网"
+        ],
+        "score": 6.406,
+        "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "在联合国被中俄训斥“违反国际法”…古巴空袭引发的景象",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX3g2bFg0TkFaeldUZG9XaFlJYXZrUmxfZFRpNUxBck4zWm5DcU5CT0tHTWZ6ODBkMm1EZHJjTGRTQkxtLVFwMGQ2TXpVUXhLb3hnbHZIc2hWTGFFcHdDUVVqQnhsQ3lMQXlVZ3h0VWdvblNXZURkWWxXb3JZaFROcTZ2RFFtSm9EcG9fNWtHaUdCUQ?oc=5",
+        "source": "朝鮮日報中文版",
+        "published": "2027-01-01T21:23:27+00:00",
+        "source_count": 1,
+        "sources": [
+          "朝鮮日報中文版"
+        ],
+        "score": 7.277,
+        "topic": "冲突与安全",
+        "editorial_reference": false
+      },
+      {
+        "title": "巴基斯坦外交部：印巴交换在押人员名单",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zTS1SVlFpdmUzM1AtWGdVV3VRZnd1ek10WFE5MV83ZksxTHczM05mT0g1WHZ0R0t2d1dJb09PQjR4TERzaGlsbUd5ZEs4OXNlakFmWGx3a3ZOWDJUQ2ljMzdIcjZQTVlxTnRvOEd5ZTh2UzYxYk5rcA?oc=5",
+        "source": "央视网",
+        "published": "2027-01-01T09:11:14+00:00",
+        "source_count": 2,
+        "sources": [
+          "中國評論新聞",
+          "央视网"
+        ],
+        "score": 6.503,
+        "topic": "国际政治",
+        "editorial_reference": false
+      },
+      {
+        "title": "中国蓝观察丨美联储加息已趋于必然 会对A股造成什么影响？",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TMDc2aG9UbDlKSFR0amhROEhuZnlxeThOYnVUWDJCOVhqVXM3SXRSZy1NVXRlMk8tSEsyUTJfSHBRbVZzX2hYSUlzNU5kQ1R0aGpv?oc=5",
+        "source": "搜狐网",
+        "published": "2027-01-01T19:12:43+00:00",
+        "source_count": 1,
+        "sources": [
+          "搜狐网"
+        ],
+        "score": 5.076,
+        "topic": "国际经济",
+        "editorial_reference": false
+      },
+      {
+        "title": "2027恐成史上最热年",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Da3VPNFFNVzhzY0I2a01sUmZjMngzOXhlRE9NTVJRR3NLdmVXTTFyeE55cF9jZG83Nll2eFJmX3hMenFiMHc4TTRuMjRDUnFrSV93NDh3UVFCTDFpaFJaLTB2Wjhidw?oc=5",
+        "source": "焦点新闻",
+        "published": "2027-01-01T07:43:33+00:00",
+        "source_count": 2,
+        "sources": [
+          "万维读者网",
+          "焦点新闻"
+        ],
+        "score": 4.938,
+        "topic": "其他要闻",
+        "editorial_reference": false
+      }
+    ],
+    "ent": [
+      {
+        "title": "2026年中国电影票房创新低",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLUlU2VTgzQktXZnF3UGhabDd1cEdxT3hYekFVM3dyUDVSaUtsWUkxRkVPOTdhd08tQy1KZzItNk45QXAyUktvMGpobjdtM0JNNHNjN252SW44ZVVVZkdkaTV3OG9uZw?oc=5",
+        "source": "焦点新闻",
+        "published": "2027-01-01T20:57:11+00:00",
+        "source_count": 11,
+        "sources": [
+          "东方财富",
+          "中国新闻网",
+          "京报网",
+          "天津日报",
+          "新华网",
+          "新浪新闻"
+        ],
+        "score": 10.717,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "中国AI跨年晚会节目 主持人演员观众都是AI",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GSnlqMEZKbzRQTXl2NkZJbENYdTNqcl9tbjRWVnFMT0tvNTdfb2FRRk5ScGlRYzNhUy0tMC13aDFDa1dPdTdQWnJBV2hkT054OW1XYzBRMnBFZG9vcllpS2tScTJyLWZzRFVz?oc=5",
+        "source": "联合早报",
+        "published": "2027-01-02T00:56:00+00:00",
+        "source_count": 3,
+        "sources": [
+          "新湖南",
+          "海外媒体",
+          "联合早报"
+        ],
+        "score": 7.919,
+        "topic": "明星动态",
+        "editorial_reference": false
+      },
+      {
+        "title": "电影《活久久》票房突破7000万",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55aWlMSXBrN3U4Z3FPWWNNMjNrcE9MUHhESko4WnZXY3piVS05MnFKT09GV1o1ODEtOHE5ck9rNjlnOWxKOExnb05BMlZKQlF1WE96U2kzNFc2end6UDdiaWxNVzVLQQ?oc=5",
+        "source": "东方财富",
+        "published": "2027-01-01T12:26:00+00:00",
+        "source_count": 3,
+        "sources": [
+          "东方财富",
+          "新浪财经",
+          "证券之星"
+        ],
+        "score": 7.638,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "复仇者联盟5登顶元旦档票房榜",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54SjRqaXBGemQ4S2Y3emxyZ3dSTkc5M2FiY3U0SkdGQnY2c0JHcjRPY0JDTTBfRHBOeHU5TFJ2YlRwOE1MRzNJZWtvOUx0S1RIYVUxRmNFVHpmQU5YcS1tQ2JjU05aZ1AweWxpT04tbGQ?oc=5",
+        "source": "新浪新闻",
+        "published": "2027-01-01T20:15:00+00:00",
+        "source_count": 3,
+        "sources": [
+          "东方财富",
+          "新浪新闻",
+          "海外媒体"
+        ],
+        "score": 7.571,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "84岁老太坚信AI短剧男演员爱上自己，听不进家人劝，为“追爱”一度失联",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oWWV4ZU8xSW15VzVUeUZkN2E5OXpNSUhRS3JPWkR6QVRHczl1Z3NVUDRoa3JTdFhKRi0xdEdzZFdLbDNlNkdDZ2s3RmdETEFoMDd6MXhJUnkzQQ?oc=5",
+        "source": "上观",
+        "published": "2027-01-01T06:56:00+00:00",
+        "source_count": 2,
+        "sources": [
+          "上观",
+          "凤凰网"
+        ],
+        "score": 5.955,
+        "topic": "明星动态",
+        "editorial_reference": false
+      },
+      {
+        "title": "2027 年希望我能抢到刘德华演唱会的门票，这辈子最想看的明星只有刘德华。 ​",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uNXk4WXAxUWtSQmJDb0drLUxMZm13eXN4ZW1BR1ktOGNqN1RfdWx0ZlFQblNvYkJsemhvbUFicTdiNGRFUUhCdFZIN1FNNkdXcUlvemZpb1ptWVhUeWxGSmZ2ajk1bzFpQzFjcllFWVRvQQ?oc=5",
+        "source": "新浪新闻",
+        "published": "2027-01-02T00:43:42+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 5.896,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "盘点2026男明星演唱会造型，谁来救救我的眼睛",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45VkxQRHNWTUliQjY1cW10RXBJaGFnYkpiRlZWcm56WlBKYUlGWFE5WWI0ek5QUEhVN1NFU3lCdVF4VnNOc01wNnMwZkVuVXdzX1pvekEzcVduVU03cVhxOXBzMEdoRWxka2w2NjJzNklxSGc?oc=5",
+        "source": "新浪新闻",
+        "published": "2027-01-01T14:17:24+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 5.824,
+        "topic": "音乐与演出",
+        "editorial_reference": false
+      },
+      {
+        "title": "电影《无名之辈：意义非凡》票房突破9000万",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iMFd6VUJMNU1iQUJBSlhURmg0bTJEV3lpckFaOVl5QnJBMFNFcHhnUWFDODFmWURRVVZNU3lkQmhzR3BoaDhsR1lLenJ4c1F3TlVCVEVrOWM?oc=5",
+        "source": "海外媒体",
+        "published": "2027-01-01T11:13:00+00:00",
+        "source_count": 3,
+        "sources": [
+          "新浪财经",
+          "海外媒体",
+          "证券之星"
+        ],
+        "score": 7.401,
+        "topic": "电影与奖项",
+        "editorial_reference": false
+      },
+      {
+        "title": "刘耀文年末回望 音乐影视综艺全面扎根",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEamtuX1ZTMkpyQUZ4ajgycC0wOEoyaTZ2a0cwWXlFN2RYRzNaYkl2LXBFX3N3bzR5NW9uNkhpbWhNLUxaX3hjcXozTktrOVQ3d0dCNVBIU21vYzRWV1pBUnVkMzJVWlRfejNlU3BxWVJTTUk?oc=5",
+        "source": "新浪新闻",
+        "published": "2027-01-01T14:51:26+00:00",
+        "source_count": 1,
+        "sources": [
+          "新浪新闻"
+        ],
+        "score": 5.802,
+        "topic": "剧集与综艺",
+        "editorial_reference": false
+      },
+      {
+        "title": "演员徐娇吐槽，网友纷纷晒出相同经历：“这是霸王条款”",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5Qkd4NUdvNHh4TzFhNTlkX1k4ZXRuVlpFbWtLbnZYaFdhbWNMc29lanhlaVlKQWhkenZpd3o0OEZKMmNuNUZMSXJEc2plZlYtX0VNTDNR?oc=5",
+        "source": "海外媒体",
+        "published": "2027-01-01T11:15:11+00:00",
+        "source_count": 2,
+        "sources": [
+          "海外媒体"
+        ],
+        "score": 5.831,
+        "topic": "明星动态",
+        "editorial_reference": false
+      }
+    ]
+  }
+}
